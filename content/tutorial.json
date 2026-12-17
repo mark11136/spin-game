@@ -3,8 +3,9 @@
  "rules": {
   "maxBubbleChars": 90,
   "maxBubblesPerStep": 3,
+  "cameos": "Snip, Marble and Blot may speak as guides before they can be unlocked. They appear as portraits only; the companion screen still shows them as locked silhouettes.",
   "interruptedStep": "The step restarts from its first bubble on the next launch. Rewards are given once, keyed by step id.",
-  "skipAll": "A small Skip button is visible from bubble 2 on. It marks all steps of page 1 as done and leaves the player at the press with the same balances the scripted path would give at that press count.",
+  "skipAll": "A small Skip button is visible from bubble 2 on. It marks all steps of page 1 as done. Balances and pop-ups stay as they are. Pranks and Capers on page 1 then appear without bubbles.",
   "scriptedOutcomes": "slot.json ftueScript keeps running even after a skip, so the pace of the first 30 presses is the same for everyone."
  },
  "steps": [
@@ -142,19 +143,19 @@
   {
    "id": "tut_news",
    "featureId": "rival_pranks",
-   "when": "page 3 start",
+   "when": "page 3, after 2 levels have been built",
    "speaker": "vellum",
    "textKeys": [ "tut.news.1", "tut.news.2", "tut.news.3" ],
    "highlight": "news_sheet",
    "waitFor": "tap",
    "skippable": true,
    "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
-   "note": "A scripted Prank by Juno flops one pop-up. Smoothing is free on this page, and the doodle can be kept."
+   "note": "A scripted scene that ignores the absence rules. Juno flops the pop-up built last. Smoothing is free on this page, and the doodle can be kept."
   },
   {
    "id": "tut_fortune",
    "featureId": "fortune_folder",
-   "when": "page 3 start, after the news",
+   "when": "page 3, after the news",
    "speaker": "blot",
    "textKeys": [ "tut.fortune.1", "tut.fortune.2" ],
    "highlight": "fortune_button",
@@ -170,6 +171,17 @@
    "textKeys": [ "tut.errands.1" ],
    "highlight": "errands_button",
    "waitFor": "open errands",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_calendar",
+   "featureId": "desk_calendar",
+   "when": "Fortune Folder and Errands explained",
+   "speaker": "marble",
+   "textKeys": [ "tut.calendar.1" ],
+   "highlight": "errands_button",
+   "waitFor": "calendar leaf torn",
    "skippable": true,
    "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
   },

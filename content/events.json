@@ -5123,7 +5123,7 @@
    "tagline": "X marks several spots",
    "rules": "A map has been torn into 25 pieces and laid face down. Turn pieces, read the footprints, and find three treasures before the lantern oil runs out.",
    "durationSec": 259200,
-   "unlockTheme": 8,
+   "unlockTheme": 6,
    "token": {
     "id": "tok_torn_map",
     "name": "Map Scrap",
@@ -5362,7 +5362,7 @@
    "tagline": "Two odd buttons make one good one",
    "rules": "Slide matching buttons together to make bigger, fancier ones. Fill the tailor’s orders before the box is full.",
    "durationSec": 259200,
-   "unlockTheme": 8,
+   "unlockTheme": 6,
    "token": {
     "id": "tok_button_box",
     "name": "Stitch",
@@ -5601,7 +5601,7 @@
    "tagline": "Gravity does the paperwork",
    "rules": "Flip the little paddles, then drop the marble through the rain gutters. Aim it into the cup that fills your row.",
    "durationSec": 259200,
-   "unlockTheme": 8,
+   "unlockTheme": 6,
    "token": {
     "id": "tok_marble_gutter",
     "name": "Marble",
@@ -6079,7 +6079,7 @@
    "tagline": "Do not slam the oven door",
    "rules": "Golden layers swing above the plate. Tap to drop each one. Overhang is trimmed, perfect drops puff the tower back up.",
    "durationSec": 259200,
-   "unlockTheme": 8,
+   "unlockTheme": 6,
    "token": {
     "id": "tok_souffle_stack",
     "name": "Layer",

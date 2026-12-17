@@ -94,7 +94,7 @@
     300
    ]
   },
-  "levels": "Each of the 5 pop-ups gets a seeded level from 1 to 4. At least 2 pop-ups are always standing, so a Prank always has a target.",
+  "levels": "Each of the 5 pop-ups gets a seeded level from 1 to 4.",
   "stashCu": {
    "baseMin": 60,
    "baseMax": 240,
@@ -108,6 +108,15 @@
   }
  },
  "behavior": {
+  "flopRecoveryHours": {
+   "tidy": 2,
+   "joker": 6,
+   "hoarder": 8,
+   "sprinter": 4,
+   "dreamer": 24,
+   "guardian": 3
+  },
+  "flopRule": "A pop-up the player flopped stays flopped for the hours of the personality, then stands again. At most 3 of 5 can be flopped at once; with 3 flopped the rival is not drawn at random, so a random Prank always has a standing target.",
   "stashGrowthCuPerHour": 12,
   "stashMaxCu": 600,
   "prankTargetPick": "Pranks pick a random rival with weight 1; the player can switch to the revenge list or to a Pen Pal.",

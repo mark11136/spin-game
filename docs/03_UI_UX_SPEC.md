@@ -60,7 +60,7 @@ The game has one home. The page stands on top, the press sits below, and everyth
 - *Star bar:* 25 segments.
 - *Drums:* 3 paper drums behind glass, symbol size 84.
 - *Paperweights:* one glass dome per owned piece, empty outlines up to the cap.
-- *Companions:* 40 each, with a ring for awake time; asleep ones are curled up.
+- *Companions:* 44 each, with a ring for awake time; asleep ones are curled up.
 - *Pressure dial:* 132 × 44 stepper; long press opens the full dial; info icon explains the odds.
 - *Press button:* 168 × 76, the largest element. Label `press.button`; under it the Ink cost. Holding for 0.6 s opens Auto Press.
 - *Build button:* 76 × 64, shows the cheapest level's price and a fill bar; glows when affordable.
@@ -211,7 +211,7 @@ Format of every entry: purpose, wireframe, components and behavior, states, moti
 |   Uses 10 Ink per press                  |
 |   Higher Pressure uses more Ink...       |
 ```
-**States:** available; needs more Ink (grey with `press.pressure_needs`); locked by page. **Motion:** a brass needle swings. **Sounds:** sfx_press_pressure_up, sfx_press_pressure_down, sfx_ui_scroll_tick. **Haptics:** selection per step. **Strings:** `press.pressure`, `press.pressure_value`, `press.pressure_info`, `press.pressure_locked`, `press.pressure_needs`, `press.pressure_down`
+**States:** available; needs more Ink (grey with `press.pressure_needs`; normal for ×5 and up until Ink is banked); locked by page. **Motion:** a brass needle swings. **Sounds:** sfx_press_pressure_up, sfx_press_pressure_down, sfx_ui_scroll_tick. **Haptics:** selection per step. **Strings:** `press.pressure`, `press.pressure_value`, `press.pressure_info`, `press.pressure_locked`, `press.pressure_needs`, `press.pressure_down`
 
 ### 3.11 Prank flow
 **Purpose:** choose, launch, laugh.
@@ -227,7 +227,7 @@ Format of every entry: purpose, wireframe, components and behavior, states, moti
 |               Fwomp!  +200 Foil          |
 ```
 **Components:** target tabs, rival card, 5 targets of at least 64 × 64, doodle strip, result banner.
-**States:** random; revenge list (empty: `prank.no_revenge`); pals; blocked; already flopped; auto-choice after 6 s (a ring counts down).
+**States:** random; revenge list (from page 3; empty: `prank.no_revenge`); pals (from page 5); blocked; already flopped; auto-choice after 6 s (a ring counts down).
 **Motion:** rival's page slides in from the right (320 ms); plane loop 1.2 s; fold 460 ms; skippable after 0.8 s. **Sounds:** sfx_prank_start, sfx_prank_doodle, sfx_prank_fly, sfx_prank_flop, sfx_prank_sticker, sfx_prank_block, sfx_prank_giggle. **Haptics:** medium at the bonk, rigid when blocked. **Strings:** `prank.*`, `rival.*`
 
 ### 3.12 Flap Caper: cover choice
@@ -780,7 +780,7 @@ At most 12 haptic events per second. The switch in Settings turns all of them of
 
 ## 9. Accessibility
 
-- Touch targets at least 44 × 44 pt. Body text at least 15 pt, captions 13 pt only for secondary information.
+- Touch targets at least 44 × 44 pt. Body text at least 15 pt, captions 14 pt.
 - Text follows the system size up to 130%; panels scroll instead of clipping.
 - Contrast: 4.5 : 1 for text, 3 : 1 for icons and large text.
 - The nine symbols differ in outline, not only in color: circle, leaf, star with rays, triangle, rectangle with a lifted corner, half-dome, drop, square with a diagonal, crumpled ball. High contrast mode adds a thick ink outline and removes the pattern.

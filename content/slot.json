@@ -20,7 +20,7 @@
   "ftueHold": {
    "spinIndex": 30,
    "untilTheme": 3,
-   "note": "Scripted press 30 fires on press 30 or on the first press on page 3, whichever comes later. Random presses fill the gap."
+   "note": "Scripted press 30 fires on press 30 or on the first press on page 3, whichever comes later. Random presses fill the gap. Until it has fired, out_crumple3 has weight 0 in random draws."
   },
   "mercy": {
    "description": "If 14 presses in a row contain no triple, press 15 is drawn from triples only, with the same relative weights.",

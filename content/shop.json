@@ -496,7 +496,7 @@
      "amount": 60
     }
    ],
-   "unlockTheme": 4,
+   "unlockTheme": 5,
    "limit": {
     "perDay": 1
    },
@@ -688,7 +688,7 @@
   {
    "id": "trg_empty",
    "productId": "offer_refill",
-   "when": "Ink reaches 0 for the second time in one day and all free options have been shown first",
+   "when": "from page 5 on, Ink reaches 0 for the second time in one day and all free options have been shown first",
    "durationSec": 3600,
    "cooldownSec": 86400,
    "maxShows": null
@@ -753,8 +753,10 @@
  },
  "rules": {
   "maxPopupsPerSession": 1,
+  "firstOfferTheme": 5,
+  "paperweightsMayExceedCap": true,
   "neverDuring": [
-   "FTUE up to page 4",
+   "pages 1 to 4",
    "a Prank, Caper, Topsy Page or minigame",
    "the first 60 seconds of a session"
   ],

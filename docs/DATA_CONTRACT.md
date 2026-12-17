@@ -124,7 +124,7 @@ interface Economy {
   energy: { costPerPress: string; regenSeconds: number; regenAmount: number; capByTheme: { fromTheme: number; cap: number }[]; overflowAllowed: boolean; overflowMax: number; regenStopsAtCap: boolean; shakeTheBottle: { amount: number; perDay: number; resetUtcHour: number; description: string }; emptyBottleHelp: string[] };
   landmarkCost: { formula: string; slotShare: number[]; levelShare: number[]; anchors: { themeIndex: number; totalCu: number }[]; interpolation: string; overrides: { themeIndex: number; totalCu: number; reason: string }[]; totalCuTable: number[] };
   levels: { level: number; id: string; name: string; stars: number }[]; starsPerPage: number;
-  crisp: { windowFraction: number; perfectRebate: number; streakBonusPerPull: number; maxRebate: number; streakResetOn: string; companionWindowBonus: number; note: string };
+  crisp: { windowFraction: number; centerRange: [number, number]; tapBuildRebate: number; tapBuildCountsAsCrisp: boolean; tapBuildStreak: boolean; perfectRebate: number; streakBonusPerPull: number; maxRebate: number; streakResetOn: string; companionWindowBonus: number; note: string };
   prank: { successCu: number; blockedCu: number; revengeMultiplier: number; alreadyFloppedCu: number; doodles: string[]; appliesPressure: boolean };
   caper: { flaps: number; grid: [number, number]; noiseToWake: number; firstLiftSafe: boolean; wakePenaltyFraction: number; covers: CaperCover[]; clue: string; maxLifts: number; defaultCover: string; autoPickSeconds: number; cleanGetawayBonusCu: number; appliesPressure: boolean };
   shield: { capByTheme: { fromTheme: number; cap: number }[]; overflowReward: { type: "energy"; amount: number; note: string } };
@@ -139,12 +139,12 @@ interface Economy {
 }
 interface CaperCover { id: "thin" | "plump" | "bulging"; name: string; motherLodeCu: number; bigCu: number; bigCount: number; smallCu: number; smallCount: number; creakCount: number } // 1 + big + small + creak = flaps
 ```
-Use the tables, not the formulas. Doodles in `prank.doodles` are cosmetics without the prefix `doodle_`.
+Use the tables, not the formulas. Doodles in `prank.doodles` are cosmetics without the prefix `doodle_`; they are the ones rivals leave. The player's picker shows every owned doodle.
 
 Rounding: costs in Foil = `costCu × coinUnit`; rebates and smoothing = `round`; royalties = `floor`; scaled Ink from Foldlings = `round`, at least 1.
 
 ### 3.5 `progression.json`
-`features: { featureId: string; unlockTheme: number; trigger: string; name: string; why: string; introStepId: string }[]`. `introStepId` points to `tutorial.json`. Triggers: `start`, `page_start`, `page_complete`, `after_press_<n>`, `first_weight3`, `first_plane3`, `first_flap3`, `first_ink_empty`, `ink_at_least_20`, `after_first_fortune`, `ftue_press_30`.
+`features: { featureId: string; unlockTheme: number; trigger: string; name: string; why: string; introStepId: string }[]`. `introStepId` points to `tutorial.json`. Triggers: `start`, `page_start`, `page_complete`, `after_press_<n>`, `first_weight3`, `first_plane3`, `first_flap3`, `first_ink_empty`, `ink_at_least_20`, `after_build_<n>` (levels built on this page), `after_news`, `after_first_fortune`, `ftue_press_30`.
 
 ### 3.6 `chests.json`
 ```ts
@@ -156,7 +156,7 @@ interface ChestsFile {
   scrapBench: { id: string; name: string; cost: number; weeklyLimit: number; reward: Reward }[];
 }
 ```
-Odds are percentages per Stamp and add up to 100 when `cards > 0`. Guarantees are applied after the normal draw.
+`unlockTheme` only controls the Foil shelf of the shop. Granted or bought parcels can be opened from page 4 on. Odds are percentages per Stamp and add up to 100 when `cards > 0`. Guarantees are applied after the normal draw.
 
 ### 3.7 `cards.json`
 ```ts
@@ -237,7 +237,7 @@ interface Calendar {
 `disclosure`; `penPals { countByTheme, maxPals, gifts { sendPerDay, claimPerDay, reward, replyChancePerPalPerDay, sendThanks, expiresSeconds }, swaps { offersPerDay, maxRarity, missingStampChance, requestsPerDay, requestFillChanceByRarity, requestFillHours, giftDuplicatePerDay, giftDuplicateThanks } }`; `clubs { size, choices, switchCooldownSeconds, joinReward, memberActivity, weeklyGoal { pointSources: { metric, points }[], tiers: { points, rewards }[], minPlayerPointsToClaim }, leaderboard { clubsPerTable, rankRewards }, cheers }`.
 
 ### 3.13 `rivals.json`
-`names: string[]` (302), `clubNames: string[]` (64), `avatar` part lists, `personalities: { id, name, weight, description, stashFactor, paperweightChance, prankWeight, pagePace, doodle }[]`, `generation`, `behavior`, `backendSwap`.
+`names: string[]` (302), `clubNames: string[]` (64), `avatar` part lists, `personalities: { id, name, weight, description, stashFactor, paperweightChance, prankWeight, pagePace, doodle }[]`, `generation`, `behavior` (with `flopRecoveryHours` by personality), `backendSwap`.
 
 ### 3.14 `shop.json`
 `mode: "sandbox"`, `testModeLabel`, `dailyFree.cycle: Reward[][]`, `dripTray`, `goldPassGrant`, `products: { id, kind, name, description, usdReference, productType: "consumable" | "non_consumable" | "season", grants: Reward[], unlockTheme, limit: null | { perAccount?|perDay?|perWeek?|perMonth?|perSeason?: number }, placement: string[], badge: string | null }[]`, `triggers: { id, productId, when, durationSec, cooldownSec, maxShows }[]`, `welcomeBackGift`, `rules`. Products with empty `grants` are `pass_*` (see `goldPassGrant`) and `drip_tray` (pays the tray content).

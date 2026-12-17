@@ -151,7 +151,7 @@ Gold is never used for text on Cream.
 | U+E007 | Envelope | U+E00F | Club | U+E017 | Paw |
 
 ### Body and UI typeface: **Nunito** (SIL OFL)
-Weights 600, 700 and 800. Rounded ends match the display face, and it stays readable at 13 pt. Fallback stack: `Nunito, "SF Pro Rounded", system-ui, sans-serif`.
+Weights 600, 700 and 800. Rounded ends match the display face, and it stays readable at 14 pt. Fallback stack: `Nunito, "SF Pro Rounded", system-ui, sans-serif`.
 
 ### Type scale
 
@@ -165,7 +165,7 @@ Weights 600, 700 and 800. Rounded ends match the display face, and it stays read
 | button | Display | 20 / 24 | Primary buttons |
 | body-l | Nunito 700 | 17 / 24 | Speech bubbles |
 | body | Nunito 600 | 15 / 21 | Texts |
-| caption | Nunito 700 | 13 / 17 | Timers, hints |
+| caption | Nunito 700 | 14 / 18 | Timers, hints |
 
 Sentence case everywhere except PRESS, FREE, AUTO and TEST MODE.
 

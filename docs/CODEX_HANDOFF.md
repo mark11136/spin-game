@@ -103,13 +103,13 @@ interface GameServer {
 5. Free presses do not count as `ink_spent` but do count as `press`, for tokens and for Folds.
 6. Blot's free press counts all presses, also free ones; the counter is saved.
 7. If Topsy Evening changes a weight, the odds panel must show the changed table.
-8. The mercy counter ignores scripted presses. Three Crumples on page 1 or 2 from a random press are allowed and work normally.
+8. The mercy counter ignores scripted presses. Until the scripted Crumple triple has fired, `out_crumple3` has weight 0 in random draws.
 
 **Ink and time**
 9. Keep Ink as a whole number plus the timestamp of the last drop. On load: add `floor(elapsed / 480)` up to the cap, move the timestamp by whole drops. At or above the cap the timestamp follows the clock.
 10. Leaky Inkwell: integrate regeneration over the event windows inside the elapsed time, also offline.
 11. If the clock jumps back, keep the larger of saved and current time for regeneration, daily resets and events, and show the clock notice once. Forward jumps are accepted.
-12. Day borders are 00:00 UTC. Event borders come from the calendar. Show all times as countdowns, never as clock times.
+12. Day borders are 00:00 UTC, also for the weekly Errand meter (Monday 00:00). Events and the Book Club week change on Monday 08:00 UTC, together with the calendar. Both are intended. Show all times as countdowns, never as clock times.
 
 **Pages**
 13. Leftover Foil keeps its number at a page turn.
@@ -164,14 +164,33 @@ Fresh install, no masters in `art/source/`, English, sound on.
 8. Around **press 14 to 17** page 1 (420 CU in total) is finished: Grand Pop, +25 Ink, +2,000 Foil, page curl.
 9. Page 2, Lantern Quay (720 CU). The Foldling tray opens, already counting the Folds printed on page 1, plus 4 as a gift. The player picks Crane or Frog. **Press 21** (three Origami Squares, +5) finishes the first Foldling. The Atlas Index opens once.
 10. **Press 30** is scripted as three Crumples and is held back until page 3. Random presses continue. After press 40 Auto Press is offered.
-11. About **8:00** page 2 is finished. Page 3, Windmill Meadows: Margin News with Juno's Prank, free smoothing, choice to keep the doodle. Then the Fortune Folder, Errands and Pressure ×2.
-12. The first press on page 3 is the held Crumple triple: the Topsy Page with 6 free, doubled presses.
+11. About **8:00** page 2 is finished. The first press on page 3, Windmill Meadows, is the held Crumple triple: the Topsy Page with 6 free, doubled presses.
+12. After 2 levels have been built on page 3, the Margin News appears as a scripted scene that ignores the absence rules: Juno flopped the pop-up built last. Smoothing is free, the doodle can be kept. Then come the Fortune Folder, Errands, the Desk Calendar and Pressure ×2.
 
 At no point does a purchase, an offer or a permission dialog appear.
 
 **Test:** an automated run that always plays sensibly reaches page 3 with between 30 and 60 presses and never has less than 10 Ink before that.
 
-## 7. Reference tools
+## 7. Acceptance checklist for 1.0
+
+The human gives you a separate build prompt with the full Definition of Done; save it as `docs/CODEX_BUILD_PROMPT.md`. If it is missing, this list is the minimum, taken from Charter §7 and §9.
+
+- [ ] Fresh install plays from first launch to page 5 without developer tools, exactly as in section 6
+- [ ] All 300 pages load and render; contact sheets are checked
+- [ ] Press, pull-tabs, Pranks, Capers, Paperweights, Margin News, Foldlings, Topsy Page and Bookmarks work end to end
+- [ ] Both albums, all 8 parcels, swaps, Scrap Bench, 3 companions, Pen Pals and Book Club work
+- [ ] All 41 event types and 9 minigames run on schedule with a debug clock over 12 months
+- [ ] Daily systems, Ribbons, inbox and notifications work
+- [ ] The shop works in `sandbox` and in `hidden` mode; no network calls in either
+- [ ] Odds screens match the content files
+- [ ] 60 fps on a mid-range 2021 Android phone, never under 30 on low-end; interactive in under 5 s; download up to 150 MB
+- [ ] Fully playable offline; killing the app at any moment loses nothing; old saves migrate
+- [ ] Touch targets of at least 44 pt, reduced motion, separate sound switches, tap build, left-handed layout
+- [ ] No placeholders, dead buttons or missing textures
+- [ ] Validator, unit tests, simulation bands and the screenshot tour pass
+- [ ] Android and iOS projects build, or are ready with documented steps; licenses are recorded
+
+## 8. Reference tools
 
 | Tool | Use |
 |---|---|
@@ -181,6 +200,6 @@ At no point does a purchase, an offer or a permission dialog appear.
 
 They are plain JavaScript without dependencies, written for clarity, not as production code.
 
-## 8. Open questions
+## 9. Open questions
 
 None. If you find a gap, choose the simplest solution that fits the four pillars, put the number into `content/`, and log it in `docs/DECISIONS.md`.

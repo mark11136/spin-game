@@ -1,5 +1,6 @@
 {
  "version": 1,
+ "unlockThemeNote": "unlockTheme only controls when a parcel appears on the Foil shelf of the shop. Granted or bought parcels can always be opened once Stamps are unlocked on page 4.",
  "displayNameSingular": "Parcel",
  "oddsUnit": "percent per Stamp",
  "rules": {

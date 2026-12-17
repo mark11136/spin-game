@@ -512,7 +512,7 @@
      "amount": 40
     }
    ],
-   "resets": "Monday 00:00 UTC"
+   "resets": "Monday 00:00 UTC, together with the daily reset"
   },
   "readingPointsPerErrand": 25,
   "scaleNote": "press and ink_spent count Pressure, so ten presses at x5 count as fifty.",

@@ -282,7 +282,7 @@ Port `tools/simulate-reference.mjs` to TypeScript so that it runs the **real** `
 - **How targets are measured:** mean over at least 5 seeds. A page's day is the moment its last level is built. An empty-bottle moment is a session that ends with less than 1 Ink. Steps claimed is claimed steps ÷ all steps, averaged over every event instance the player could join.
 - **Pass or fail:** every value inside its band in `simulation.bands`. The command exits with an error if one fails (`--check`).
 - **Simplifications of the reference tool:** swaps and club points are averages; Butterfly, Tortoise, Boat and Dragon Foldlings, club leaderboards and tournament rank rewards are left out, so real income is a few percent higher.
-- **Extra tests:** the same seed gives the same result; expected value per Ink differs by less than 1% between Pressure settings over 5 million presses; no balance is ever negative; a player who never claims anything optional still finishes page 25 within 60 days.
+- **Extra tests:** the same seed gives the same result; expected Foil and Ink per Ink spent differ by less than 1% between Pressure settings over 5 million presses; no balance is ever negative; a player who never claims anything optional still finishes page 25 within 60 days.
 
 ## 7. Shop catalog (sandbox)
 
@@ -305,9 +305,9 @@ TEST MODE only. The label "TEST MODE. No real money is charged." is on the shop 
 | Apprentice Kit | $2.99 | 150 Ink, 2,500 CU, Hatbox, 2 × tart | 4 | 1 per account | shop, offer |
 | Collector’s Satchel | $9.99 | Steamer Trunk, Hatbox, Hatbox, 150 Ink | 8 | 2 per week | shop |
 | Friends of the Press | $4.99 | 3 × feast, 150 companion XP, 80 Ink | 6 | 2 per week | shop |
-| Builder’s Toolbox | $4.99 | 4,500 CU, 1 Paperweight, 60 Ink | 6 | 2 per week | shop |
+| Builder’s Toolbox | $4.99 | 4,500 CU, 3 Paperweights, 60 Ink | 6 | 2 per week | shop |
 | Weekend Satchel | $9.99 | 500 Ink, 6,000 CU, Steamer Trunk | 8 | 1 per week | offer, shop |
-| Emergency Ink | $0.99 | 60 Ink | 4 | 1 per day | empty bottle |
+| Emergency Ink | $0.99 | 60 Ink | 5 | 1 per day | empty bottle |
 | Finishing Touch | $1.99 | 3,000 CU, 30 Ink | 6 | 2 per week | offer |
 | Welcome Back Parcel | $2.99 | 200 Ink, 3,000 CU, Hatbox | 6 | 1 per month | offer |
 | Event Pocket | $4.99 | 260 Ink, 2 × tart | 8 | 2 per week | event, offer |
@@ -325,7 +325,7 @@ TEST MODE only. The label "TEST MODE. No real money is charged." is on the shop 
 | Offer | Appears when | Stays | Waits before returning |
 |---|---|---|---|
 | Apprentice Kit | page 5 is reached for the first time | 48 h | shown up to 3 times, then only in the shop |
-| Emergency Ink | Ink reaches 0 for the second time in one day and all free options have been shown first | 1 h | 1 days |
+| Emergency Ink | from page 5 on, Ink reaches 0 for the second time in one day and all free options have been shown first | 1 h | 1 days |
 | Finishing Touch | exactly one pop-up level is missing on the page and Foil covers less than 50% of it | 2 h | 3 days |
 | Weekend Satchel | first session after Friday 08:00 UTC from page 8 on | 72 h | 7 days |
 | Welcome Back Parcel | first session after 7 or more days away, shown after the free welcome-back gift | 24 h | 30 days |
@@ -333,7 +333,7 @@ TEST MODE only. The label "TEST MODE. No real money is charged." is on the shop 
 | Chapter Celebration | a chapter finale is completed | 24 h | 7 days |
 
 **Fairness principles**
-1. At most one offer popup per session, never in the first 60 seconds, never during a Prank, Caper, Topsy Page or minigame, never before page 5.
+1. At most one offer popup per session, never in the first 60 seconds, never during a Prank, Caper, Topsy Page or minigame, never on pages 1 to 4.
 2. Free help always comes before paid help on the empty-bottle sheet.
 3. The close button is visible from the first frame and at least 44 pt.
 4. No false scarcity: no invented stock, no countdown that restarts, no guilt on the decline button.

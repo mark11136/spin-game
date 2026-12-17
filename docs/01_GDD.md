@@ -32,7 +32,7 @@ Master design document. It ranks directly below `docs/00_PROJECT_CHARTER.md`. Ev
 |---|---|---|
 | Slot machine with spins | The Rumblepress prints three stamps from three ink drums | It is a tool, not a casino object. It never prints a blank: every press pays at least 3 CU. The result is drawn first and the drums show it |
 | Spin energy | **Ink** in a glass bottle that fills drop by drop | Visible as liquid, shaken once a day for a bonus, used at any amount above zero |
-| Bet multiplier | **Pressure** dial, ×1 to ×100 | Expected value per Ink is identical at every setting, and the game says so |
+| Bet multiplier | **Pressure** dial, ×1 to ×100 | Expected Foil and Ink per Ink spent are identical at every setting, and the game says so |
 | Buy and upgrade buildings | **Pull-tabs**: every level is a pull gesture | A gold zone rewards a clean release with a Foil rebate; a bad release still builds |
 | Attack with a weapon | **Prank**: a paper plane flops a pop-up and leaves a doodle | No level is ever lost; the victim can keep the doodle as a sticker |
 | Raid by digging three holes or matching vault tiles | **Flap Caper**: lift flaps in a 4 × 3 grid, follow arrows, leave before the cat wakes | Deduction plus push-your-luck; you choose the risk by choosing the cover, and you decide when to leave |
@@ -110,7 +110,7 @@ The arc: **1–3** Crumple looks like a thief. **4–9** we learn he was page ze
 | Ink needed in the bottle | 0 | 20 | 40 | 80 | 200 | 500 | 1,500 | 4,000 |
 | Unlocks at page | 1 | 3 | 4 | 6 | 10 | 20 | 40 | 75 |
 
-A press costs 1 Ink × Pressure and multiplies Foil, Ink, Prank payouts, Caper loot and event tokens marked `scalesWithPressure`. It does not multiply Paperweights or Folds. Folds remember the Pressure they were made at (section 15.2). Expected value per Ink is the same at all settings; high Pressure means fewer, bigger and less predictable results. If Ink falls below the needed amount, the dial steps down by itself and shows a small toast.
+A press costs 1 Ink × Pressure and multiplies Foil, Ink, Prank payouts, Caper loot and event tokens marked `scalesWithPressure`. It does not multiply Paperweights or Folds. Folds remember the Pressure they were made at (section 15.2). Expected Foil and Ink per Ink spent are the same at all settings; high Pressure means fewer, bigger and less predictable results, and fewer Paperweights and Folds (each Fold is then worth more). **Settings from ×5 up are for banked Ink:** the bottle's own cap is 50 to 100, so they open after gifts, events, page rewards or purchases have filled it beyond the cap. This is intended. The dial shows the needed amount and the sources. If Ink falls below the needed amount, the dial steps down by itself and shows a small toast.
 
 **Ink**
 - 1 drop every 8 minutes (180 per day).
@@ -157,7 +157,7 @@ One art image per pop-up is enough: levels 1–3 are masks of the final image pl
 
 **Trigger.** Three Prank Planes.
 
-**Target.** A random rival's page slides in. A row at the top lets the player switch to the **revenge list** (last 20 pranksters, 72 hours each) or to a **Pen Pal**. Standing pop-ups show a dotted ring. If the player does nothing for 6 seconds, the center pop-up is chosen.
+**Target.** A random rival's page slides in. A row at the top lets the player switch to the **revenge list** (last 20 pranksters, 72 hours each) or to a **Pen Pal**. Standing pop-ups show a dotted ring. The revenge tab is visible from page 3 and the Pen Pal tab from page 5. If the player does nothing for 6 seconds, the center pop-up is chosen.
 
 **Presentation, 4.2 s in total, skippable by tapping after 0.8 s.**
 1. Choose a doodle (last one is preselected) and tap a pop-up.
@@ -173,6 +173,8 @@ One art image per pop-up is enough: levels 1–3 are masks of the final image pl
 | Rival has a Paperweight: the plane bounces off with a glassy *ding* | 15 CU |
 | Target already flopped (only possible from the revenge list or Pen Pals) | 25 CU |
 | Revenge target | × 1.5 |
+
+A rival's flopped pop-up stands up again after 2 to 24 hours, depending on personality. At most 3 can be flopped at once, and such rivals are not drawn at random.
 
 A rival blocks with the chance of their personality, 8% to 55%, about 26% on average. The player knows the chance is a property of the rival: a small glass icon appears on rivals who blocked recently.
 
@@ -212,11 +214,11 @@ A rival blocks with the chance of their personality, 8% to 55%, about 26% on ave
 
 ## 7. Paperweights and defense
 
-- **Cap:** 3, then 4 from page 20 and 5 from page 60. A Paperweight above the cap becomes 1 Ink × Pressure.
+- **Cap:** 3, then 4 from page 20 and 5 from page 60. A Paperweight above the cap becomes 1 Ink × Pressure. Only Paperweights bought in the shop may exceed the cap.
 - **Block.** A Paperweight is used up when a Prank hits. The plane hits glass, the Paperweight wobbles, glows and rolls off the page. The rival gets a bump on the nose.
 - **Revenge.** Every Prank and Caper against the player adds its author to the revenge list for 72 hours.
 
-**Margin News (while you were away).** On return after at least 1 hour, a small newspaper unfolds with up to 4 headlines: Pranks, blocks, Capers, and one nice thing (a Pen Pal gift, a Bookmark total or a fortune). Each Prank headline has a Return button and a **Keep the Doodle** button, which pays 10 CU and adds the sticker to the player's doodle book.
+**Margin News (while you were away).** On return after at least 1 hour, a small newspaper unfolds with up to 4 headlines: Pranks, blocks, Capers, and one nice thing (a Pen Pal gift from page 5, a Bookmark total from page 9, otherwise a fortune line). Each Prank headline has a Return button and a **Keep the Doodle** button, which pays 10 CU and adds the sticker to the player's doodle book.
 
 Tuning, all in `economy.json` `whileAway`:
 
@@ -260,7 +262,7 @@ The plan for an absence is seeded when the app closes, so notifications and the 
 
 **Rarity.** 1 to 5 stars, shown by stars and by a different perforation shape. Per album: 34 with 1 star, 26 with 2 stars, 22 with 3 stars, 17 with 4 stars, 9 with 5 stars. Nine Stamps per album are **Gilded** (foil edge).
 
-**Parcels** (`content/chests.json`; these odds are shown in the game)
+**Parcels** (`content/chests.json`; these odds are shown in the game). A parcel's `unlockTheme` only decides when it appears on the Foil shelf; parcels from rewards can be opened from page 4 on
 
 | Parcel | Stamps | 1★ | 2★ | 3★ | 4★ | 5★ | Guarantee | Foil price | Per day |
 |---|---|---|---|---|---|---|---|---|---|
@@ -344,9 +346,10 @@ Reaching the page listed unlocks the feature. The order follows one rule: a new 
 | 2 | page start | Foldlings | First original mechanic, once the basics are automatic. |
 | 2 | after press 40 | Auto Press | Offered only after the hand has learned the rhythm. |
 | 2 | page start | Atlas Index | Needed as soon as there are two pages. |
-| 3 | page start | Rivals prank you | Starts after the player owns something worth flopping and knows Paperweights. |
-| 3 | page start | Fortune Folder | The first reason to come back tomorrow. |
+| 3 | after build 2 | Rivals prank you | Starts after the player owns something worth flopping and knows Paperweights. |
+| 3 | after news | Fortune Folder | The first reason to come back tomorrow. |
 | 3 | after first fortune | Errands | Gives session goals once the loop is known. |
+| 3 | after first fortune | Desk Calendar | A second reason to return, right after the first. |
 | 3 | ink at least 20 | Pressure dial | Choice appears when Ink is plentiful. |
 | 3 | ftue press 30 | Topsy Page | Scripted first time, so that everyone sees the biggest joke on day one. |
 | 4 | page start | Stamps and Parcels | Collection starts after three completed pages. |
@@ -390,15 +393,17 @@ The first 30 presses are scripted in `content/slot.json` `ftueScript`. Payouts f
 | 5:00 | Page 2. Foldlings introduced: 4 free Folds, choose Crane or Frog | 18–21 | Foldlings |
 | 6:00 | Origami triple completes the first Foldling. Atlas Index opens once | 21–24 | Map |
 | 8:00 | Page 2 finishes. Auto Press is offered after press 40 | 25–40 | Auto Press |
-| 9:00 | Page 3 starts with Margin News: Juno flopped one pop-up. Smoothing is free, the doodle can be kept, the Return button is there | – | Defense, revenge |
-| 10:00 | Fortune Folder, then Errands | – | Daily habit |
-| 11:00 | Pressure ×2 unlocks | – | Pressure |
-| 11:30 | Press 30 has been held back if needed until page 3: three Crumples, the first Topsy Page | 30 | The big joke |
+| 9:00 | Page 3. The first press is the held-back scripted press 30: three Crumples, the first Topsy Page | 30 | The big joke |
+| 10:00 | After two levels are built, the Margin News appears as a scripted scene: Juno flopped the newest pop-up. Smoothing is free, the doodle can be kept, the Return button is there | – | Defense, revenge |
+| 11:00 | Fortune Folder, then Errands and the Desk Calendar | – | Daily habit |
+| 12:00 | Pressure ×2 unlocks | – | Pressure |
 | 14:00 | Page 3 finishes; page 4 opens Stamps with a free Brown Parcel | – | Collection |
 
-**Holding rule.** Scripted press 30 (three Crumples) fires on press 30 or on the first press on page 3, whichever comes later. Until then, ordinary random presses fill the gap.
+**Holding rule.** Scripted press 30 (three Crumples) fires on press 30 or on the first press on page 3, whichever comes later. Until then, ordinary random presses fill the gap, and three Crumples cannot appear in them.
 
-**Skip-safe.** A Skip button appears from the second bubble. Skipping marks the steps of page 1 as done and grants their rewards. Closing the app mid-step restarts that step. No tutorial state can block the press, building or travel.
+**Skip-safe.** A Skip button appears from the second bubble. Skipping marks the steps of page 1 as done; balances and pop-ups stay as they are. Closing the app mid-step restarts that step. No tutorial state can block the press, building or travel.
+
+**Guides.** Marble, Snip and Blot speak in some early steps as portraits. They are still locked as companions.
 
 **Nothing is sold** before page 4, and no offer appears before page 5.
 
@@ -411,11 +416,11 @@ The first 30 presses are scripted in `content/slot.json` `ftueScript`. Payouts f
 
 1. Tap a pop-up (or the Build button, which picks the cheapest affordable one). A tab slides out with the price.
 2. Drag the tab to the right. The pop-up rises in step with the finger and the paper creaks.
-3. A **gold zone** covers 18% of the track, centered at a seeded position between 60% and 90%.
+3. A **gold zone** covers 18% of the track, centered at a seeded position between 55% and 85%, so that even the widened zone ends before 97%.
 4. Release inside the gold zone: **Crisp!** The pop-up snaps up and returns 5% of the price. Each further crisp pull in a row adds 1%, up to 10%.
 5. Release anywhere else: the pop-up still builds fully. Only the rebate is missing and the streak ends.
 6. Marble's perk adds 6 percentage points to the gold zone.
-7. **Quick pull:** in Settings > Comfort, tabs can be replaced by taps. A tap build counts as crisp with a fixed 3% rebate and no streak.
+7. **Quick pull:** in Settings > Comfort, tabs can be replaced by taps. A tap build counts as crisp with a fixed 3% rebate and no streak. It raises the `crisp_pull` metric, so events, Errands and Ribbons work; in the Crisp Contest it earns the base 10 Creases. The guaranteed crisp pull of the tutorial starts a normal streak.
 
 Holding the tab pulses the gold zone so it can also be found by its moving notch, not only by color.
 
@@ -462,7 +467,7 @@ Chance: 5 in 998 presses, about once every 200. The Topsy Evening event makes it
 ### 15.5 Doodles
 *Why it is fun: being pranked leaves you with a moustache you may want to keep.*
 
-Every Prank leaves one of 10 doodles on the target. The victim can peel it off while smoothing, or keep it for 10 CU and a place in the doodle book. Kept doodles can be used in the player's own Pranks and worn as a portrait badge.
+Every Prank leaves one of 10 doodles on the target. The victim can peel it off while smoothing, or keep it for 10 CU and a place in the doodle book. Rivals use the six basic doodles. Kept doodles are owned from then on, can be used in the player's own Pranks and worn as a portrait badge.
 
 ### 15.6 The Flap Caper
 Described in section 6. It counts as an original mechanic because it combines directional deduction, a noise limit and a free choice of when to leave.

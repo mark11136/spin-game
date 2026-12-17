@@ -26,3 +26,5 @@ Format: date · agent · decision · reason.
 | 20 | 2026-12-17 | Claude | Expected age rating is 16+, with 18+ possible. | PEGI has rated paid random items 16 by default since June 2026; the Press may count as simulated gambling. |
 | 21 | 2026-12-17 | Claude | Display font is derived from Baloo 2 and renamed Pop Atlas Display; UI font is Nunito. | Sturdy, round, wide language support, open license. |
 | 22 | 2026-12-17 | Claude | No push: the repository has no remote. | Listed in `docs/HUMAN_TODO.md`. |
+| 23 | 2026-12-17 | Claude | Supersedes 22: the project moved to its GitHub repository; the bible is on the branch `docs/game-bible`. | The owner moved the session there. |
+| 24 | 2026-12-17 | Claude | An independent review found 20 gaps and contradictions; all were fixed in the GDD, the data, or both. Main changes: the first Margin News appears after two levels on page 3, all minigames open on page 6, offers start on page 5, rivals recover from flops after 2 to 24 hours, random Crumple triples wait for the scripted one, the claim about Pressure covers Foil and Ink only. | Codex cannot ask questions, so every rule must be complete and consistent. |

@@ -13,7 +13,7 @@
 | Accounts, chat, user content | None. The player name stays on the device |
 | Cash-out, prizes with value, trading for money | None, and never planned |
 | Randomized items | Yes: the Press, parcels, Fortune Folder, some minigames |
-| Randomized items for money | Designed, but not purchasable in 1.0 |
+| Randomized items for money | No real money is charged. In `sandbox` mode the shop shows bundles with parcels under the TEST MODE label; in `hidden` mode they do not appear. Answer rating questionnaires for the mode you submit |
 
 ## 2. Plain statement on gambling
 
@@ -26,7 +26,7 @@ The long store description adds: "It offers no real-money gambling."
 **Why care is needed anyway.** A three-drum machine with a multiplier can be seen as simulated gambling even though nothing of value can be won. Our design lowers that risk, but a reviewer or rating board makes the decision:
 - The machine is a printing press with its own symbols, no casino vocabulary, no coins falling from a slot, no cards, dice or roulette.
 - Every press pays something, so there is no losing result.
-- Pressure never changes expected value, and the game says so.
+- Pressure never changes the odds or the expected Foil and Ink per Ink spent, and the game says so.
 - All odds are public in the game.
 
 Do not describe the game as "slots", "casino" or "jackpot" anywhere, including keywords, ads and review notes.

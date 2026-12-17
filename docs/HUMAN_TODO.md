@@ -4,7 +4,8 @@ Only a person can do these. Agents append; the owner checks off.
 
 ## Now (step 2)
 - [ ] Create the 35 images in `docs/09_ART_PROMPTS_CHATGPT.md`, pick the best versions, save them in `art/source/`, commit.
-- [ ] Create a remote repository if you want a backup or if Codex works in the cloud, then push. None is configured.
+- [ ] Merge the branch `docs/game-bible` into `main` before Codex starts, or tell Codex to work from that branch.
+- [ ] Give Codex its build prompt with the full Definition of Done (the charter refers to it). A minimum checklist is in `docs/CODEX_HANDOFF.md` section 7.
 
 ## Before release (blocking)
 - [ ] **Trademark and store-name search for "Pop Atlas"** in classes 9, 28 and 41 (US, EU, UK and your launch countries) and on the App Store and Google Play. No search has been made. Backups: Popfold, Unfoldia.

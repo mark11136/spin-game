@@ -393,7 +393,7 @@ A side game with its own scene.
 *X marks several spots.* Every footprint number is a small, solvable secret.
 
 - **Rules:** A map has been torn into 25 pieces and laid face down. Turn pieces, read the footprints, and find three treasures before the lantern oil runs out.
-- **Duration:** 72 h · **From page:** 8 · **Token:** Map Scraps
+- **Duration:** 72 h · **From page:** 6 · **Token:** Map Scraps
 - **Earned by:** minigame_score × 1
 - **Ladder (20 steps):** 50 → 220 CU; 120 → 35 Ink; 200 → Plain Envelope; 290 → 290 CU; 390 → 2 Ginger Crumb; 490 → 48 Ink; 600 → 350 CU; 720 → 1 Paperweight; 830 → Plain Envelope; 960 → Brown Parcel; 1,100 → 440 CU; 1,200 → 67 Ink; 1,350 → 4 Folds; 1,500 → 510 CU; 1,600 → Plain Envelope; 1,750 → 80 Ink; 1,900 → 1 Jam Tart; 2,050 → 590 CU; 2,200 → Brown Parcel; 2,350 → Hatbox
 - **UI:** accent #B5893B. Banner: A torn treasure map laid on a wooden table, some pieces face down, dotted footprints leading off the edge. Icon: A torn map corner with a red cross.
@@ -402,7 +402,7 @@ A side game with its own scene.
 *Two odd buttons make one good one.* Tidying up has never clicked so nicely.
 
 - **Rules:** Slide matching buttons together to make bigger, fancier ones. Fill the tailor’s orders before the box is full.
-- **Duration:** 72 h · **From page:** 8 · **Token:** Stitches
+- **Duration:** 72 h · **From page:** 6 · **Token:** Stitches
 - **Earned by:** minigame_score × 1
 - **Ladder (20 steps):** 20 → 220 CU; 45 → 35 Ink; 75 → Plain Envelope; 110 → 290 CU; 150 → 2 Ginger Crumb; 190 → 48 Ink; 230 → 350 CU; 280 → 1 Paperweight; 320 → Plain Envelope; 370 → Brown Parcel; 420 → 440 CU; 470 → 67 Ink; 520 → 4 Folds; 570 → 510 CU; 630 → Plain Envelope; 680 → 80 Ink; 740 → 1 Jam Tart; 800 → 590 CU; 850 → Brown Parcel; 910 → Hatbox
 - **UI:** accent #E26D9F. Banner: An open tin sewing box overflowing with shiny buttons sorted by size, a mouse tailor holding an order slip. Icon: Two pink buttons merging into one gold button.
@@ -411,7 +411,7 @@ A side game with its own scene.
 *Gravity does the paperwork.* You build the luck before you drop it.
 
 - **Rules:** Flip the little paddles, then drop the marble through the rain gutters. Aim it into the cup that fills your row.
-- **Duration:** 72 h · **From page:** 8 · **Token:** Marbles
+- **Duration:** 72 h · **From page:** 6 · **Token:** Marbles
 - **Earned by:** minigame_score × 1
 - **Ladder (20 steps):** 30 → 220 CU; 70 → 35 Ink; 120 → Plain Envelope; 170 → 290 CU; 230 → 2 Ginger Crumb; 290 → 48 Ink; 360 → 350 CU; 430 → 1 Paperweight; 500 → Plain Envelope; 570 → Brown Parcel; 650 → 440 CU; 720 → 67 Ink; 800 → 4 Folds; 880 → 510 CU; 970 → Plain Envelope; 1,050 → 80 Ink; 1,150 → 1 Jam Tart; 1,250 → 590 CU; 1,300 → Brown Parcel; 1,400 → Hatbox
 - **UI:** accent #3FA7D6. Banner: A wall of crisscrossing copper rain gutters and little paddles, one shiny marble about to fall, cups below. Icon: A blue marble on a copper gutter.
@@ -429,7 +429,7 @@ A side game with its own scene.
 *Do not slam the oven door.* A wobbly tower and one held breath.
 
 - **Rules:** Golden layers swing above the plate. Tap to drop each one. Overhang is trimmed, perfect drops puff the tower back up.
-- **Duration:** 72 h · **From page:** 8 · **Token:** Layers
+- **Duration:** 72 h · **From page:** 6 · **Token:** Layers
 - **Earned by:** minigame_score × 1
 - **Ladder (20 steps):** 35 → 220 CU; 90 → 35 Ink; 150 → Plain Envelope; 220 → 290 CU; 290 → 2 Ginger Crumb; 370 → 48 Ink; 450 → 350 CU; 530 → 1 Paperweight; 620 → Plain Envelope; 710 → Brown Parcel; 800 → 440 CU; 900 → 67 Ink; 1,000 → 4 Folds; 1,100 → 510 CU; 1,200 → Plain Envelope; 1,300 → 80 Ink; 1,400 → 1 Jam Tart; 1,500 → 590 CU; 1,650 → Brown Parcel; 1,750 → Hatbox
 - **UI:** accent #F4A259. Banner: A wobbling tower of golden layers on a tiny plate reaching the kitchen ceiling, a chef’s hat on top. Icon: A tall golden stack on a blue plate.

@@ -304,6 +304,10 @@
  "starsPerPage": 25,
  "crisp": {
   "windowFraction": 0.18,
+  "centerRange": [ 0.55, 0.85 ],
+  "tapBuildRebate": 0.03,
+  "tapBuildCountsAsCrisp": true,
+  "tapBuildStreak": false,
   "perfectRebate": 0.05,
   "streakBonusPerPull": 0.01,
   "maxRebate": 0.1,
@@ -324,6 +328,7 @@
    "clown_nose",
    "monocle"
   ],
+  "doodlesNote": "These six are the doodles that simulated rivals leave. The player may use every doodle cosmetic that is owned.",
   "appliesPressure": true
  },
  "caper": {
