@@ -1,0 +1,863 @@
+{
+ "version": 1,
+ "epoch": "2026-01-05T08:00:00Z",
+ "epochNote": "A Monday. All event boundaries are UTC.",
+ "resolve": {
+  "weekIndex": "floor((now - epoch) / 604800), and floor toward minus infinity for dates before the epoch",
+  "slotEvent": "rotation[mod(weekIndex, rotation.length)]; null means the slot is empty that week",
+  "slotStart": "epoch + weekIndex * 604800 + startHour * 3600",
+  "slotEnd": "slotStart + eventType.durationSec",
+  "instanceId": "<eventTypeId>@<slotStart as unix seconds>",
+  "spillover": "Also evaluate weekIndex - 1, because slots may run past the end of the week."
+ },
+ "weeklyTemplate": [
+  {
+   "id": "main_a",
+   "layer": "main",
+   "startHour": 0,
+   "rotation": [
+    "evt_lantern_trail",
+    "evt_comet_post",
+    "evt_button_hunt",
+    "evt_kettle_boil",
+    "evt_comet_post",
+    "evt_lantern_trail",
+    "evt_kettle_boil",
+    "evt_button_hunt"
+   ],
+   "note": "Token track, Monday 08:00 to Wednesday 08:00"
+  },
+  {
+   "id": "main_b",
+   "layer": "main",
+   "startHour": 48,
+   "rotation": [
+    "evt_button_hunt",
+    "evt_kettle_boil",
+    "evt_lantern_trail",
+    "evt_comet_post",
+    "evt_kettle_boil",
+    "evt_button_hunt",
+    "evt_comet_post",
+    "evt_lantern_trail"
+   ],
+   "note": "Token track, Wednesday 08:00 to Friday 08:00"
+  },
+  {
+   "id": "main_weekend",
+   "layer": "main",
+   "startHour": 96,
+   "rotation": [
+    "evt_snail_route",
+    "evt_bubble_break",
+    "evt_shadow_match",
+    "evt_beanstalk_dare",
+    "evt_moon_pond",
+    "evt_torn_map",
+    "evt_button_box",
+    "evt_marble_gutter",
+    "evt_souffle_stack"
+   ],
+   "note": "Minigame, Friday 08:00 to Monday 08:00"
+  },
+  {
+   "id": "side_mon",
+   "layer": "side",
+   "startHour": 0,
+   "rotation": [
+    "evt_glue_sale",
+    "evt_parcel_market",
+    "evt_first_class_day",
+    "evt_companion_picnic",
+    "evt_glue_sale",
+    "evt_scrap_fair",
+    "evt_parcel_market",
+    "evt_golden_post"
+   ],
+   "note": "24 h"
+  },
+  {
+   "id": "side_tue",
+   "layer": "side",
+   "startHour": 24,
+   "rotation": [
+    "evt_crisp_contest",
+    "evt_set_sprint",
+    "evt_grand_opening",
+    "evt_best_in_show",
+    "evt_crisp_contest",
+    "evt_grand_opening",
+    "evt_set_sprint",
+    "evt_best_in_show"
+   ],
+   "note": "48 h"
+  },
+  {
+   "id": "side_thu",
+   "layer": "side",
+   "startHour": 72,
+   "rotation": [
+    "evt_first_class_day",
+    "evt_build_relay",
+    "evt_parcel_market",
+    "evt_glue_sale",
+    "evt_build_relay",
+    "evt_first_class_day",
+    "evt_companion_picnic",
+    "evt_build_relay"
+   ],
+   "note": "24 h"
+  },
+  {
+   "id": "side_weekend",
+   "layer": "side",
+   "startHour": 96,
+   "rotation": [
+    "evt_prank_league",
+    "evt_crumple_tantrum",
+    "evt_chapter_challenge",
+    "evt_quiet_paws",
+    "evt_ink_tide",
+    "evt_paper_quilt",
+    "evt_prank_league",
+    "evt_quiet_paws"
+   ],
+   "note": "48 h or 72 h"
+  },
+  {
+   "id": "side_sun",
+   "layer": "side",
+   "startHour": 144,
+   "rotation": [
+    "evt_ink_derby",
+    "evt_golden_post",
+    null,
+    "evt_glue_sale",
+    "evt_ink_derby",
+    null,
+    "evt_scrap_fair",
+    "evt_ink_derby"
+   ],
+   "note": "24 h; empty when the weekend club event runs 72 h"
+  },
+  {
+   "id": "login",
+   "layer": "login",
+   "startHour": 0,
+   "rotation": [
+    "evt_seven_letters",
+    null,
+    null,
+    null,
+    "evt_seven_letters",
+    null,
+    null,
+    null
+   ],
+   "note": "168 h"
+  },
+  {
+   "id": "login_mid",
+   "layer": "login",
+   "startHour": 24,
+   "rotation": [
+    null,
+    null,
+    "evt_candle_streak",
+    null,
+    null,
+    null,
+    "evt_candle_streak",
+    null
+   ],
+   "note": "96 h"
+  }
+ ],
+ "dailyBoosts": {
+  "windowsStartHourOfDayUtc": [
+   10,
+   18
+  ],
+  "durationHours": 4,
+  "list": [
+   "evt_mischief_hour",
+   "evt_gilded_hour",
+   "evt_loose_flaps",
+   "evt_confetti_weather",
+   "evt_crease_fever",
+   "evt_leaky_inkwell",
+   "evt_topsy_evening"
+  ],
+  "pick": "list[mod(3 * dayIndex + windowNumber, 7)], where dayIndex = floor((now - 2026-01-05T00:00:00Z) / 86400) and windowNumber is 0 or 1",
+  "dayEpoch": "2026-01-05T00:00:00Z"
+ },
+ "rules": {
+  "concurrentMin": 2,
+  "concurrentMax": 4,
+  "notCounted": [
+   "evt_library_card",
+   "album season",
+   "seasonal overlay"
+  ],
+  "trackLimit": 1,
+  "minigameEveryWeekend": true
+ },
+ "seasonalOverlays": [
+  {
+   "id": "season_winter_lights",
+   "name": "Winter Lights",
+   "from": "12-01",
+   "to": "12-29",
+   "tint": {
+    "base": "#16324F",
+    "light": "#E8F1F2",
+    "accent": "#F4B942"
+   },
+   "decorMotif": "snowflake",
+   "decor": "Strings of warm lanterns, soft snow on every panel edge, mugs steaming on the press.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_lantern_trail",
+     "name": "Trail of Winter Lights",
+     "token": {
+      "name": "Winter Light",
+      "plural": "Winter Lights"
+     },
+     "bannerPrompt": "A snowy hillside path lit by hundreds of warm round lights, mittens hanging from branches"
+    },
+    {
+     "eventTypeId": "evt_kettle_boil",
+     "name": "The Cocoa Kettle",
+     "token": {
+      "name": "Cinnamon Stick",
+      "plural": "Cinnamon Sticks"
+     },
+     "bannerPrompt": "A giant copper kettle of cocoa in a snowy square, marshmallow rafts floating on top"
+    },
+    {
+     "eventTypeId": "evt_souffle_stack",
+     "name": "Snow Cake Stack",
+     "token": {
+      "name": "Layer",
+      "plural": "Layers"
+     },
+     "bannerPrompt": "A wobbling tower of white sponge layers dusted with sugar snow beside a frosted window"
+    },
+    {
+     "eventTypeId": "evt_seven_letters",
+     "name": "Seven Warm Wishes",
+     "token": null,
+     "bannerPrompt": "Seven sealed envelopes hanging on a pine garland, each with a ribbon"
+    }
+   ]
+  },
+  {
+   "id": "season_new_year",
+   "name": "Fresh Page",
+   "from": "12-30",
+   "to": "01-06",
+   "tint": {
+    "base": "#1B1B3A",
+    "light": "#F7F0D8",
+    "accent": "#FF4F79"
+   },
+   "decorMotif": "star",
+   "decor": "Confetti on the map, a clean white page corner turning over and over.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_comet_post",
+     "name": "First Wishes of the Year",
+     "token": {
+      "name": "Wish",
+      "plural": "Wishes"
+     },
+     "bannerPrompt": "A shower of glowing folded wishes over a rooftop party, streamers curling in the sky"
+    },
+    {
+     "eventTypeId": "evt_seven_letters",
+     "name": "Seven Good Beginnings",
+     "token": null,
+     "bannerPrompt": "Seven bright envelopes lined up on a windowsill at sunrise"
+    },
+    {
+     "eventTypeId": "evt_bubble_break",
+     "name": "Countdown Pop",
+     "token": {
+      "name": "Pop",
+      "plural": "Pops"
+     },
+     "bannerPrompt": "A sheet of shimmering gold and pink bubbles above a midnight skyline"
+    }
+   ]
+  },
+  {
+   "id": "season_frost_fair",
+   "name": "Frost Fair",
+   "from": "01-10",
+   "to": "01-31",
+   "tint": {
+    "base": "#BFE3F2",
+    "light": "#FFFFFF",
+    "accent": "#E4572E"
+   },
+   "decorMotif": "penguin",
+   "decor": "Ice-blue ribbons and little skates on the event rail.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_button_hunt",
+     "name": "Mitten Hunt",
+     "token": {
+      "name": "Mitten",
+      "plural": "Mittens"
+     },
+     "bannerPrompt": "Single mittens scattered across a frozen pond, a penguin trying to match them"
+    },
+    {
+     "eventTypeId": "evt_snail_route",
+     "name": "Sled Snail Route",
+     "token": {
+      "name": "Delivery",
+      "plural": "Deliveries"
+     },
+     "bannerPrompt": "A determined snail pulling a tiny sled of letters along a snowy looping path"
+    },
+    {
+     "eventTypeId": "evt_ink_derby",
+     "name": "Skating Derby",
+     "token": {
+      "name": "Glide",
+      "plural": "Glides"
+     },
+     "bannerPrompt": "Six ink drops on tiny skates racing around a frozen pond"
+    }
+   ]
+  },
+  {
+   "id": "season_pen_pal_week",
+   "name": "Pen Pal Week",
+   "from": "02-08",
+   "to": "02-16",
+   "tint": {
+    "base": "#FFD9DA",
+    "light": "#7A1E48",
+    "accent": "#FF5D73"
+   },
+   "decorMotif": "letter",
+   "decor": "Envelopes with heart-shaped wax seals; postcards flutter past.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_comet_post",
+     "name": "Letters to Friends",
+     "token": {
+      "name": "Kind Letter",
+      "plural": "Kind Letters"
+     },
+     "bannerPrompt": "A comet carrying a satchel of pink envelopes over a sleeping town"
+    },
+    {
+     "eventTypeId": "evt_shadow_match",
+     "name": "Two of a Kind",
+     "token": {
+      "name": "Pair",
+      "plural": "Pairs"
+     },
+     "bannerPrompt": "Two matching bird shadows sharing one umbrella on a glowing sheet"
+    },
+    {
+     "eventTypeId": "evt_chapter_challenge",
+     "name": "The Friendship Chapter",
+     "token": {
+      "name": "Kind Note",
+      "plural": "Kind Notes"
+     },
+     "bannerPrompt": "A huge open book covered in friendly handwritten notes and pressed flowers"
+    }
+   ]
+  },
+  {
+   "id": "season_spring_bloom",
+   "name": "Spring Bloom",
+   "from": "03-15",
+   "to": "04-10",
+   "tint": {
+    "base": "#CDEAC0",
+    "light": "#FFF5E4",
+    "accent": "#F26CA7"
+   },
+   "decorMotif": "flower",
+   "decor": "Petals drift across the screen; buttons grow leaves.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_lantern_trail",
+     "name": "Blossom Trail",
+     "token": {
+      "name": "Blossom",
+      "plural": "Blossoms"
+     },
+     "bannerPrompt": "A winding path under pink blossom trees, petals lighting up step by step"
+    },
+    {
+     "eventTypeId": "evt_button_hunt",
+     "name": "Seed Hunt",
+     "token": {
+      "name": "Seed",
+      "plural": "Seeds"
+     },
+     "bannerPrompt": "Bright striped seeds rolling out from under a wooden bench in a garden shed"
+    },
+    {
+     "eventTypeId": "evt_beanstalk_dare",
+     "name": "Sweet Pea Dare",
+     "token": {
+      "name": "Leaf",
+      "plural": "Leaves"
+     },
+     "bannerPrompt": "A colossal sweet pea vine with pastel flowers curling into the clouds"
+    }
+   ]
+  },
+  {
+   "id": "season_puddle_days",
+   "name": "Puddle Days",
+   "from": "04-20",
+   "to": "05-05",
+   "tint": {
+    "base": "#A9D6E5",
+    "light": "#FFE66D",
+    "accent": "#2A6F97"
+   },
+   "decorMotif": "umbrella",
+   "decor": "Gentle rain behind the press, rainbow umbrellas on the rail.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_kettle_boil",
+     "name": "The Rain Barrel",
+     "token": {
+      "name": "Raindrop",
+      "plural": "Raindrops"
+     },
+     "bannerPrompt": "A giant wooden barrel catching rain in a courtyard of colorful umbrellas"
+    },
+    {
+     "eventTypeId": "evt_ink_tide",
+     "name": "The Great Puddle",
+     "token": {
+      "name": "Bucket",
+      "plural": "Buckets"
+     },
+     "bannerPrompt": "A friendly lake-sized puddle creeping across a village, animals in boots with buckets"
+    },
+    {
+     "eventTypeId": "evt_marble_gutter",
+     "name": "Rain Gutter Run",
+     "token": {
+      "name": "Marble",
+      "plural": "Marbles"
+     },
+     "bannerPrompt": "Copper gutters on a rainy rooftop guiding a shiny blue marble"
+    }
+   ]
+  },
+  {
+   "id": "season_kite_month",
+   "name": "Kite Month",
+   "from": "05-10",
+   "to": "05-31",
+   "tint": {
+    "base": "#8ECAE6",
+    "light": "#FFFDF7",
+    "accent": "#FB8500"
+   },
+   "decorMotif": "kite",
+   "decor": "Kites on strings tug at the top edge of the screen.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_lantern_trail",
+     "name": "Trail of Kites",
+     "token": {
+      "name": "Kite",
+      "plural": "Kites"
+     },
+     "bannerPrompt": "A green hillside with a line of bright kites rising one after another"
+    },
+    {
+     "eventTypeId": "evt_prank_league",
+     "name": "Loop-the-Loop League",
+     "token": {
+      "name": "Jest",
+      "plural": "Jests"
+     },
+     "bannerPrompt": "Folded planes and kites tangled in a cheerful knot above a trophy"
+    },
+    {
+     "eventTypeId": "evt_crisp_contest",
+     "name": "Kite Makers’ Contest",
+     "token": {
+      "name": "Crease",
+      "plural": "Creases"
+     },
+     "bannerPrompt": "A tortoise judge measuring a diamond kite with a ruler"
+    }
+   ]
+  },
+  {
+   "id": "season_high_summer",
+   "name": "High Summer",
+   "from": "06-20",
+   "to": "07-31",
+   "tint": {
+    "base": "#FFCF56",
+    "light": "#FFF1D0",
+    "accent": "#EF476F"
+   },
+   "decorMotif": "sun",
+   "decor": "Sun-bleached panels, seashells on the buttons, lazy wave loops.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_button_hunt",
+     "name": "Seashell Hunt",
+     "token": {
+      "name": "Seashell",
+      "plural": "Seashells"
+     },
+     "bannerPrompt": "Dozens of patterned seashells scattered on a sunny beach beside a striped towel"
+    },
+    {
+     "eventTypeId": "evt_moon_pond",
+     "name": "Warm Night Pond",
+     "token": {
+      "name": "Star Fish",
+      "plural": "Star Fish"
+     },
+     "bannerPrompt": "A warm lagoon at night with glowing star fish and paper lanterns on the shore"
+    },
+    {
+     "eventTypeId": "evt_souffle_stack",
+     "name": "Ice Cream Stack",
+     "token": {
+      "name": "Scoop",
+      "plural": "Scoops"
+     },
+     "bannerPrompt": "A wobbling tower of pastel ice cream scoops on a tiny cone at the beach"
+    },
+    {
+     "eventTypeId": "evt_companion_picnic",
+     "name": "Beach Picnic",
+     "token": null,
+     "bannerPrompt": "An ink octopus, a heron and a glass tortoise sharing watermelon under a parasol"
+    }
+   ]
+  },
+  {
+   "id": "season_starry_nights",
+   "name": "Starry Nights",
+   "from": "08-08",
+   "to": "08-20",
+   "tint": {
+    "base": "#14213D",
+    "light": "#E5E5E5",
+    "accent": "#FCA311"
+   },
+   "decorMotif": "comet",
+   "decor": "Shooting stars cross the header; panels turn deep blue.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_comet_post",
+     "name": "Falling Star Post",
+     "token": {
+      "name": "Fallen Star",
+      "plural": "Fallen Stars"
+     },
+     "bannerPrompt": "Falling stars landing softly in mailboxes on a quiet street at night"
+    },
+    {
+     "eventTypeId": "evt_torn_map",
+     "name": "The Star Chart",
+     "token": {
+      "name": "Chart Scrap",
+      "plural": "Chart Scraps"
+     },
+     "bannerPrompt": "A torn star chart on a wooden table with a tiny brass telescope"
+    },
+    {
+     "eventTypeId": "evt_paper_quilt",
+     "name": "The Constellation Quilt",
+     "token": {
+      "name": "Patch",
+      "plural": "Patches"
+     },
+     "bannerPrompt": "A dark blue quilt whose patches form constellations, draped over hills"
+    }
+   ]
+  },
+  {
+   "id": "season_workshop_return",
+   "name": "Back to the Workshop",
+   "from": "09-01",
+   "to": "09-14",
+   "tint": {
+    "base": "#F2E8CF",
+    "light": "#386641",
+    "accent": "#BC4749"
+   },
+   "decorMotif": "pencil",
+   "decor": "Pencil shavings, rulers and fresh notebooks frame every panel.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_crisp_contest",
+     "name": "First Day Contest",
+     "token": {
+      "name": "Crease",
+      "plural": "Creases"
+     },
+     "bannerPrompt": "A neat row of desks with perfectly folded corners and a blue ribbon"
+    },
+    {
+     "eventTypeId": "evt_button_hunt",
+     "name": "Pencil Hunt",
+     "token": {
+      "name": "Pencil",
+      "plural": "Pencils"
+     },
+     "bannerPrompt": "Colorful pencils rolling out from under a big teacher’s desk"
+    },
+    {
+     "eventTypeId": "evt_button_box",
+     "name": "Pencil Case Tidy",
+     "token": {
+      "name": "Stitch",
+      "plural": "Stitches"
+     },
+     "bannerPrompt": "An open pencil case overflowing with erasers and buttons sorted by a mouse"
+    }
+   ]
+  },
+  {
+   "id": "season_harvest",
+   "name": "Harvest Table",
+   "from": "09-20",
+   "to": "10-14",
+   "tint": {
+    "base": "#E09F3E",
+    "light": "#FFF3B0",
+    "accent": "#9E2A2B"
+   },
+   "decorMotif": "pumpkin",
+   "decor": "Leaves fall, wheat sheaves lean on the press, everything smells of pie.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_kettle_boil",
+     "name": "The Soup Pot",
+     "token": {
+      "name": "Turnip",
+      "plural": "Turnips"
+     },
+     "bannerPrompt": "An enormous copper soup pot on a bonfire in an orchard, vegetables marching in"
+    },
+    {
+     "eventTypeId": "evt_grand_opening",
+     "name": "Barn Raising",
+     "token": {
+      "name": "Cutting",
+      "plural": "Cuttings"
+     },
+     "bannerPrompt": "A half-raised red barn with bunting, a tall cake and oversized scissors"
+    },
+    {
+     "eventTypeId": "evt_snail_route",
+     "name": "Pumpkin Route",
+     "token": {
+      "name": "Delivery",
+      "plural": "Deliveries"
+     },
+     "bannerPrompt": "A snail hauling a pumpkin cart along a looping lane between hay bales"
+    }
+   ]
+  },
+  {
+   "id": "season_spooky_night",
+   "name": "Spooky Night",
+   "from": "10-18",
+   "to": "11-02",
+   "tint": {
+    "base": "#2D1E40",
+    "light": "#FFB347",
+    "accent": "#7BE0AD"
+   },
+   "decorMotif": "ghost",
+   "decor": "Friendly ghosts peek from behind panels; the press wears a pointed hat.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_lantern_trail",
+     "name": "Pumpkin Lantern Trail",
+     "token": {
+      "name": "Pumpkin Light",
+      "plural": "Pumpkin Lights"
+     },
+     "bannerPrompt": "A crooked hillside path lit by grinning pumpkin lanterns under a huge moon"
+    },
+    {
+     "eventTypeId": "evt_quiet_paws",
+     "name": "Tiptoe Past the Ghost",
+     "token": {
+      "name": "Tiptoe",
+      "plural": "Tiptoes"
+     },
+     "bannerPrompt": "A sleeping ghost on a cushion and a hushed crowd in silly costumes"
+    },
+    {
+     "eventTypeId": "evt_shadow_match",
+     "name": "Things That Go Boop",
+     "token": {
+      "name": "Shadow",
+      "plural": "Shadows"
+     },
+     "bannerPrompt": "Friendly monster shadows waving on an orange lantern sheet"
+    },
+    {
+     "eventTypeId": "evt_crumple_tantrum",
+     "name": "The Haunted Crumple",
+     "token": {
+      "name": "Kind Word",
+      "plural": "Kind Words"
+     },
+     "bannerPrompt": "A hill-sized white ball draped in a bed sheet with eye holes, sulking on a tiny town"
+    }
+   ]
+  },
+  {
+   "id": "season_tea_and_blankets",
+   "name": "Tea and Blankets",
+   "from": "11-10",
+   "to": "11-28",
+   "tint": {
+    "base": "#C8B6A6",
+    "light": "#F1DEC9",
+    "accent": "#8D7B68"
+   },
+   "decorMotif": "teacup",
+   "decor": "Knitted panel borders, steam from the Ink bottle, slow falling leaves.",
+   "reskins": [
+    {
+     "eventTypeId": "evt_kettle_boil",
+     "name": "The Village Teapot",
+     "token": {
+      "name": "Tea Leaf",
+      "plural": "Tea Leaves"
+     },
+     "bannerPrompt": "A cottage-sized teapot in a misty square, mugs of every shape lined up"
+    },
+    {
+     "eventTypeId": "evt_paper_quilt",
+     "name": "The Blanket Project",
+     "token": {
+      "name": "Patch",
+      "plural": "Patches"
+     },
+     "bannerPrompt": "A huge knitted blanket spreading over hills, balls of wool rolling downhill"
+    },
+    {
+     "eventTypeId": "evt_companion_picnic",
+     "name": "Blanket Fort Picnic",
+     "token": null,
+     "bannerPrompt": "An octopus, a heron and a glass tortoise having toast inside a blanket fort"
+    }
+   ]
+  }
+ ],
+ "overlayRule": "An overlay is active from 00:00 UTC on its from date up to the end of its to date, every year. It changes names, token names, banners, tint and decor only. Rules, ladders and rewards never change. An event keeps the skin it started with.",
+ "albumSeasons": {
+  "lengthDays": 56,
+  "albums": [
+   "album_first_edition",
+   "album_night_post"
+  ],
+  "pick": "albums[mod(floor((now - epoch) / 4838400), 2)]",
+  "onSeasonEnd": "Unclaimed rewards go to the inbox, duplicates have already become Scraps, and the finished album moves to the Shelf with its final count. When an album returns it starts empty as a new printing, and the Shelf keeps the best result."
+ },
+ "passSeasons": {
+  "lengthDays": 28,
+  "eventTypeId": "evt_library_card",
+  "pick": "seasons[mod(floor((now - epoch) / 2419200), 13)]",
+  "seasons": [
+   {
+    "id": "pass_s01",
+    "name": "The Opening Chapter",
+    "pressSkinId": "press_skin_01",
+    "frameId": "frame_pass_01"
+   },
+   {
+    "id": "pass_s02",
+    "name": "Letters and Lace",
+    "pressSkinId": "press_skin_02",
+    "frameId": "frame_pass_02"
+   },
+   {
+    "id": "pass_s03",
+    "name": "Leaf and Ladder",
+    "pressSkinId": "press_skin_03",
+    "frameId": "frame_pass_03"
+   },
+   {
+    "id": "pass_s04",
+    "name": "The Umbrella Edition",
+    "pressSkinId": "press_skin_04",
+    "frameId": "frame_pass_04"
+   },
+   {
+    "id": "pass_s05",
+    "name": "Kites and Kettles",
+    "pressSkinId": "press_skin_05",
+    "frameId": "frame_pass_05"
+   },
+   {
+    "id": "pass_s06",
+    "name": "Salt Water Stories",
+    "pressSkinId": "press_skin_06",
+    "frameId": "frame_pass_06"
+   },
+   {
+    "id": "pass_s07",
+    "name": "The Long Afternoon",
+    "pressSkinId": "press_skin_07",
+    "frameId": "frame_pass_07"
+   },
+   {
+    "id": "pass_s08",
+    "name": "Meteor Margins",
+    "pressSkinId": "press_skin_08",
+    "frameId": "frame_pass_08"
+   },
+   {
+    "id": "pass_s09",
+    "name": "Fresh Notebooks",
+    "pressSkinId": "press_skin_09",
+    "frameId": "frame_pass_09"
+   },
+   {
+    "id": "pass_s10",
+    "name": "The Orchard Edition",
+    "pressSkinId": "press_skin_10",
+    "frameId": "frame_pass_10"
+   },
+   {
+    "id": "pass_s11",
+    "name": "Midnight Reading",
+    "pressSkinId": "press_skin_11",
+    "frameId": "frame_pass_11"
+   },
+   {
+    "id": "pass_s12",
+    "name": "Tea-Stained Pages",
+    "pressSkinId": "press_skin_12",
+    "frameId": "frame_pass_12"
+   },
+   {
+    "id": "pass_s13",
+    "name": "The Lamplight Edition",
+    "pressSkinId": "press_skin_13",
+    "frameId": "frame_pass_13"
+   }
+  ]
+ }
+}

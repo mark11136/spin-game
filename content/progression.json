@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "note": "unlockTheme is the index of the page the player must have reached. trigger refines the moment inside that page.",
+ "features": [
+  {
+   "featureId": "press",
+   "unlockTheme": 1,
+   "trigger": "start",
+   "name": "The Rumblepress",
+   "why": "The heart of the game comes first.",
+   "introStepId": "tut_press"
+  },
+  {
+   "featureId": "build",
+   "unlockTheme": 1,
+   "trigger": "after_press_3",
+   "name": "Pop-ups",
+   "why": "The reason to earn Foil.",
+   "introStepId": "tut_build"
+  },
+  {
+   "featureId": "paperweight",
+   "unlockTheme": 1,
+   "trigger": "first_weight3",
+   "name": "Paperweights",
+   "why": "Introduced by the press itself.",
+   "introStepId": "tut_weight"
+  },
+  {
+   "featureId": "prank",
+   "unlockTheme": 1,
+   "trigger": "first_plane3",
+   "name": "Pranks",
+   "why": "First taste of mischief, against a friendly rival.",
+   "introStepId": "tut_prank"
+  },
+  {
+   "featureId": "caper",
+   "unlockTheme": 1,
+   "trigger": "first_flap3",
+   "name": "Flap Capers",
+   "why": "Second kind of mischief, after Pranks are understood.",
+   "introStepId": "tut_caper"
+  },
+  {
+   "featureId": "foldlings",
+   "unlockTheme": 2,
+   "trigger": "page_start",
+   "name": "Foldlings",
+   "why": "First original mechanic, once the basics are automatic.",
+   "introStepId": "tut_fold"
+  },
+  {
+   "featureId": "auto_press",
+   "unlockTheme": 2,
+   "trigger": "after_press_40",
+   "name": "Auto Press",
+   "why": "Offered only after the hand has learned the rhythm.",
+   "introStepId": "tut_auto"
+  },
+  {
+   "featureId": "world_map",
+   "unlockTheme": 2,
+   "trigger": "page_start",
+   "name": "Atlas Index",
+   "why": "Needed as soon as there are two pages.",
+   "introStepId": "tut_map"
+  },
+  {
+   "featureId": "rival_pranks",
+   "unlockTheme": 3,
+   "trigger": "page_start",
+   "name": "Rivals prank you",
+   "why": "Starts after the player owns something worth flopping and knows Paperweights.",
+   "introStepId": "tut_news"
+  },
+  {
+   "featureId": "fortune_folder",
+   "unlockTheme": 3,
+   "trigger": "page_start",
+   "name": "Fortune Folder",
+   "why": "The first reason to come back tomorrow.",
+   "introStepId": "tut_fortune"
+  },
+  {
+   "featureId": "errands",
+   "unlockTheme": 3,
+   "trigger": "after_first_fortune",
+   "name": "Errands",
+   "why": "Gives session goals once the loop is known.",
+   "introStepId": "tut_errands"
+  },
+  {
+   "featureId": "pressure",
+   "unlockTheme": 3,
+   "trigger": "ink_at_least_20",
+   "name": "Pressure dial",
+   "why": "Choice appears when Ink is plentiful.",
+   "introStepId": "tut_pressure"
+  },
+  {
+   "featureId": "topsy",
+   "unlockTheme": 3,
+   "trigger": "ftue_press_30",
+   "name": "Topsy Page",
+   "why": "Scripted first time, so that everyone sees the biggest joke on day one.",
+   "introStepId": "tut_topsy"
+  },
+  {
+   "featureId": "stamps",
+   "unlockTheme": 4,
+   "trigger": "page_start",
+   "name": "Stamps and Parcels",
+   "why": "Collection starts after three completed pages.",
+   "introStepId": "tut_stamps"
+  },
+  {
+   "featureId": "companion_blot",
+   "unlockTheme": 4,
+   "trigger": "page_complete",
+   "name": "Blot",
+   "why": "The first companion helps with the thing players feel first: Ink.",
+   "introStepId": "tut_blot"
+  },
+  {
+   "featureId": "shop",
+   "unlockTheme": 4,
+   "trigger": "page_start",
+   "name": "Corner Stationery",
+   "why": "Never before the player knows what things are worth.",
+   "introStepId": "tut_shop"
+  },
+  {
+   "featureId": "events",
+   "unlockTheme": 5,
+   "trigger": "page_start",
+   "name": "The Noticeboard",
+   "why": "Live events begin when every event verb is known.",
+   "introStepId": "tut_events"
+  },
+  {
+   "featureId": "pen_pals",
+   "unlockTheme": 5,
+   "trigger": "page_start",
+   "name": "Pen Pals",
+   "why": "Gifts give a daily habit.",
+   "introStepId": "tut_pals"
+  },
+  {
+   "featureId": "foldling_boat",
+   "unlockTheme": 6,
+   "trigger": "page_start",
+   "name": "Boat pattern",
+   "why": "A new choice for an old system.",
+   "introStepId": "tut_boat"
+  },
+  {
+   "featureId": "minigames",
+   "unlockTheme": 6,
+   "trigger": "page_start",
+   "name": "Side minigames",
+   "why": "A change of pace for the first weekend.",
+   "introStepId": "tut_minigame"
+  },
+  {
+   "featureId": "notifications_prompt",
+   "unlockTheme": 6,
+   "trigger": "first_ink_empty",
+   "name": "Reminders",
+   "why": "Asked only when a reminder would have been useful.",
+   "introStepId": "tut_notify"
+  },
+  {
+   "featureId": "achievements",
+   "unlockTheme": 7,
+   "trigger": "page_start",
+   "name": "Ribbons",
+   "why": "Looks back over what was already done, so several complete at once.",
+   "introStepId": "tut_ribbons"
+  },
+  {
+   "featureId": "companion_snip",
+   "unlockTheme": 8,
+   "trigger": "page_start",
+   "name": "Snip",
+   "why": "Mischief is frequent by now, so the bonus is felt at once.",
+   "introStepId": "tut_snip"
+  },
+  {
+   "featureId": "bookmarks",
+   "unlockTheme": 9,
+   "trigger": "page_start",
+   "name": "Bookmarks",
+   "why": "Eight finished pages give a real choice.",
+   "introStepId": "tut_bookmarks"
+  },
+  {
+   "featureId": "clubs",
+   "unlockTheme": 10,
+   "trigger": "page_start",
+   "name": "Book Clubs",
+   "why": "The second social layer arrives after Pen Pals are a habit.",
+   "introStepId": "tut_clubs"
+  },
+  {
+   "featureId": "tournaments",
+   "unlockTheme": 10,
+   "trigger": "page_start",
+   "name": "Leaderboard events",
+   "why": "Competition only once players are confident.",
+   "introStepId": "tut_tournaments"
+  },
+  {
+   "featureId": "foldling_butterfly",
+   "unlockTheme": 12,
+   "trigger": "page_start",
+   "name": "Butterfly pattern",
+   "why": "Links folding to Stamps.",
+   "introStepId": "tut_butterfly"
+  },
+  {
+   "featureId": "library_card",
+   "unlockTheme": 12,
+   "trigger": "page_start",
+   "name": "Library Card",
+   "why": "The season pass starts when daily play is established.",
+   "introStepId": "tut_pass"
+  },
+  {
+   "featureId": "companion_marble",
+   "unlockTheme": 14,
+   "trigger": "page_start",
+   "name": "Marble",
+   "why": "Building costs are now high enough for a rebate to matter.",
+   "introStepId": "tut_marble"
+  },
+  {
+   "featureId": "swaps",
+   "unlockTheme": 15,
+   "trigger": "page_start",
+   "name": "Stamp Swaps",
+   "why": "Duplicates have piled up by now.",
+   "introStepId": "tut_swaps"
+  },
+  {
+   "featureId": "scrap_bench",
+   "unlockTheme": 15,
+   "trigger": "page_start",
+   "name": "Scrap Bench",
+   "why": "A second use for duplicates.",
+   "introStepId": "tut_bench"
+  },
+  {
+   "featureId": "foldling_tortoise",
+   "unlockTheme": 16,
+   "trigger": "page_start",
+   "name": "Tortoise pattern",
+   "why": "Defense by choice.",
+   "introStepId": "tut_tortoise"
+  },
+  {
+   "featureId": "foldling_dragon",
+   "unlockTheme": 30,
+   "trigger": "page_start",
+   "name": "Dragon pattern",
+   "why": "A long fold with a spectacular end.",
+   "introStepId": "tut_dragon"
+  }
+ ]
+}

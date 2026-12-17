@@ -1,0 +1,769 @@
+{
+ "version": 1,
+ "name": "Corner Stationery",
+ "mode": "sandbox",
+ "testModeLabel": "TEST MODE. No real money is charged.",
+ "currencyNote": "usdReference is a reference price tier for a future store setup. Version 1.0 shows it with the TEST MODE label and grants the items for free after a confirmation.",
+ "purchaseFlow": [
+  "tap product",
+  "TEST MODE confirmation sheet with full contents, odds link for parcels and price tier",
+  "grant through GameServer.sandboxPurchase",
+  "reward presentation",
+  "receipt line in Settings > TEST MODE purchases"
+ ],
+ "dailyFree": {
+  "id": "free_daily",
+  "name": "Daily Sample",
+  "description": "One small free gift each day.",
+  "cycle": [
+   [
+    {
+     "type": "energy",
+     "amount": 5
+    }
+   ],
+   [
+    {
+     "type": "coins",
+     "cu": 80
+    }
+   ],
+   [
+    {
+     "type": "companion_food",
+     "foodId": "food_biscuit",
+     "amount": 1
+    }
+   ],
+   [
+    {
+     "type": "energy",
+     "amount": 8
+    }
+   ],
+   [
+    {
+     "type": "coins",
+     "cu": 120
+    }
+   ],
+   [
+    {
+     "type": "shield",
+     "amount": 1
+    }
+   ],
+   [
+    {
+     "type": "chest",
+     "chestId": "chest_envelope"
+    }
+   ]
+  ]
+ },
+ "dripTray": {
+  "unlockTheme": 7,
+  "fillPerInkSpent": 0.1,
+  "capacity": 250,
+  "minToOpen": 100,
+  "productId": "drip_tray",
+  "note": "Every 10 Ink used drips 1 Ink into the tray. The exact amount is always shown."
+ },
+ "goldPassGrant": {
+  "pass_gold": {
+   "premium": true,
+   "readingPoints": 0
+  },
+  "pass_gold_plus": {
+   "premium": true,
+   "readingPoints": 800
+  }
+ },
+ "products": [
+  {
+   "id": "ink_drop",
+   "kind": "ink",
+   "name": "Ink Vial",
+   "description": "A good morning’s worth.",
+   "usdReference": 1.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 80
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "ink_bottle",
+   "kind": "ink",
+   "name": "Ink Bottle",
+   "description": "The one with the cork.",
+   "usdReference": 4.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 220
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop",
+    "empty_bottle"
+   ],
+   "badge": null
+  },
+  {
+   "id": "ink_jug",
+   "kind": "ink",
+   "name": "Ink Jug",
+   "description": "Hold it with both hands.",
+   "usdReference": 9.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 480
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "ink_barrel",
+   "kind": "ink",
+   "name": "Ink Barrel",
+   "description": "Comes with its own tap.",
+   "usdReference": 19.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 1050
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "ink_cistern",
+   "kind": "ink",
+   "name": "Ink Cistern",
+   "description": "Please do not swim.",
+   "usdReference": 49.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 2900
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "ink_lake",
+   "kind": "ink",
+   "name": "Ink Lake",
+   "description": "It has a small island.",
+   "usdReference": 99.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 6500
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_pouch",
+   "kind": "foil",
+   "name": "Foil Pouch",
+   "description": "Jingles politely.",
+   "usdReference": 1.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 2000
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_roll",
+   "kind": "foil",
+   "name": "Foil Roll",
+   "description": "Unroll with ceremony.",
+   "usdReference": 4.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 5500
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_box",
+   "kind": "foil",
+   "name": "Foil Box",
+   "description": "Surprisingly heavy.",
+   "usdReference": 9.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 12000
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_chest",
+   "kind": "foil",
+   "name": "Foil Cabinet",
+   "description": "Every drawer shines.",
+   "usdReference": 19.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 26000
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_vault",
+   "kind": "foil",
+   "name": "Foil Attic",
+   "description": "You will need a ladder.",
+   "usdReference": 49.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 72000
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "foil_moon",
+   "kind": "foil",
+   "name": "Foil Moon",
+   "description": "Slightly used, still glowing.",
+   "usdReference": 99.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 160000
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": null,
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "bundle_starter",
+   "kind": "bundle",
+   "name": "Apprentice Kit",
+   "description": "Everything a new folder needs.",
+   "usdReference": 2.99,
+   "productType": "non_consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 150
+    },
+    {
+     "type": "coins",
+     "cu": 2500
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    },
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 2
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": {
+    "perAccount": 1
+   },
+   "placement": [
+    "shop",
+    "offer"
+   ],
+   "badge": "One time"
+  },
+  {
+   "id": "bundle_collector",
+   "kind": "bundle",
+   "name": "Collector’s Satchel",
+   "description": "For people who own tweezers.",
+   "usdReference": 9.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "chest",
+     "chestId": "chest_trunk"
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    },
+    {
+     "type": "energy",
+     "amount": 150
+    }
+   ],
+   "unlockTheme": 8,
+   "limit": {
+    "perWeek": 2
+   },
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "bundle_companion",
+   "kind": "bundle",
+   "name": "Friends of the Press",
+   "description": "Snacks for everyone with a tail.",
+   "usdReference": 4.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "companion_food",
+     "foodId": "food_feast",
+     "amount": 3
+    },
+    {
+     "type": "companion_xp",
+     "amount": 150
+    },
+    {
+     "type": "energy",
+     "amount": 80
+    }
+   ],
+   "unlockTheme": 6,
+   "limit": {
+    "perWeek": 2
+   },
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "bundle_builder",
+   "kind": "bundle",
+   "name": "Builder’s Toolbox",
+   "description": "Glue, string and confidence.",
+   "usdReference": 4.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 4500
+    },
+    {
+     "type": "shield",
+     "amount": 3
+    },
+    {
+     "type": "energy",
+     "amount": 60
+    }
+   ],
+   "unlockTheme": 6,
+   "limit": {
+    "perWeek": 2
+   },
+   "placement": [
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_weekend_satchel",
+   "kind": "offer",
+   "name": "Weekend Satchel",
+   "description": "Two days, one very full bag.",
+   "usdReference": 9.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 500
+    },
+    {
+     "type": "coins",
+     "cu": 6000
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_trunk"
+    }
+   ],
+   "unlockTheme": 8,
+   "limit": {
+    "perWeek": 1
+   },
+   "placement": [
+    "offer",
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_refill",
+   "kind": "offer",
+   "name": "Emergency Ink",
+   "description": "For when the good part just started.",
+   "usdReference": 0.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 60
+    }
+   ],
+   "unlockTheme": 4,
+   "limit": {
+    "perDay": 1
+   },
+   "placement": [
+    "empty_bottle"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_page_finish",
+   "kind": "offer",
+   "name": "Finishing Touch",
+   "description": "One last pop-up to go.",
+   "usdReference": 1.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "coins",
+     "cu": 3000
+    },
+    {
+     "type": "energy",
+     "amount": 30
+    }
+   ],
+   "unlockTheme": 6,
+   "limit": {
+    "perWeek": 2
+   },
+   "placement": [
+    "offer"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_comeback",
+   "kind": "offer",
+   "name": "Welcome Back Parcel",
+   "description": "We kept your page warm.",
+   "usdReference": 2.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 200
+    },
+    {
+     "type": "coins",
+     "cu": 3000
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    }
+   ],
+   "unlockTheme": 6,
+   "limit": {
+    "perMonth": 1
+   },
+   "placement": [
+    "offer"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_event_push",
+   "kind": "offer",
+   "name": "Event Pocket",
+   "description": "A little extra for the last steps.",
+   "usdReference": 4.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 260
+    },
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 2
+    }
+   ],
+   "unlockTheme": 8,
+   "limit": {
+    "perWeek": 2
+   },
+   "placement": [
+    "event",
+    "offer"
+   ],
+   "badge": null
+  },
+  {
+   "id": "offer_chapter",
+   "kind": "offer",
+   "name": "Chapter Celebration",
+   "description": "You finished a whole chapter. Here is a bigger bag.",
+   "usdReference": 6.99,
+   "productType": "consumable",
+   "grants": [
+    {
+     "type": "energy",
+     "amount": 350
+    },
+    {
+     "type": "coins",
+     "cu": 4000
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    },
+    {
+     "type": "companion_food",
+     "foodId": "food_feast",
+     "amount": 1
+    }
+   ],
+   "unlockTheme": 13,
+   "limit": {
+    "perMonth": 2
+   },
+   "placement": [
+    "offer"
+   ],
+   "badge": null
+  },
+  {
+   "id": "pass_gold",
+   "kind": "pass",
+   "name": "Gold Library Card",
+   "description": "Opens the gold gift on all 40 shelves of this season.",
+   "usdReference": 6.99,
+   "productType": "season",
+   "grants": [],
+   "unlockTheme": 12,
+   "limit": {
+    "perSeason": 1
+   },
+   "placement": [
+    "pass",
+    "shop"
+   ],
+   "badge": null
+  },
+  {
+   "id": "pass_gold_plus",
+   "kind": "pass",
+   "name": "Gold Card and 8 Shelves",
+   "description": "The Gold Library Card plus 800 Reading Points.",
+   "usdReference": 12.99,
+   "productType": "season",
+   "grants": [],
+   "unlockTheme": 12,
+   "limit": {
+    "perSeason": 1
+   },
+   "placement": [
+    "pass"
+   ],
+   "badge": null
+  },
+  {
+   "id": "drip_tray",
+   "kind": "drip_tray",
+   "name": "Drip Tray",
+   "description": "Opens the tray and pours its Ink into your bottle.",
+   "usdReference": 3.99,
+   "productType": "consumable",
+   "grants": [],
+   "unlockTheme": 7,
+   "limit": null,
+   "placement": [
+    "shop",
+    "tray"
+   ],
+   "badge": null
+  }
+ ],
+ "triggers": [
+  {
+   "id": "trg_starter",
+   "productId": "bundle_starter",
+   "when": "page 5 is reached for the first time",
+   "durationSec": 172800,
+   "cooldownSec": 0,
+   "maxShows": 3
+  },
+  {
+   "id": "trg_empty",
+   "productId": "offer_refill",
+   "when": "Ink reaches 0 for the second time in one day and all free options have been shown first",
+   "durationSec": 3600,
+   "cooldownSec": 86400,
+   "maxShows": null
+  },
+  {
+   "id": "trg_page",
+   "productId": "offer_page_finish",
+   "when": "exactly one pop-up level is missing on the page and Foil covers less than 50% of it",
+   "durationSec": 7200,
+   "cooldownSec": 259200,
+   "maxShows": null
+  },
+  {
+   "id": "trg_weekend",
+   "productId": "offer_weekend_satchel",
+   "when": "first session after Friday 08:00 UTC from page 8 on",
+   "durationSec": 259200,
+   "cooldownSec": 604800,
+   "maxShows": null
+  },
+  {
+   "id": "trg_comeback",
+   "productId": "offer_comeback",
+   "when": "first session after 7 or more days away, shown after the free welcome-back gift",
+   "durationSec": 86400,
+   "cooldownSec": 2592000,
+   "maxShows": null
+  },
+  {
+   "id": "trg_event",
+   "productId": "offer_event_push",
+   "when": "less than 12 hours remain in a track or tournament and the next major milestone needs less than 35% more tokens",
+   "durationSec": 21600,
+   "cooldownSec": 259200,
+   "maxShows": null
+  },
+  {
+   "id": "trg_chapter",
+   "productId": "offer_chapter",
+   "when": "a chapter finale is completed",
+   "durationSec": 86400,
+   "cooldownSec": 604800,
+   "maxShows": null
+  }
+ ],
+ "welcomeBackGift": {
+  "afterDaysAway": 3,
+  "rewards": [
+   {
+    "type": "energy",
+    "amount": 60
+   },
+   {
+    "type": "coins",
+    "cu": 400
+   },
+   {
+    "type": "chest",
+    "chestId": "chest_parcel"
+   }
+  ]
+ },
+ "rules": {
+  "maxPopupsPerSession": 1,
+  "neverDuring": [
+   "FTUE up to page 4",
+   "a Prank, Caper, Topsy Page or minigame",
+   "the first 60 seconds of a session"
+  ],
+  "closeButton": "Always visible from the first frame, at least 44 pt.",
+  "noPressure": [
+   "no fake stock counters",
+   "no countdown that restarts",
+   "no guilt text on the decline button"
+  ],
+  "pricesAlwaysShown": true
+ }
+}

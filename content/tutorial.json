@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "rules": {
+  "maxBubbleChars": 90,
+  "maxBubblesPerStep": 3,
+  "interruptedStep": "The step restarts from its first bubble on the next launch. Rewards are given once, keyed by step id.",
+  "skipAll": "A small Skip button is visible from bubble 2 on. It marks all steps of page 1 as done and leaves the player at the press with the same balances the scripted path would give at that press count.",
+  "scriptedOutcomes": "slot.json ftueScript keeps running even after a skip, so the pace of the first 30 presses is the same for everyone."
+ },
+ "steps": [
+  {
+   "id": "tut_intro",
+   "featureId": "press",
+   "when": "first launch",
+   "speaker": "vellum",
+   "textKeys": [ "tut.intro.1", "tut.intro.2", "tut.intro.3" ],
+   "highlight": "cover",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "scene": "w01_intro"
+  },
+  {
+   "id": "tut_press",
+   "featureId": "press",
+   "when": "intro done",
+   "speaker": "tuck",
+   "textKeys": [ "tut.press.1", "tut.press.2" ],
+   "highlight": "press_button",
+   "waitFor": "press x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_build",
+   "featureId": "build",
+   "when": "3 presses done",
+   "speaker": "tuck",
+   "textKeys": [ "tut.build.1", "tut.build.2", "tut.build.3" ],
+   "highlight": "build_button",
+   "waitFor": "build_level x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "note": "The first pull has no fail zone and always counts as crisp."
+  },
+  {
+   "id": "tut_build2",
+   "featureId": "build",
+   "when": "first level built",
+   "speaker": "tuck",
+   "textKeys": [ "tut.build2.1" ],
+   "highlight": "popup_slot_3",
+   "waitFor": "build_level x2",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_weight",
+   "featureId": "paperweight",
+   "when": "first Paperweight triple (press 5)",
+   "speaker": "marble",
+   "textKeys": [ "tut.weight.1", "tut.weight.2" ],
+   "highlight": "weight_counter",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_prank",
+   "featureId": "prank",
+   "when": "first Prank triple (press 7)",
+   "speaker": "snip",
+   "textKeys": [ "tut.prank.1", "tut.prank.2", "tut.prank.3" ],
+   "highlight": "prank_target",
+   "waitFor": "prank_done x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "note": "Target is Juno. The Prank always succeeds."
+  },
+  {
+   "id": "tut_caper",
+   "featureId": "caper",
+   "when": "first Flap triple (press 13)",
+   "speaker": "snip",
+   "textKeys": [ "tut.caper.1", "tut.caper.2", "tut.caper.3" ],
+   "highlight": "flap_grid",
+   "waitFor": "caper_done x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "note": "Cover choice is skipped. Plump page, no creaks in the first 3 lifts, arrows explained on the first foil flap."
+  },
+  {
+   "id": "tut_page1",
+   "featureId": "build",
+   "when": "page 1 complete",
+   "speaker": "tuck",
+   "textKeys": [ "tut.page1.1", "tut.page1.2" ],
+   "highlight": "travel_button",
+   "waitFor": "travel",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_fold",
+   "featureId": "foldlings",
+   "when": "page 2 start",
+   "speaker": "tuck",
+   "textKeys": [ "tut.fold.1", "tut.fold.2", "tut.fold.3" ],
+   "highlight": "foldling_tray",
+   "waitFor": "choose pattern",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "rewards": [
+    {
+     "type": "fold",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "id": "tut_map",
+   "featureId": "world_map",
+   "when": "page 2 start, after Foldlings",
+   "speaker": "vellum",
+   "textKeys": [ "tut.map.1" ],
+   "highlight": "map_button",
+   "waitFor": "open and close map",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_auto",
+   "featureId": "auto_press",
+   "when": "40 presses done",
+   "speaker": "tuck",
+   "textKeys": [ "tut.auto.1" ],
+   "highlight": "press_button",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_news",
+   "featureId": "rival_pranks",
+   "when": "page 3 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.news.1", "tut.news.2", "tut.news.3" ],
+   "highlight": "news_sheet",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "note": "A scripted Prank by Juno flops one pop-up. Smoothing is free on this page, and the doodle can be kept."
+  },
+  {
+   "id": "tut_fortune",
+   "featureId": "fortune_folder",
+   "when": "page 3 start, after the news",
+   "speaker": "blot",
+   "textKeys": [ "tut.fortune.1", "tut.fortune.2" ],
+   "highlight": "fortune_button",
+   "waitFor": "fortune_opened x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_errands",
+   "featureId": "errands",
+   "when": "first fortune opened",
+   "speaker": "tuck",
+   "textKeys": [ "tut.errands.1" ],
+   "highlight": "errands_button",
+   "waitFor": "open errands",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_pressure",
+   "featureId": "pressure",
+   "when": "page 3 and at least 20 Ink",
+   "speaker": "tuck",
+   "textKeys": [ "tut.pressure.1", "tut.pressure.2" ],
+   "highlight": "pressure_dial",
+   "waitFor": "set pressure",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_topsy",
+   "featureId": "topsy",
+   "when": "scripted press 30",
+   "speaker": "crumple",
+   "textKeys": [ "tut.topsy.1", "tut.topsy.2" ],
+   "highlight": "none",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_stamps",
+   "featureId": "stamps",
+   "when": "page 4 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.stamps.1", "tut.stamps.2", "tut.stamps.3" ],
+   "highlight": "parcel",
+   "waitFor": "parcel_open x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "rewards": [
+    {
+     "type": "chest",
+     "chestId": "chest_parcel"
+    }
+   ]
+  },
+  {
+   "id": "tut_shop",
+   "featureId": "shop",
+   "when": "page 4, after the first parcel",
+   "speaker": "tuck",
+   "textKeys": [ "tut.shop.1" ],
+   "highlight": "shop_button",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_blot",
+   "featureId": "companion_blot",
+   "when": "page 4 complete",
+   "speaker": "blot",
+   "textKeys": [ "tut.blot.1", "tut.blot.2", "tut.blot.3" ],
+   "highlight": "companion_perch",
+   "waitFor": "companion_fed x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "rewards": [
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "tut_events",
+   "featureId": "events",
+   "when": "page 5 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.events.1", "tut.events.2" ],
+   "highlight": "event_rail",
+   "waitFor": "open noticeboard",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_pals",
+   "featureId": "pen_pals",
+   "when": "page 5 start, after events",
+   "speaker": "tuck",
+   "textKeys": [ "tut.pals.1", "tut.pals.2" ],
+   "highlight": "pals_button",
+   "waitFor": "gift_sent x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_boat",
+   "featureId": "foldling_boat",
+   "when": "page 6 start",
+   "speaker": "tuck",
+   "textKeys": [ "tut.boat.1" ],
+   "highlight": "foldling_tray",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_minigame",
+   "featureId": "minigames",
+   "when": "page 6 reached and a minigame is live",
+   "speaker": "tuck",
+   "textKeys": [ "tut.minigame.1" ],
+   "highlight": "event_rail",
+   "waitFor": "minigame_play x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_notify",
+   "featureId": "notifications_prompt",
+   "when": "Ink reaches 0 on page 6 or later",
+   "speaker": "blot",
+   "textKeys": [ "tut.notify.1", "tut.notify.2" ],
+   "highlight": "none",
+   "waitFor": "choice",
+   "skippable": false,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "note": "Own pre-prompt with Yes and Not now. The system dialog opens only after Yes."
+  },
+  {
+   "id": "tut_ribbons",
+   "featureId": "achievements",
+   "when": "page 7 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.ribbons.1" ],
+   "highlight": "profile_button",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_snip",
+   "featureId": "companion_snip",
+   "when": "page 8 start",
+   "speaker": "snip",
+   "textKeys": [ "tut.snip.1", "tut.snip.2" ],
+   "highlight": "companion_perch",
+   "waitFor": "companion_fed x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "rewards": [
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "tut_bookmarks",
+   "featureId": "bookmarks",
+   "when": "page 9 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.bookmarks.1", "tut.bookmarks.2" ],
+   "highlight": "map_button",
+   "waitFor": "place bookmark",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_clubs",
+   "featureId": "clubs",
+   "when": "page 10 start",
+   "speaker": "vellum",
+   "textKeys": [ "tut.clubs.1", "tut.clubs.2" ],
+   "highlight": "club_button",
+   "waitFor": "join club",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_tournaments",
+   "featureId": "tournaments",
+   "when": "page 10 reached and a tournament is live",
+   "speaker": "snip",
+   "textKeys": [ "tut.tournaments.1" ],
+   "highlight": "event_rail",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_butterfly",
+   "featureId": "foldling_butterfly",
+   "when": "page 12 start",
+   "speaker": "tuck",
+   "textKeys": [ "tut.butterfly.1" ],
+   "highlight": "foldling_tray",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_pass",
+   "featureId": "library_card",
+   "when": "page 12 start, after the butterfly",
+   "speaker": "vellum",
+   "textKeys": [ "tut.pass.1", "tut.pass.2" ],
+   "highlight": "event_rail",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_marble",
+   "featureId": "companion_marble",
+   "when": "page 14 start",
+   "speaker": "marble",
+   "textKeys": [ "tut.marble.1", "tut.marble.2" ],
+   "highlight": "companion_perch",
+   "waitFor": "companion_fed x1",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost.",
+   "rewards": [
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "tut_swaps",
+   "featureId": "swaps",
+   "when": "page 15 start",
+   "speaker": "tuck",
+   "textKeys": [ "tut.swaps.1" ],
+   "highlight": "album_button",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_bench",
+   "featureId": "scrap_bench",
+   "when": "page 15 start, after swaps",
+   "speaker": "vellum",
+   "textKeys": [ "tut.bench.1" ],
+   "highlight": "album_button",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_tortoise",
+   "featureId": "foldling_tortoise",
+   "when": "page 16 start",
+   "speaker": "marble",
+   "textKeys": [ "tut.tortoise.1" ],
+   "highlight": "foldling_tray",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  },
+  {
+   "id": "tut_dragon",
+   "featureId": "foldling_dragon",
+   "when": "page 30 start",
+   "speaker": "tuck",
+   "textKeys": [ "tut.dragon.1" ],
+   "highlight": "foldling_tray",
+   "waitFor": "tap",
+   "skippable": true,
+   "onSkip": "Mark the step as done and give its rewards. Nothing is lost."
+  }
+ ]
+}

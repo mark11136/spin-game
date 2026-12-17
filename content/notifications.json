@@ -1,0 +1,427 @@
+{
+ "version": 1,
+ "rules": {
+  "optIn": "Asked once by tut_notify. If declined, the question can be reopened only from Settings.",
+  "maxPerDay": 3,
+  "minGapSeconds": 14400,
+  "quietHoursLocal": [
+   21,
+   9
+  ],
+  "quietRule": "A notification that falls into quiet hours moves to 09:00 local time, or is dropped if its reason has passed.",
+  "neverWhenOpen": true,
+  "scheduleAt": "All notifications are scheduled when the app goes to the background and cancelled when it opens.",
+  "planner": "Collect candidates for the next 72 hours, sort by priority (1 first), then time, and keep those that fit the daily maximum and the gap.",
+  "noRepeat": "A text is not used again until every other text with the same trigger has been used.",
+  "stopAfterSilence": "After 3 return messages without a visit, no more notifications are scheduled.",
+  "tone": "Never guilt, never false urgency, never fake messages from people."
+ },
+ "categories": [
+  {
+   "id": "ink",
+   "name": "Ink is full",
+   "default": true
+  },
+  {
+   "id": "daily",
+   "name": "Daily gifts",
+   "default": true
+  },
+  {
+   "id": "mischief",
+   "name": "Rival mischief",
+   "default": true
+  },
+  {
+   "id": "event",
+   "name": "Events",
+   "default": true
+  },
+  {
+   "id": "social",
+   "name": "Pen Pals and Book Club",
+   "default": false
+  },
+  {
+   "id": "return",
+   "name": "Welcome back",
+   "default": true
+  }
+ ],
+ "triggers": {
+  "ink_full": "Regeneration reaches the cap.",
+  "fortune_ready": "A new Fortune Folder is ready; scheduled for the player’s usual first session hour.",
+  "while_away_prank": "The seeded while-away plan contains a flop; sent at its time.",
+  "while_away_block": "The plan contains a blocked Prank.",
+  "event_start": "A main or weekend event starts.",
+  "event_ending": "3 hours before the end, only if the next milestone needs less than 35% more tokens.",
+  "minigame_weekend": "Saturday 10:00 local while a minigame is live and free plays are unused.",
+  "gifts_waiting": "5 or more unclaimed Postcards.",
+  "club_goal_near": "The club is above 90% of the next tier.",
+  "club_goal_reached": "A club tier is reached.",
+  "stamp_request_filled": "A requested Stamp arrives.",
+  "bookmark_full": "Bookmark royalties reach their cap.",
+  "errands_unfinished_evening": "19:00 local with 3 or 4 of 5 errands done.",
+  "login_event_day": "A Seven Letters day opens, at the usual session hour.",
+  "companion_asleep": "All companions asleep for 24 hours while food is owned.",
+  "away_3_days": "3 days without a visit.",
+  "away_7_days": "7 days without a visit.",
+  "away_14_days": "14 days without a visit.",
+  "pass_ending_3_days": "3 days before the pass season ends with unclaimed shelves.",
+  "album_ending_3_days": "3 days before the album season ends with 80 or more Stamps."
+ },
+ "list": [
+  {
+   "id": "ntf_ink_full_1",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "The bottle is brimming",
+   "body": "Your Ink is full. The Rumblepress is humming your song."
+  },
+  {
+   "id": "ntf_ink_full_2",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "Full to the cork",
+   "body": "Any more Ink and Blot will have to swim. Come and print!"
+  },
+  {
+   "id": "ntf_ink_full_3",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "Drip. Drip. Done.",
+   "body": "Your Ink bottle is full and looking rather proud."
+  },
+  {
+   "id": "ntf_ink_full_4",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "Ready when you are",
+   "body": "Full Ink, warm drums, one very patient pangolin."
+  },
+  {
+   "id": "ntf_ink_full_5",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "The press misses you",
+   "body": "Not in a sad way. In a clanky way. Ink is full."
+  },
+  {
+   "id": "ntf_ink_full_6",
+   "category": "ink",
+   "priority": 1,
+   "trigger": "ink_full",
+   "title": "A fresh bottle",
+   "body": "Your Ink has refilled. Something wants to pop up."
+  },
+  {
+   "id": "ntf_fortune_1",
+   "category": "daily",
+   "priority": 2,
+   "trigger": "fortune_ready",
+   "title": "Your fortune is folded",
+   "body": "Pick a color, pick a number, lift a flap."
+  },
+  {
+   "id": "ntf_fortune_2",
+   "category": "daily",
+   "priority": 2,
+   "trigger": "fortune_ready",
+   "title": "Good news under flap three",
+   "body": "Or flap five. Only one way to find out."
+  },
+  {
+   "id": "ntf_fortune_3",
+   "category": "daily",
+   "priority": 2,
+   "trigger": "fortune_ready",
+   "title": "The Folder has opinions",
+   "body": "Today’s Fortune Folder is ready for you."
+  },
+  {
+   "id": "ntf_fortune_4",
+   "category": "daily",
+   "priority": 2,
+   "trigger": "fortune_ready",
+   "title": "One small prophecy",
+   "body": "It is free, it is folded, it is for you."
+  },
+  {
+   "id": "ntf_prank_1",
+   "category": "mischief",
+   "priority": 2,
+   "trigger": "while_away_prank",
+   "title": "{rival} was here",
+   "body": "One pop-up flopped, one {doodle} added. Care to answer?"
+  },
+  {
+   "id": "ntf_prank_2",
+   "category": "mischief",
+   "priority": 2,
+   "trigger": "while_away_prank",
+   "title": "A plane has landed",
+   "body": "{rival} left a {doodle} on your {building}."
+  },
+  {
+   "id": "ntf_prank_3",
+   "category": "mischief",
+   "priority": 2,
+   "trigger": "while_away_prank",
+   "title": "Fwomp!",
+   "body": "That was your {building}. {rival} is giggling."
+  },
+  {
+   "id": "ntf_prank_4",
+   "category": "mischief",
+   "priority": 2,
+   "trigger": "while_away_prank",
+   "title": "Somebody doodled",
+   "body": "Your {building} is wearing a {doodle}. It is not a bad look."
+  },
+  {
+   "id": "ntf_block_1",
+   "category": "mischief",
+   "priority": 3,
+   "trigger": "while_away_block",
+   "title": "Bonk!",
+   "body": "Your Paperweight stopped a Prank by {rival}."
+  },
+  {
+   "id": "ntf_block_2",
+   "category": "mischief",
+   "priority": 3,
+   "trigger": "while_away_block",
+   "title": "Not today",
+   "body": "{rival} tried. Your Paperweight did not move an inch."
+  },
+  {
+   "id": "ntf_event_start_1",
+   "category": "event",
+   "priority": 2,
+   "trigger": "event_start",
+   "title": "{event} has begun",
+   "body": "A new notice is up on the board. Come and see."
+  },
+  {
+   "id": "ntf_event_start_2",
+   "category": "event",
+   "priority": 2,
+   "trigger": "event_start",
+   "title": "Fresh on the Noticeboard",
+   "body": "{event} is open, and the first step is an easy one."
+  },
+  {
+   "id": "ntf_event_start_3",
+   "category": "event",
+   "priority": 2,
+   "trigger": "event_start",
+   "title": "{event} is live",
+   "body": "Tuck has already sharpened a pencil for it."
+  },
+  {
+   "id": "ntf_event_end_1",
+   "category": "event",
+   "priority": 1,
+   "trigger": "event_ending",
+   "title": "{event} ends soon",
+   "body": "Three hours left, and your next gift is close."
+  },
+  {
+   "id": "ntf_event_end_2",
+   "category": "event",
+   "priority": 1,
+   "trigger": "event_ending",
+   "title": "Last call for {event}",
+   "body": "One more step could do it."
+  },
+  {
+   "id": "ntf_event_end_3",
+   "category": "event",
+   "priority": 1,
+   "trigger": "event_ending",
+   "title": "The glue is drying",
+   "body": "{event} closes in three hours."
+  },
+  {
+   "id": "ntf_mini_1",
+   "category": "event",
+   "priority": 2,
+   "trigger": "minigame_weekend",
+   "title": "Weekend plans?",
+   "body": "{event} is open until Monday. Free plays are waiting."
+  },
+  {
+   "id": "ntf_mini_2",
+   "category": "event",
+   "priority": 2,
+   "trigger": "minigame_weekend",
+   "title": "Time for a side page",
+   "body": "Your free plays for {event} are ready."
+  },
+  {
+   "id": "ntf_mini_3",
+   "category": "event",
+   "priority": 2,
+   "trigger": "minigame_weekend",
+   "title": "Just a tiny game",
+   "body": "{event} is here, and it fits in a tea break."
+  },
+  {
+   "id": "ntf_gift_1",
+   "category": "social",
+   "priority": 3,
+   "trigger": "gifts_waiting",
+   "title": "You have post",
+   "body": "Pen Pals sent {count} Postcards."
+  },
+  {
+   "id": "ntf_gift_2",
+   "category": "social",
+   "priority": 3,
+   "trigger": "gifts_waiting",
+   "title": "The mailbox is full",
+   "body": "{count} gifts are waiting in your inbox."
+  },
+  {
+   "id": "ntf_gift_3",
+   "category": "social",
+   "priority": 3,
+   "trigger": "gifts_waiting",
+   "title": "A snail just arrived",
+   "body": "Out of breath, with {count} Postcards."
+  },
+  {
+   "id": "ntf_club_1",
+   "category": "social",
+   "priority": 3,
+   "trigger": "club_goal_near",
+   "title": "So close!",
+   "body": "{club} is almost at the next gift. Lend a fold?"
+  },
+  {
+   "id": "ntf_club_2",
+   "category": "social",
+   "priority": 3,
+   "trigger": "club_goal_reached",
+   "title": "We did it",
+   "body": "{club} reached a new gift. Yours is ready."
+  },
+  {
+   "id": "ntf_request_1",
+   "category": "social",
+   "priority": 2,
+   "trigger": "stamp_request_filled",
+   "title": "A Stamp in the post",
+   "body": "A Pen Pal found the one you asked for."
+  },
+  {
+   "id": "ntf_book_1",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "bookmark_full",
+   "title": "Royalties are in",
+   "body": "Your Bookmarks have collected all they can hold."
+  },
+  {
+   "id": "ntf_book_2",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "bookmark_full",
+   "title": "Your old pages say hello",
+   "body": "They saved some Foil for you."
+  },
+  {
+   "id": "ntf_errand_1",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "errands_unfinished_evening",
+   "title": "Two errands to go",
+   "body": "Finish them today for a parcel."
+  },
+  {
+   "id": "ntf_errand_2",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "errands_unfinished_evening",
+   "title": "Almost all done",
+   "body": "Your last errands would fit in five minutes."
+  },
+  {
+   "id": "ntf_letters_1",
+   "category": "daily",
+   "priority": 2,
+   "trigger": "login_event_day",
+   "title": "Today’s letter is here",
+   "body": "Open it before it gets curious about you."
+  },
+  {
+   "id": "ntf_blot_1",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "companion_asleep",
+   "title": "Blot is dreaming of tarts",
+   "body": "A small snack would wake a small octopus."
+  },
+  {
+   "id": "ntf_snip_1",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "companion_asleep",
+   "title": "Snip is asleep standing up",
+   "body": "Very dignified. Very available for mischief."
+  },
+  {
+   "id": "ntf_marble_1",
+   "category": "daily",
+   "priority": 3,
+   "trigger": "companion_asleep",
+   "title": "Marble is resting her eyes",
+   "body": "She says. A crumb might change her mind."
+  },
+  {
+   "id": "ntf_back_1",
+   "category": "return",
+   "priority": 1,
+   "trigger": "away_3_days",
+   "title": "Your page kept its shape",
+   "body": "Come back for a welcome gift with Ink, Foil and a parcel."
+  },
+  {
+   "id": "ntf_back_2",
+   "category": "return",
+   "priority": 1,
+   "trigger": "away_7_days",
+   "title": "The Atlas is still open",
+   "body": "Right where you left it. There is a gift on the page."
+  },
+  {
+   "id": "ntf_back_3",
+   "category": "return",
+   "priority": 1,
+   "trigger": "away_14_days",
+   "title": "Crumple asked about you",
+   "body": "He would deny it. A gift is waiting."
+  },
+  {
+   "id": "ntf_pass_1",
+   "category": "event",
+   "priority": 2,
+   "trigger": "pass_ending_3_days",
+   "title": "Library Card: 3 days left",
+   "body": "Check your shelves for unclaimed gifts."
+  },
+  {
+   "id": "ntf_album_1",
+   "category": "event",
+   "priority": 2,
+   "trigger": "album_ending_3_days",
+   "title": "Last days of this album",
+   "body": "Three days left to finish {album}."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "disclosure": "Rivals are simulated in this version.",
+ "names": [ "Abena", "Adelina", "Aiko", "Ailsa", "Akira", "Alba", "Alejo", "Alina", "Amara", "Amari", "Amina", "Anais", "Anders", "Anika", "Ansel", "Anouk", "Anton", "Anya", "Arjun", "Aroha", "Arun", "Asha", "Astrid", "Atlas", "Aurelio", "Ayla", "Ayo", "Beatriz", "Benno", "Bianca", "Bjorn", "Bodhi", "Branko", "Bruna", "Caio", "Calla", "Callum", "Camila", "Carys", "Cassia", "Cedric", "Chiara", "Chidi", "Cleo", "Cosmo", "Dalia", "Danilo", "Daria", "Dario", "Deniz", "Desta", "Dilan", "Dina", "Dmitri", "Dora", "Duc", "Ebba", "Edda", "Efua", "Eilidh", "Ekin", "Elian", "Elif", "Eliska", "Elodie", "Emeka", "Emre", "Enzo", "Esme", "Esra", "Ewa", "Fadil", "Faye", "Felipe", "Femi", "Fenna", "Fia", "Finlay", "Fleur", "Freya", "Gael", "Gia", "Gideon", "Gita", "Greta", "Gustav", "Hadiya", "Hana", "Haruki", "Hedda", "Helmi", "Henrik", "Hiro", "Hugo", "Ida", "Idris", "Ilse", "Imani", "Ines", "Ingrid", "Ioana", "Isla", "Ismail", "Ivo", "Jaya", "Jelena", "Joana", "Jonas", "Joon", "Jorah", "Juno", "Kaia", "Kalani", "Kamal", "Karim", "Katya", "Keiko", "Kenji", "Kiah", "Kimi", "Kiran", "Koa", "Kofi", "Kwame", "Laila", "Lars", "Leif", "Leilani", "Lena", "Leona", "Lev", "Liesl", "Linh", "Liv", "Lorcan", "Lucia", "Ludo", "Luz", "Mael", "Maeve", "Magda", "Malik", "Manu", "Mara", "Marek", "Marisol", "Mateo", "Mei", "Mika", "Milan", "Mina", "Mira", "Miro", "Moana", "Nadia", "Nala", "Naoki", "Navid", "Neema", "Nia", "Niamh", "Nico", "Nilo", "Noor", "Nuno", "Nyla", "Odette", "Olena", "Olu", "Omar", "Oona", "Orla", "Oskar", "Otis", "Otto", "Paloma", "Paolo", "Pavel", "Petra", "Pia", "Pilar", "Priya", "Quinn", "Radek", "Rafa", "Rania", "Ravi", "Rhea", "Rina", "Rohan", "Romy", "Rosa", "Rumi", "Runa", "Saana", "Sabah", "Saga", "Salma", "Samir", "Sanna", "Santi", "Saskia", "Selma", "Senna", "Sigrid", "Silas", "Simra", "Sina", "Soledad", "Soren", "Stella", "Suki", "Suri", "Svea", "Tadeo", "Taika", "Talia", "Tamsin", "Tariq", "Tess", "Thandi", "Theo", "Tilda", "Timo", "Tomas", "Toni", "Tova", "Uma", "Umi", "Valentina", "Vera", "Vesna", "Vida", "Viggo", "Wanda", "Wen", "Willa", "Xavi", "Ximena", "Yael", "Yara", "Yasmin", "Yuki", "Yusuf", "Zadie", "Zainab", "Zara", "Zeke", "Zofia", "Zola", "Zuri", "PaperMoth", "FoldingFern", "TinyTrapeze", "CaptainCrease", "MapleInk", "TeaAndTape", "LuckyThimble", "SirSnips", "GlueGoose", "MarginMaven", "QuietQuill", "PocketComet", "BiscuitBoat", "MossyBoots", "RoundTheCorner", "DoodleDuck", "PuddleJumper", "KiteTail", "SundayCrane", "PlumPudding", "BrassButton", "CloudPocket", "NoodleNavigator", "WobblyTower", "SleepyLighthouse", "JamJarJo", "ThirdFlap", "OrigamiOtter", "SnailExpress", "VelvetStapler", "LanternLou", "HappyHinge", "ConfettiCat", "PencilPirate", "MarbleMoon", "AtlasAnnie", "FernAndFable", "WindmillWes", "TidyTurnip", "CopperKettle", "PaperclipPat", "MidnightMuffin", "SunnySideFold", "InkyPinky", "TangerineTrain", "LittleLever", "BobbinBee", "ZigzagZed", "DovetailDee", "PopcornPelican", "CrispyCorner" ],
+ "clubNames": [ "The Dog-Eared Dozen", "Margin Walkers", "The Crisp Corners", "Tea and Tape Society", "The Gilded Edge", "Sunday Folders", "The Third Flap", "Inkwell Irregulars", "Paper Moon Club", "The Loose Leaves", "Bookends United", "The Snail Mail Circle", "Accordion Street", "The Quiet Creasers", "Lantern Readers", "The Upside Downers", "Footnote Friends", "The Biscuit Binders", "Chapter and Verve", "The Wobbly Towers", "Puddle and Page", "Origami After Dark", "The Tidy Stack", "Cloud Nine Readers", "The Copper Staplers", "Kite String Collective", "The Napping Cats", "Plot Twisters", "The Pocket Atlas", "Moonlit Margins", "The Friendly Folds", "Harbor Page Turners", "The Button Box", "Seven Letters Club", "The Unfolders", "Windmill Readers", "The Golden Thimble", "Ribbon and Rule", "The Patient Glue", "Midnight Muffin Club", "The Page Turnips", "Valley and Mountain", "The Extra Stamps", "Corner Table Club", "The Brave Biscuits", "Starlight Stationers", "The Paper Planes", "Thimble and Thread", "The Soft Covers", "Mossy Bookmarks", "The Long Afternoon", "Pop Goes the Page", "The Little Levers", "Noodle and Novel", "The Spare Drops", "Comet Post Office", "The Cozy Creases", "Umbrella Readers", "The Curly Moustaches", "Second Printing", "The Marble Run", "Paper Lantern Row", "The Merry Misprints", "Wax Seal Society" ],
+ "avatar": {
+  "note": "Avatars are paper animals built from parts, drawn procedurally. One pick per list, seeded by the rival id.",
+  "species": [ "otter", "badger", "red panda", "hare", "hedgehog", "raccoon", "capybara", "toucan", "gecko", "moose", "seal", "fox", "frog", "owl", "goat", "koala", "lynx", "puffin", "axolotl", "beaver", "llama", "mole", "tapir", "swan" ],
+  "headColor": [ "#E4572E", "#F3A712", "#A8C686", "#669BBC", "#29335C", "#B388EB", "#F7AEF8", "#72DDF7", "#8D6A9F", "#C5CBD3", "#DDA448", "#2A9D8F" ],
+  "pattern": [ "plain", "dots", "stripes", "checker", "newsprint", "stars", "leaves", "waves" ],
+  "hat": [ "none", "none", "flat cap", "beret", "paper boat", "straw hat", "bobble hat", "pilot goggles", "flower crown", "tiny top hat", "headscarf", "visor" ],
+  "accessory": [ "none", "none", "round glasses", "scarf", "bow tie", "earring", "pencil behind ear", "measuring tape", "monocle", "star badge", "headphones", "satchel strap" ],
+  "background": [ "#FDE2E4", "#E2ECE9", "#DFE7FD", "#FFF1E6", "#F0EFEB", "#BEE1E6", "#CDDAFD", "#FAD2E1" ]
+ },
+ "personalities": [
+  {
+   "id": "tidy",
+   "name": "Tidy Turner",
+   "weight": 18,
+   "description": "Builds evenly, keeps Paperweights, hardly ever pranks.",
+   "stashFactor": 0.8,
+   "paperweightChance": 0.45,
+   "prankWeight": 0.5,
+   "pagePace": 1,
+   "doodle": "doodle_monocle"
+  },
+  {
+   "id": "joker",
+   "name": "Joker",
+   "weight": 20,
+   "description": "Lives for Pranks and always leaves the silliest doodle.",
+   "stashFactor": 0.9,
+   "paperweightChance": 0.15,
+   "prankWeight": 2.2,
+   "pagePace": 0.95,
+   "doodle": "doodle_clown_nose"
+  },
+  {
+   "id": "hoarder",
+   "name": "Foil Hoarder",
+   "weight": 14,
+   "description": "Saves everything, spends nothing, sleeps on the pile.",
+   "stashFactor": 1.6,
+   "paperweightChance": 0.2,
+   "prankWeight": 0.7,
+   "pagePace": 0.85,
+   "doodle": "doodle_party_hat"
+  },
+  {
+   "id": "sprinter",
+   "name": "Sprinter",
+   "weight": 14,
+   "description": "Races from page to page with untied shoelaces.",
+   "stashFactor": 0.6,
+   "paperweightChance": 0.1,
+   "prankWeight": 1,
+   "pagePace": 1.15,
+   "doodle": "doodle_tiny_socks"
+  },
+  {
+   "id": "dreamer",
+   "name": "Daydreamer",
+   "weight": 18,
+   "description": "Forgets to smooth flopped pop-ups and waves at clouds.",
+   "stashFactor": 1,
+   "paperweightChance": 0.08,
+   "prankWeight": 0.6,
+   "pagePace": 0.9,
+   "doodle": "doodle_googly_eyes"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "weight": 16,
+   "description": "Looks after the whole Book Club and returns every Prank, kindly.",
+   "stashFactor": 1.1,
+   "paperweightChance": 0.55,
+   "prankWeight": 1.1,
+   "pagePace": 1.05,
+   "doodle": "doodle_moustache"
+  }
+ ],
+ "generation": {
+  "poolSize": 120,
+  "refresh": "One third of the pool is replaced every 7 days, except Pen Pals, Book Club members and names on the revenge list.",
+  "id": "rival_<seed hash>",
+  "pageOffsetFromPlayer": {
+   "distribution": "triangular",
+   "min": -3,
+   "mode": 1,
+   "max": 5,
+   "clampTo": [
+    1,
+    300
+   ]
+  },
+  "levels": "Each of the 5 pop-ups gets a seeded level from 1 to 4. At least 2 pop-ups are always standing, so a Prank always has a target.",
+  "stashCu": {
+   "baseMin": 60,
+   "baseMax": 240,
+   "times": "stashFactor"
+  },
+  "firstRival": {
+   "name": "Juno",
+   "personality": "joker",
+   "species": "otter",
+   "note": "Fixed target of the first Prank and the first Flap Caper. Never has a Paperweight."
+  }
+ },
+ "behavior": {
+  "stashGrowthCuPerHour": 12,
+  "stashMaxCu": 600,
+  "prankTargetPick": "Pranks pick a random rival with weight 1; the player can switch to the revenge list or to a Pen Pal.",
+  "caperCovers": "Three rivals are drawn with stash in the low, middle and high third of the pool. They become the Thin, Plump and Bulging covers.",
+  "rivalOfTheDay": {
+   "name": "Page of the Day",
+   "rule": "The richest rival of the pool at 00:00 UTC is always offered as the Bulging cover for the first Caper of the day and pays 20% more.",
+   "bonusFraction": 0.2
+  },
+  "blockChance": "paperweightChance of the rival",
+  "thanksDoodle": "Rivals react with one of 12 short bubble lines (strings rival.react.*)."
+ },
+ "backendSwap": {
+  "note": "Everything above is produced by LocalGameServer. A real backend replaces it through the same GameServer calls.",
+  "map": [
+   {
+    "call": "getPrankTargets",
+    "replacedBy": "matchmaking query"
+   },
+   {
+    "call": "getCaperCovers",
+    "replacedBy": "matchmaking query by stash band"
+   },
+   {
+    "call": "resolvePrank and resolveCaper",
+    "replacedBy": "authoritative server transaction"
+   },
+   {
+    "call": "getWhileAwayReport",
+    "replacedBy": "server event inbox"
+   },
+   {
+    "call": "getPenPals, sendGift, claimGift",
+    "replacedBy": "friends graph and gift inbox"
+   },
+   {
+    "call": "getClub, contribute",
+    "replacedBy": "club service"
+   },
+   {
+    "call": "getLeaderboard",
+    "replacedBy": "leaderboard service"
+   }
+  ]
+ }
+}

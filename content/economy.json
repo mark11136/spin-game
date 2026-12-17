@@ -1,0 +1,751 @@
+{
+ "version": 1,
+ "currencies": [
+  {
+   "id": "foil",
+   "rewardType": "coins",
+   "name": "Foil",
+   "role": "Soft currency. Printed by the press, spent on pop-ups, parcels and smoothing.",
+   "iconAsset": "icon_foil"
+  },
+  {
+   "id": "ink",
+   "rewardType": "energy",
+   "name": "Ink",
+   "role": "Energy. One Ink per press at Pressure x1.",
+   "iconAsset": "icon_ink"
+  },
+  {
+   "id": "paperweight",
+   "rewardType": "shield",
+   "name": "Paperweight",
+   "role": "Blocks one Prank.",
+   "iconAsset": "icon_weight"
+  },
+  {
+   "id": "scraps",
+   "rewardType": "scraps",
+   "name": "Scraps",
+   "role": "Made from duplicate Stamps, spent at the Scrap Bench.",
+   "iconAsset": "icon_scrap"
+  },
+  {
+   "id": "stars",
+   "rewardType": null,
+   "name": "Stars",
+   "role": "Progress score. Earned by building, never spent.",
+   "iconAsset": "icon_star"
+  }
+ ],
+ "start": {
+  "coinsCu": 30,
+  "energy": 60,
+  "shield": 1,
+  "scraps": 0
+ },
+ "coinUnit": {
+  "formula": "round3(100 * 1.035^(themeIndex - 1)), where round3 keeps 3 significant digits",
+  "base": 100,
+  "growth": 1.035,
+  "table": [ 100, 103, 107, 111, 115, 119, 123, 127, 132, 136, 141, 146, 151, 156, 162, 168, 173, 179, 186, 192, 199, 206, 213, 221, 228, 236, 245, 253, 262, 271, 281, 291, 301, 311, 322, 333, 345, 357, 370, 383, 396, 410, 424, 439, 454, 470, 487, 504, 521, 540, 558, 578, 598, 619, 641, 663, 687, 711, 735, 761, 788, 815, 844, 873, 904, 936, 968, 1000, 1040, 1070, 1110, 1150, 1190, 1230, 1280, 1320, 1370, 1410, 1460, 1510, 1570, 1620, 1680, 1740, 1800, 1860, 1930, 1990, 2060, 2140, 2210, 2290, 2370, 2450, 2540, 2630, 2720, 2810, 2910, 3010, 3120, 3230, 3340, 3460, 3580, 3700, 3830, 3970, 4110, 4250, 4400, 4550, 4710, 4880, 5050, 5230, 5410, 5600, 5790, 6000, 6210, 6420, 6650, 6880, 7120, 7370, 7630, 7900, 8170, 8460, 8750, 9060, 9380, 9710, 10000, 10400, 10800, 11100, 11500, 11900, 12300, 12800, 13200, 13700, 14200, 14700, 15200, 15700, 16300, 16800, 17400, 18000, 18700, 19300, 20000, 20700, 21400, 22200, 22900, 23700, 24600, 25400, 26300, 27200, 28200, 29200, 30200, 31300, 32400, 33500, 34700, 35900, 37100, 38400, 39800, 41200, 42600, 44100, 45600, 47200, 48900, 50600, 52400, 54200, 56100, 58100, 60100, 62200, 64400, 66600, 69000, 71400, 73900, 76500, 79100, 81900, 84800, 87800, 90800, 94000, 97300, 101000, 104000, 108000, 112000, 116000, 120000, 124000, 128000, 133000, 137000, 142000, 147000, 152000, 157000, 163000, 169000, 175000, 181000, 187000, 194000, 200000, 207000, 215000, 222000, 230000, 238000, 246000, 255000, 264000, 273000, 283000, 293000, 303000, 313000, 324000, 336000, 347000, 360000, 372000, 385000, 399000, 413000, 427000, 442000, 457000, 474000, 490000, 507000, 525000, 543000, 562000, 582000, 602000, 624000, 645000, 668000, 691000, 716000, 741000, 766000, 793000, 821000, 850000, 880000, 910000, 942000, 975000, 1010000, 1040000, 1080000, 1120000, 1160000, 1200000, 1240000, 1280000, 1330000, 1380000, 1420000, 1470000, 1530000, 1580000, 1630000, 1690000, 1750000, 1810000, 1870000, 1940000, 2010000, 2080000, 2150000, 2230000, 2300000, 2390000, 2470000, 2560000, 2640000, 2740000, 2830000, 2930000 ]
+ },
+ "energy": {
+  "costPerPress": "1 * pressure",
+  "regenSeconds": 480,
+  "regenAmount": 1,
+  "capByTheme": [
+   {
+    "fromTheme": 1,
+    "cap": 50
+   },
+   {
+    "fromTheme": 10,
+    "cap": 60
+   },
+   {
+    "fromTheme": 25,
+    "cap": 70
+   },
+   {
+    "fromTheme": 50,
+    "cap": 80
+   },
+   {
+    "fromTheme": 100,
+    "cap": 90
+   },
+   {
+    "fromTheme": 200,
+    "cap": 100
+   }
+  ],
+  "overflowAllowed": true,
+  "overflowMax": 99999,
+  "regenStopsAtCap": true,
+  "shakeTheBottle": {
+   "amount": 10,
+   "perDay": 1,
+   "resetUtcHour": 0,
+   "description": "A free daily gesture: shake the phone or drag the bottle to get Ink."
+  },
+  "emptyBottleHelp": [
+   "next drop timer",
+   "Shake the Bottle",
+   "unclaimed gifts",
+   "unfinished errands",
+   "Fortune Folder",
+   "Bookmark royalties",
+   "minigame plays",
+   "shop"
+  ]
+ },
+ "landmarkCost": {
+  "formula": "costCu(theme, slot, level) = max(1, round(totalCu(theme) * slotShare[slot] * levelShare[level])); foil price = costCu * coinUnit(theme)",
+  "slotShare": [ 0.15, 0.17, 0.26, 0.2, 0.22 ],
+  "levelShare": [ 0.1, 0.18, 0.28, 0.44 ],
+  "anchors": [
+   {
+    "themeIndex": 1,
+    "totalCu": 420
+   },
+   {
+    "themeIndex": 2,
+    "totalCu": 720
+   },
+   {
+    "themeIndex": 3,
+    "totalCu": 1100
+   },
+   {
+    "themeIndex": 5,
+    "totalCu": 2100
+   },
+   {
+    "themeIndex": 10,
+    "totalCu": 4800
+   },
+   {
+    "themeIndex": 25,
+    "totalCu": 11000
+   },
+   {
+    "themeIndex": 50,
+    "totalCu": 19000
+   },
+   {
+    "themeIndex": 100,
+    "totalCu": 30000
+   },
+   {
+    "themeIndex": 200,
+    "totalCu": 44000
+   },
+   {
+    "themeIndex": 300,
+    "totalCu": 56000
+   }
+  ],
+  "interpolation": "Linear between anchors, rounded to the nearest 20 CU; every 12th page is multiplied by 1.2 (see overrides).",
+  "overrides": [
+   {
+    "themeIndex": 12,
+    "totalCu": 6740,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 24,
+    "totalCu": 12700,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 36,
+    "totalCu": 17420,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 48,
+    "totalCu": 22040,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 60,
+    "totalCu": 25440,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 72,
+    "totalCu": 28600,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 84,
+    "totalCu": 31780,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 96,
+    "totalCu": 34940,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 108,
+    "totalCu": 37340,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 120,
+    "totalCu": 39360,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 132,
+    "totalCu": 41380,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 144,
+    "totalCu": 43400,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 156,
+    "totalCu": 45400,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 168,
+    "totalCu": 47420,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 180,
+    "totalCu": 49440,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 192,
+    "totalCu": 51460,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 204,
+    "totalCu": 53380,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 216,
+    "totalCu": 55100,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 228,
+    "totalCu": 56840,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 240,
+    "totalCu": 58560,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 252,
+    "totalCu": 60280,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 264,
+    "totalCu": 62020,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 276,
+    "totalCu": 63740,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 288,
+    "totalCu": 65480,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   },
+   {
+    "themeIndex": 300,
+    "totalCu": 67200,
+    "reason": "Chapter finale page: 20% larger, paid back by the finale reward"
+   }
+  ],
+  "totalCuTable": [ 420, 720, 1100, 1600, 2100, 2640, 3180, 3720, 4260, 4800, 5220, 6740, 6040, 6460, 6860, 7280, 7700, 8100, 8520, 8940, 9340, 9760, 10180, 12700, 11000, 11320, 11640, 11960, 12280, 12600, 12920, 13240, 13560, 13880, 14200, 17420, 14840, 15160, 15480, 15800, 16120, 16440, 16760, 17080, 17400, 17720, 18040, 22040, 18680, 19000, 19220, 19440, 19660, 19880, 20100, 20320, 20540, 20760, 20980, 25440, 21420, 21640, 21860, 22080, 22300, 22520, 22740, 22960, 23180, 23400, 23620, 28600, 24060, 24280, 24500, 24720, 24940, 25160, 25380, 25600, 25820, 26040, 26260, 31780, 26700, 26920, 27140, 27360, 27580, 27800, 28020, 28240, 28460, 28680, 28900, 34940, 29340, 29560, 29780, 30000, 30140, 30280, 30420, 30560, 30700, 30840, 30980, 37340, 31260, 31400, 31540, 31680, 31820, 31960, 32100, 32240, 32380, 32520, 32660, 39360, 32940, 33080, 33220, 33360, 33500, 33640, 33780, 33920, 34060, 34200, 34340, 41380, 34620, 34760, 34900, 35040, 35180, 35320, 35460, 35600, 35740, 35880, 36020, 43400, 36300, 36440, 36580, 36720, 36860, 37000, 37140, 37280, 37420, 37560, 37700, 45400, 37980, 38120, 38260, 38400, 38540, 38680, 38820, 38960, 39100, 39240, 39380, 47420, 39660, 39800, 39940, 40080, 40220, 40360, 40500, 40640, 40780, 40920, 41060, 49440, 41340, 41480, 41620, 41760, 41900, 42040, 42180, 42320, 42460, 42600, 42740, 51460, 43020, 43160, 43300, 43440, 43580, 43720, 43860, 44000, 44120, 44240, 44360, 53380, 44600, 44720, 44840, 44960, 45080, 45200, 45320, 45440, 45560, 45680, 45800, 55100, 46040, 46160, 46280, 46400, 46520, 46640, 46760, 46880, 47000, 47120, 47240, 56840, 47480, 47600, 47720, 47840, 47960, 48080, 48200, 48320, 48440, 48560, 48680, 58560, 48920, 49040, 49160, 49280, 49400, 49520, 49640, 49760, 49880, 50000, 50120, 60280, 50360, 50480, 50600, 50720, 50840, 50960, 51080, 51200, 51320, 51440, 51560, 62020, 51800, 51920, 52040, 52160, 52280, 52400, 52520, 52640, 52760, 52880, 53000, 63740, 53240, 53360, 53480, 53600, 53720, 53840, 53960, 54080, 54200, 54320, 54440, 65480, 54680, 54800, 54920, 55040, 55160, 55280, 55400, 55520, 55640, 55760, 55880, 67200 ]
+ },
+ "levels": [
+  {
+   "level": 1,
+   "id": "crease",
+   "name": "Crease",
+   "stars": 1
+  },
+  {
+   "level": 2,
+   "id": "cut",
+   "name": "Cut",
+   "stars": 1
+  },
+  {
+   "level": 3,
+   "id": "pop",
+   "name": "Pop",
+   "stars": 1
+  },
+  {
+   "level": 4,
+   "id": "gild",
+   "name": "Gild",
+   "stars": 2
+  }
+ ],
+ "starsPerPage": 25,
+ "crisp": {
+  "windowFraction": 0.18,
+  "perfectRebate": 0.05,
+  "streakBonusPerPull": 0.01,
+  "maxRebate": 0.1,
+  "streakResetOn": "a pull outside the gold zone or leaving the page",
+  "companionWindowBonus": 0.06,
+  "note": "Any pull always builds. The gold zone only adds a rebate."
+ },
+ "prank": {
+  "successCu": 40,
+  "blockedCu": 15,
+  "revengeMultiplier": 1.5,
+  "alreadyFloppedCu": 25,
+  "doodles": [
+   "moustache",
+   "googly_eyes",
+   "party_hat",
+   "tiny_socks",
+   "clown_nose",
+   "monocle"
+  ],
+  "appliesPressure": true
+ },
+ "caper": {
+  "flaps": 12,
+  "grid": [ 4, 3 ],
+  "noiseToWake": 2,
+  "firstLiftSafe": true,
+  "wakePenaltyFraction": 0.5,
+  "covers": [
+   {
+    "id": "thin",
+    "name": "Thin Page",
+    "motherLodeCu": 30,
+    "bigCu": 10,
+    "bigCount": 2,
+    "smallCu": 5,
+    "smallCount": 8,
+    "creakCount": 1
+   },
+   {
+    "id": "plump",
+    "name": "Plump Page",
+    "motherLodeCu": 50,
+    "bigCu": 18,
+    "bigCount": 2,
+    "smallCu": 8,
+    "smallCount": 5,
+    "creakCount": 4
+   },
+   {
+    "id": "bulging",
+    "name": "Bulging Page",
+    "motherLodeCu": 68,
+    "bigCu": 25,
+    "bigCount": 3,
+    "smallCu": 10,
+    "smallCount": 2,
+    "creakCount": 6
+   }
+  ],
+  "clue": "Every foil flap prints an arrow pointing to the nearest of eight directions toward the Mother Lode.",
+  "maxLifts": 6,
+  "defaultCover": "plump",
+  "autoPickSeconds": 6,
+  "cleanGetawayBonusCu": 10,
+  "appliesPressure": true
+ },
+ "shield": {
+  "capByTheme": [
+   {
+    "fromTheme": 1,
+    "cap": 3
+   },
+   {
+    "fromTheme": 20,
+    "cap": 4
+   },
+   {
+    "fromTheme": 60,
+    "cap": 5
+   }
+  ],
+  "overflowReward": {
+   "type": "energy",
+   "amount": 1,
+   "note": "Multiplied by Pressure when it comes from the press."
+  }
+ },
+ "repair": {
+  "costFraction": 0.15,
+  "ofWhat": "the cost of the last level built on that pop-up",
+  "freeUntilTheme": 3,
+  "flopRule": "A flopped pop-up keeps its level and stars but must be smoothed before it can be upgraded or before the page can be completed."
+ },
+ "whileAway": {
+  "startsAtTheme": 3,
+  "graceHours": 1,
+  "prankChancePerHour": 0.12,
+  "maxPranks": [
+   {
+    "fromTheme": 3,
+    "max": 1
+   },
+   {
+    "fromTheme": 10,
+    "max": 2
+   },
+   {
+    "fromTheme": 25,
+    "max": 3
+   }
+  ],
+  "caperChancePerHour": 0.05,
+  "maxCapers": 1,
+  "caperLossFraction": 0.04,
+  "caperLossMaxCu": 60,
+  "caperIgnoredBelowCu": 150,
+  "maxFloppedAtOnce": 2,
+  "keepDoodleRewardCu": 10
+ },
+ "revenge": {
+  "listSize": 20,
+  "expiresSeconds": 259200
+ },
+ "foldlings": {
+  "unlockTheme": 2,
+  "foldsBank": "mean Pressure of the presses that supplied the folds, rounded to one decimal",
+  "patterns": [
+   {
+    "id": "fold_crane",
+    "name": "Crane",
+    "folds": 8,
+    "unlockTheme": 2,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 75
+     }
+    ],
+    "scalesWithBank": true,
+    "motif": "bird"
+   },
+   {
+    "id": "fold_frog",
+    "name": "Frog",
+    "folds": 8,
+    "unlockTheme": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 3
+     }
+    ],
+    "scalesWithBank": true,
+    "motif": "frog"
+   },
+   {
+    "id": "fold_boat",
+    "name": "Boat",
+    "folds": 9,
+    "unlockTheme": 6,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 15
+     }
+    ],
+    "action": "raid",
+    "scalesWithBank": true,
+    "motif": "sail"
+   },
+   {
+    "id": "fold_butterfly",
+    "name": "Butterfly",
+    "folds": 10,
+    "unlockTheme": 12,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ],
+    "scalesWithBank": false,
+    "motif": "butterfly"
+   },
+   {
+    "id": "fold_tortoise",
+    "name": "Tortoise",
+    "folds": 8,
+    "unlockTheme": 16,
+    "rewards": [
+     {
+      "type": "shield",
+      "amount": 1
+     },
+     {
+      "type": "companion_food",
+      "foodId": "food_biscuit",
+      "amount": 1
+     }
+    ],
+    "scalesWithBank": false,
+    "motif": "turtle"
+   },
+   {
+    "id": "fold_dragon",
+    "name": "Dragon",
+    "folds": 24,
+    "unlockTheme": 30,
+    "rewards": [],
+    "action": "topsy",
+    "scalesWithBank": true,
+    "motif": "dragon"
+   }
+  ]
+ },
+ "bookmarks": {
+  "unlockTheme": 9,
+  "slots": [
+   {
+    "slot": 1,
+    "unlockTheme": 9
+   },
+   {
+    "slot": 2,
+    "unlockTheme": 18
+   },
+   {
+    "slot": 3,
+    "unlockTheme": 40
+   }
+  ],
+  "cuPerHour": 6,
+  "capHours": 12,
+  "matchBonuses": [
+   {
+    "match": "same biome on 2 bookmarks",
+    "bonus": 0.1
+   },
+   {
+    "match": "same era on 2 bookmarks",
+    "bonus": 0.1
+   },
+   {
+    "match": "same biome on all 3",
+    "bonus": 0.3
+   },
+   {
+    "match": "same era on all 3",
+    "bonus": 0.3
+   },
+   {
+    "match": "a shared mood tag on all 3",
+    "bonus": 0.2
+   }
+  ],
+  "stacking": "Bonuses add up. A 3-match replaces the 2-match of the same kind. Maximum total 0.8.",
+  "swapCooldownSeconds": 3600
+ },
+ "pageCompletion": {
+  "byTheme": [
+   {
+    "fromTheme": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 20
+     }
+    ]
+   },
+   {
+    "fromTheme": 4,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   },
+   {
+    "fromTheme": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 30
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_parcel"
+     }
+    ]
+   },
+   {
+    "fromTheme": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 40
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_parcel"
+     }
+    ]
+   },
+   {
+    "fromTheme": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   }
+  ],
+  "chapterFinale": [
+   {
+    "type": "energy",
+    "amount": 100
+   },
+   {
+    "type": "chest",
+    "chestId": "chest_trunk"
+   },
+   {
+    "type": "companion_food",
+    "foodId": "food_feast",
+    "amount": 1
+   }
+  ],
+  "chapterCosmetic": "frame_<worldId>"
+ },
+ "noSoftLock": [
+  "Ink regenerates forever, at any balance below the cap.",
+  "No currency can go below zero.",
+  "A pop-up never loses a level.",
+  "Smoothing always costs less than the next level.",
+  "Every press pays Foil."
+ ],
+ "simulation": {
+  "tool": "tools/simulate-reference.mjs",
+  "howToRead": "Every band is [min, max] on the mean of at least 5 seeded runs. Days are counted from first launch; the first launch is a Monday 08:00 UTC.",
+  "bands": {
+   "page1ActiveMinutes": [ 1.2, 4 ],
+   "pressesPerInk": [ 1.04, 1.12 ],
+   "pageDay": {
+    "5": {
+     "casual": [ 0, 1 ],
+     "engaged": [ 0, 1 ],
+     "payer": [ 0, 1 ]
+    },
+    "10": {
+     "casual": [ 0.5, 2.5 ],
+     "engaged": [ 0.5, 2 ],
+     "payer": [ 0.5, 2 ]
+    },
+    "25": {
+     "casual": [ 7, 14 ],
+     "engaged": [ 5, 11 ],
+     "payer": [ 4, 9 ]
+    },
+    "50": {
+     "casual": [ 28, 48 ],
+     "engaged": [ 22, 40 ],
+     "payer": [ 18, 33 ]
+    },
+    "100": {
+     "casual": [ 100, 170 ],
+     "engaged": [ 80, 140 ],
+     "payer": [ 60, 110 ]
+    },
+    "300": {
+     "casual": [ 620, 1000 ],
+     "engaged": [ 500, 820 ],
+     "payer": [ 390, 650 ]
+    }
+   },
+   "inkOutPerDay": {
+    "casual": [ 2, 3 ],
+    "engaged": [ 5, 8 ],
+    "payer": [ 5, 8 ]
+   },
+   "parcelsPerDay": {
+    "casual": [ 3.5, 6 ],
+    "engaged": [ 5, 8.5 ],
+    "payer": [ 6, 9.5 ]
+   },
+   "albumOwned": {
+    "casual": [ 92, 106 ],
+    "engaged": [ 98, 108 ],
+    "payer": [ 101, 108 ]
+   },
+   "trackStepsClaimed": {
+    "casual": [ 0.6, 0.85 ],
+    "engaged": [ 0.72, 0.92 ],
+    "payer": [ 0.82, 1 ]
+   }
+  },
+  "personas": [
+   {
+    "id": "casual",
+    "sessionsPerDay": 3,
+    "sessionHoursUtc": [ 8, 13, 21 ],
+    "purchases": false,
+    "crispRate": 0.45,
+    "caperSkill": 0.6,
+    "questCompletion": 0.6,
+    "minigameShare": 0.6
+   },
+   {
+    "id": "engaged",
+    "sessionsPerDay": 8,
+    "sessionHoursUtc": [ 7, 9, 11, 13, 16, 18, 20, 22 ],
+    "purchases": false,
+    "crispRate": 0.65,
+    "caperSkill": 0.85,
+    "questCompletion": 0.95,
+    "minigameShare": 0.95
+   },
+   {
+    "id": "payer",
+    "sessionsPerDay": 8,
+    "sessionHoursUtc": [ 7, 9, 11, 13, 16, 18, 20, 22 ],
+    "purchases": true,
+    "weeklyProductId": "offer_weekend_satchel",
+    "crispRate": 0.65,
+    "caperSkill": 0.85,
+    "questCompletion": 0.95,
+    "minigameShare": 0.95
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "version": 1,
+ "levelCap": 15,
+ "xpToReachLevel": [ 0, 40, 80, 135, 200, 275, 365, 465, 580, 705, 840, 990, 1150, 1325, 1510 ],
+ "xpNote": "xpToReachLevel[n-1] is the XP needed to go from level n-1 to level n.",
+ "rules": {
+  "awake": "Feeding starts or extends the awake timer. Abilities work only while awake. All unlocked companions can be awake at once.",
+  "maxAwakeSeconds": 86400,
+  "xpPerFeeding": {
+   "food_biscuit": 5,
+   "food_tart": 15,
+   "food_feast": 40
+  },
+  "asleepPose": "Curled up beside the press, snoring softly. Never sad, never hungry-looking."
+ },
+ "foods": [
+  {
+   "id": "food_biscuit",
+   "name": "Ginger Crumb",
+   "awakeSeconds": 3600,
+   "description": "A biscuit corner. One hour of enthusiasm."
+  },
+  {
+   "id": "food_tart",
+   "name": "Jam Tart",
+   "awakeSeconds": 14400,
+   "description": "Sticky, round, good for four hours."
+  },
+  {
+   "id": "food_feast",
+   "name": "Midnight Feast",
+   "awakeSeconds": 43200,
+   "description": "A whole tray, shared under a blanket. Twelve hours."
+  }
+ ],
+ "companions": [
+  {
+   "id": "comp_blot",
+   "name": "Blot",
+   "species": "ink octopus",
+   "role": "press",
+   "unlockTheme": 4,
+   "personality": "An anxious optimist who apologises to the furniture and leaves tiny ink kisses on everything.",
+   "ability": {
+    "id": "free_press",
+    "name": "Spare Drop",
+    "text": "Every {value}th press costs no Ink.",
+    "param": "everyNthPress",
+    "valueByLevel": [ 20, 19, 19, 18, 17, 16, 16, 15, 14, 14, 13, 12, 11, 11, 10 ]
+   },
+   "perks": [
+    {
+     "level": 5,
+     "id": "muffle_creak",
+     "name": "Soft Suckers",
+     "text": "The first creak in each Flap Caper makes no noise."
+    },
+    {
+     "level": 10,
+     "id": "bottle_bonus",
+     "name": "Bigger Shake",
+     "text": "Shake the Bottle gives 20 Ink instead of 10."
+    }
+   ],
+   "artPrompt": "A small round ink octopus with deep violet skin, eight stubby curled arms, one arm holding a glass ink bottle like a lantern, huge worried shiny eyes, and a tiny coral bow tie"
+  },
+  {
+   "id": "comp_snip",
+   "name": "Snip",
+   "species": "scissor-billed heron",
+   "role": "mischief",
+   "unlockTheme": 8,
+   "personality": "A deadpan prankster with perfect posture who considers mischief a fine art.",
+   "ability": {
+    "id": "mischief_bonus",
+    "name": "Clean Cut",
+    "text": "Pranks and Flap Capers pay {value} more Foil.",
+    "param": "bonusFraction",
+    "valueByLevel": [ 0.1, 0.136, 0.171, 0.207, 0.243, 0.279, 0.314, 0.35, 0.386, 0.421, 0.457, 0.493, 0.529, 0.564, 0.6 ]
+   },
+   "perks": [
+    {
+     "level": 5,
+     "id": "second_doodle",
+     "name": "Double Doodle",
+     "text": "A successful Prank adds 1 Fold."
+    },
+    {
+     "level": 10,
+     "id": "slip_past",
+     "name": "Slip Past",
+     "text": "A blocked Prank pays 30 CU instead of 15."
+    }
+   ],
+   "artPrompt": "A tall elegant teal heron whose long bill is a pair of round-tipped craft scissors, slim coral legs, one eyebrow raised, a measuring tape worn as a scarf"
+  },
+  {
+   "id": "comp_marble",
+   "name": "Marble",
+   "species": "glass tortoise",
+   "role": "builder",
+   "unlockTheme": 14,
+   "personality": "An unhurried grandmotherly tortoise who has seen every page twice and still claps.",
+   "ability": {
+    "id": "build_rebate",
+    "name": "Steady Hands",
+    "text": "Every pop-up you build returns {value} of its price.",
+    "param": "rebateFraction",
+    "valueByLevel": [ 0.03, 0.036, 0.043, 0.049, 0.056, 0.062, 0.069, 0.075, 0.081, 0.088, 0.094, 0.101, 0.107, 0.114, 0.12 ]
+   },
+   "perks": [
+    {
+     "level": 5,
+     "id": "wide_gold",
+     "name": "Patient Pull",
+     "text": "The gold zone on pull-tabs is wider."
+    },
+    {
+     "level": 10,
+     "id": "auto_smooth",
+     "name": "Heavy Nap",
+     "text": "Once a day, one flopped pop-up is smoothed for free."
+    }
+   ],
+   "artPrompt": "A plump tortoise whose domed shell is a clear glass paperweight with a swirl of amber and turquoise inside, kind half-closed eyes, small round spectacles, sage green skin"
+  }
+ ]
+}

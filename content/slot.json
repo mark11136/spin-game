@@ -1,0 +1,930 @@
+{
+ "version": 1,
+ "machineName": "The Rumblepress",
+ "rules": {
+  "drumCount": 3,
+  "outcomeFirst": true,
+  "shuffleNonTriples": true,
+  "noBlankPresses": true,
+  "minCoinsCuPerPress": 3,
+  "anticipation": "If drums 1 and 2 show the same symbol, drum 3 rolls 900 ms longer with a rising ratchet sound. For sym_crumple the delay is 1400 ms.",
+  "pressureAppliesTo": [
+   "coins",
+   "energy"
+  ],
+  "pressureDoesNotApplyTo": [
+   "shield",
+   "fold"
+  ],
+  "randomness": "Seeded PRNG stored in the save. The outcome is drawn and saved before the drums move.",
+  "ftueHold": {
+   "spinIndex": 30,
+   "untilTheme": 3,
+   "note": "Scripted press 30 fires on press 30 or on the first press on page 3, whichever comes later. Random presses fill the gap."
+  },
+  "mercy": {
+   "description": "If 14 presses in a row contain no triple, press 15 is drawn from triples only, with the same relative weights.",
+   "maxPressesWithoutTriple": 14
+  }
+ },
+ "symbols": [
+  {
+   "id": "sym_dot",
+   "name": "Foil Dot",
+   "role": "coin_s",
+   "description": "A small round gold-foil button. Pays a little on its own and more as a triple."
+  },
+  {
+   "id": "sym_leaf",
+   "name": "Foil Leaf",
+   "role": "coin_m",
+   "description": "A curled sheet of gold leaf, shaped like a real leaf. The steady earner."
+  },
+  {
+   "id": "sym_sun",
+   "name": "Foil Sun",
+   "role": "coin_l",
+   "description": "A blazing foil sun with eight pointed rays. The big one."
+  },
+  {
+   "id": "sym_plane",
+   "name": "Prank Plane",
+   "role": "attack",
+   "description": "A smug folded dart with a curly doodle on the wing. Three launch a Prank."
+  },
+  {
+   "id": "sym_flap",
+   "name": "Secret Flap",
+   "role": "raid",
+   "description": "A half-lifted page flap with two cat eyes glinting behind it. Three start a Flap Caper."
+  },
+  {
+   "id": "sym_weight",
+   "name": "Paperweight",
+   "role": "shield",
+   "description": "A glass half-dome with a swirl inside. Three add one Paperweight to protect your page."
+  },
+  {
+   "id": "sym_ink",
+   "name": "Ink Drop",
+   "role": "energy",
+   "description": "A fat violet drop with a highlight. Three refill your bottle."
+  },
+  {
+   "id": "sym_crease",
+   "name": "Origami Square",
+   "role": "fold",
+   "description": "A coral square with a dashed diagonal. Every single one adds a Fold to your Foldling."
+  },
+  {
+   "id": "sym_crumple",
+   "name": "Crumple",
+   "role": "topsy",
+   "description": "Crumple himself, scowling. Three turn the whole Atlas upside down."
+  }
+ ],
+ "outcomes": [
+  {
+   "id": "out_dot3",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_dot"
+   ],
+   "weight": 88,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 14
+    }
+   ]
+  },
+  {
+   "id": "out_leaf3",
+   "reels": [
+    "sym_leaf",
+    "sym_leaf",
+    "sym_leaf"
+   ],
+   "weight": 54,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 30
+    }
+   ]
+  },
+  {
+   "id": "out_sun3",
+   "reels": [
+    "sym_sun",
+    "sym_sun",
+    "sym_sun"
+   ],
+   "weight": 16,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 90
+    }
+   ]
+  },
+  {
+   "id": "out_plane3",
+   "reels": [
+    "sym_plane",
+    "sym_plane",
+    "sym_plane"
+   ],
+   "weight": 62,
+   "rewards": [],
+   "action": "attack"
+  },
+  {
+   "id": "out_flap3",
+   "reels": [
+    "sym_flap",
+    "sym_flap",
+    "sym_flap"
+   ],
+   "weight": 42,
+   "rewards": [],
+   "action": "raid"
+  },
+  {
+   "id": "out_weight3",
+   "reels": [
+    "sym_weight",
+    "sym_weight",
+    "sym_weight"
+   ],
+   "weight": 46,
+   "rewards": [
+    {
+     "type": "shield",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_ink3",
+   "reels": [
+    "sym_ink",
+    "sym_ink",
+    "sym_ink"
+   ],
+   "weight": 20,
+   "rewards": [
+    {
+     "type": "energy",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "id": "out_crease3",
+   "reels": [
+    "sym_crease",
+    "sym_crease",
+    "sym_crease"
+   ],
+   "weight": 18,
+   "rewards": [
+    {
+     "type": "fold",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "id": "out_crumple3",
+   "reels": [
+    "sym_crumple",
+    "sym_crumple",
+    "sym_crumple"
+   ],
+   "weight": 5,
+   "rewards": [],
+   "action": "topsy"
+  },
+  {
+   "id": "out_mix_ddl",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_leaf"
+   ],
+   "weight": 52,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 8
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddu",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_sun"
+   ],
+   "weight": 30,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 13
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dll",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_leaf"
+   ],
+   "weight": 44,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 10
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dlu",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_sun"
+   ],
+   "weight": 34,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 15
+    }
+   ]
+  },
+  {
+   "id": "out_mix_llu",
+   "reels": [
+    "sym_leaf",
+    "sym_leaf",
+    "sym_sun"
+   ],
+   "weight": 24,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 17
+    }
+   ]
+  },
+  {
+   "id": "out_mix_duu",
+   "reels": [
+    "sym_dot",
+    "sym_sun",
+    "sym_sun"
+   ],
+   "weight": 12,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 20
+    }
+   ]
+  },
+  {
+   "id": "out_mix_luu",
+   "reels": [
+    "sym_leaf",
+    "sym_sun",
+    "sym_sun"
+   ],
+   "weight": 10,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 22
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddp",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_plane"
+   ],
+   "weight": 36,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dlp",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_plane"
+   ],
+   "weight": 26,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    }
+   ]
+  },
+  {
+   "id": "out_mix_llp",
+   "reels": [
+    "sym_leaf",
+    "sym_leaf",
+    "sym_plane"
+   ],
+   "weight": 16,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 8
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dup",
+   "reels": [
+    "sym_dot",
+    "sym_sun",
+    "sym_plane"
+   ],
+   "weight": 12,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 11
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddf",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_flap"
+   ],
+   "weight": 32,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dlf",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_flap"
+   ],
+   "weight": 24,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    }
+   ]
+  },
+  {
+   "id": "out_mix_llf",
+   "reels": [
+    "sym_leaf",
+    "sym_leaf",
+    "sym_flap"
+   ],
+   "weight": 14,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 8
+    }
+   ]
+  },
+  {
+   "id": "out_mix_luf",
+   "reels": [
+    "sym_leaf",
+    "sym_sun",
+    "sym_flap"
+   ],
+   "weight": 8,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 13
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddw",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_weight"
+   ],
+   "weight": 26,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dlw",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_weight"
+   ],
+   "weight": 18,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    }
+   ]
+  },
+  {
+   "id": "out_mix_luw",
+   "reels": [
+    "sym_leaf",
+    "sym_sun",
+    "sym_weight"
+   ],
+   "weight": 8,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 13
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddi",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_ink"
+   ],
+   "weight": 24,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dli",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_ink"
+   ],
+   "weight": 16,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    }
+   ]
+  },
+  {
+   "id": "out_mix_uui",
+   "reels": [
+    "sym_sun",
+    "sym_sun",
+    "sym_ink"
+   ],
+   "weight": 5,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 18
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ddc",
+   "reels": [
+    "sym_dot",
+    "sym_dot",
+    "sym_crease"
+   ],
+   "weight": 44,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dlc",
+   "reels": [
+    "sym_dot",
+    "sym_leaf",
+    "sym_crease"
+   ],
+   "weight": 32,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_luc",
+   "reels": [
+    "sym_leaf",
+    "sym_sun",
+    "sym_crease"
+   ],
+   "weight": 12,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 13
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_lcc",
+   "reels": [
+    "sym_leaf",
+    "sym_crease",
+    "sym_crease"
+   ],
+   "weight": 16,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 4
+    },
+    {
+     "type": "fold",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ucc",
+   "reels": [
+    "sym_sun",
+    "sym_crease",
+    "sym_crease"
+   ],
+   "weight": 6,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 9
+    },
+    {
+     "type": "fold",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "out_mix_pfc",
+   "reels": [
+    "sym_plane",
+    "sym_flap",
+    "sym_crease"
+   ],
+   "weight": 12,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 3
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_wic",
+   "reels": [
+    "sym_weight",
+    "sym_ink",
+    "sym_crease"
+   ],
+   "weight": 10,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 3
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_dxl",
+   "reels": [
+    "sym_dot",
+    "sym_crumple",
+    "sym_leaf"
+   ],
+   "weight": 14,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 6
+    }
+   ]
+  },
+  {
+   "id": "out_mix_uxc",
+   "reels": [
+    "sym_sun",
+    "sym_crumple",
+    "sym_crease"
+   ],
+   "weight": 6,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 9
+    },
+    {
+     "type": "fold",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "out_mix_ppf",
+   "reels": [
+    "sym_plane",
+    "sym_plane",
+    "sym_flap"
+   ],
+   "weight": 10,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 3
+    }
+   ]
+  },
+  {
+   "id": "out_mix_pwf",
+   "reels": [
+    "sym_plane",
+    "sym_weight",
+    "sym_flap"
+   ],
+   "weight": 8,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 3
+    }
+   ]
+  },
+  {
+   "id": "out_mix_iiw",
+   "reels": [
+    "sym_ink",
+    "sym_ink",
+    "sym_weight"
+   ],
+   "weight": 6,
+   "rewards": [
+    {
+     "type": "coins",
+     "cu": 3
+    }
+   ]
+  }
+ ],
+ "betLevels": [
+  {
+   "multiplier": 1,
+   "minEnergy": 0
+  },
+  {
+   "multiplier": 2,
+   "minEnergy": 20
+  },
+  {
+   "multiplier": 3,
+   "minEnergy": 40
+  },
+  {
+   "multiplier": 5,
+   "minEnergy": 80
+  },
+  {
+   "multiplier": 10,
+   "minEnergy": 200
+  },
+  {
+   "multiplier": 20,
+   "minEnergy": 500
+  },
+  {
+   "multiplier": 50,
+   "minEnergy": 1500
+  },
+  {
+   "multiplier": 100,
+   "minEnergy": 4000
+  }
+ ],
+ "betUnlockTheme": {
+  "1": 1,
+  "2": 3,
+  "3": 4,
+  "5": 6,
+  "10": 10,
+  "20": 20,
+  "50": 40,
+  "100": 75
+ },
+ "topsy": {
+  "name": "Topsy Page",
+  "freePresses": 6,
+  "coinMultiplier": 2,
+  "appliesTo": [
+   "coins from the press",
+   "prank payout",
+   "caper loot"
+  ],
+  "pressure": "Locked to the Pressure of the press that triggered it.",
+  "retrigger": "Three Crumples during a Topsy Page add 3 free presses, at most once per Topsy Page.",
+  "retriggerFreePresses": 3
+ },
+ "autoPress": {
+  "unlockTheme": 2,
+  "batchSizes": [ 10, 25, 50, 0 ],
+  "zeroMeans": "until Ink runs out",
+  "pausesOn": [
+   "attack",
+   "raid",
+   "topsy",
+   "foldling_choice",
+   "page_affordable_first_time"
+  ],
+  "minIntervalMs": 1400
+ },
+ "ftueScript": [
+  {
+   "spinIndex": 1,
+   "outcomeId": "out_leaf3"
+  },
+  {
+   "spinIndex": 2,
+   "outcomeId": "out_dot3"
+  },
+  {
+   "spinIndex": 3,
+   "outcomeId": "out_sun3"
+  },
+  {
+   "spinIndex": 4,
+   "outcomeId": "out_mix_ddl"
+  },
+  {
+   "spinIndex": 5,
+   "outcomeId": "out_weight3"
+  },
+  {
+   "spinIndex": 6,
+   "outcomeId": "out_leaf3"
+  },
+  {
+   "spinIndex": 7,
+   "outcomeId": "out_plane3"
+  },
+  {
+   "spinIndex": 8,
+   "outcomeId": "out_mix_dlu"
+  },
+  {
+   "spinIndex": 9,
+   "outcomeId": "out_dot3"
+  },
+  {
+   "spinIndex": 10,
+   "outcomeId": "out_mix_llu"
+  },
+  {
+   "spinIndex": 11,
+   "outcomeId": "out_ink3"
+  },
+  {
+   "spinIndex": 12,
+   "outcomeId": "out_leaf3"
+  },
+  {
+   "spinIndex": 13,
+   "outcomeId": "out_flap3"
+  },
+  {
+   "spinIndex": 14,
+   "outcomeId": "out_mix_dll"
+  },
+  {
+   "spinIndex": 15,
+   "outcomeId": "out_sun3"
+  },
+  {
+   "spinIndex": 16,
+   "outcomeId": "out_mix_ddc"
+  },
+  {
+   "spinIndex": 17,
+   "outcomeId": "out_dot3"
+  },
+  {
+   "spinIndex": 18,
+   "outcomeId": "out_plane3"
+  },
+  {
+   "spinIndex": 19,
+   "outcomeId": "out_leaf3"
+  },
+  {
+   "spinIndex": 20,
+   "outcomeId": "out_mix_luu"
+  },
+  {
+   "spinIndex": 21,
+   "outcomeId": "out_crease3"
+  },
+  {
+   "spinIndex": 22,
+   "outcomeId": "out_weight3"
+  },
+  {
+   "spinIndex": 23,
+   "outcomeId": "out_mix_ddu"
+  },
+  {
+   "spinIndex": 24,
+   "outcomeId": "out_flap3"
+  },
+  {
+   "spinIndex": 25,
+   "outcomeId": "out_leaf3"
+  },
+  {
+   "spinIndex": 26,
+   "outcomeId": "out_mix_lcc"
+  },
+  {
+   "spinIndex": 27,
+   "outcomeId": "out_ink3"
+  },
+  {
+   "spinIndex": 28,
+   "outcomeId": "out_sun3"
+  },
+  {
+   "spinIndex": 29,
+   "outcomeId": "out_mix_dlc"
+  },
+  {
+   "spinIndex": 30,
+   "outcomeId": "out_crumple3"
+  }
+ ]
+}

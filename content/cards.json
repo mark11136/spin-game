@@ -1,0 +1,2514 @@
+{
+ "version": 1,
+ "displayNameSingular": "Stamp",
+ "displayNamePlural": "Stamps",
+ "goldenDisplayName": "Gilded",
+ "bothAlbumsReward": [
+  {
+   "type": "cosmetic",
+   "cosmeticId": "press_skin_gilded"
+  }
+ ],
+ "albums": [
+  {
+   "id": "album_first_edition",
+   "name": "First Edition",
+   "description": "The daytime album: workshops, harbors, sweets and sky.",
+   "order": 1,
+   "sets": [
+    {
+     "id": "set_a1_s01",
+     "order": 1,
+     "name": "First Folds",
+     "description": "Starter pages of lanterns, kettles and honeybees, where every apprentice learns to crease.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 30
+      },
+      {
+       "type": "coins",
+       "cu": 300
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s01_1",
+       "slot": 1,
+       "name": "Tuck's First Crease",
+       "flavor": "Tuck folds a corner so neatly the corner applauds.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A cheerful pangolin in a small blue apron pressing a sharp crease into a yellow sheet with a bone folder on a wooden workbench"
+      },
+      {
+       "id": "card_a1_s01_2",
+       "slot": 2,
+       "name": "Blot's Bottled Ink",
+       "flavor": "Blot corks each bottle with a tentacle and a small sigh of pride.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A plump violet octopus corking a bottle of midnight blue ink, with a row of full glass bottles lined up on a shelf behind"
+      },
+      {
+       "id": "card_a1_s01_3",
+       "slot": 3,
+       "name": "Marble Pins Spring",
+       "flavor": "Marble has not moved since breakfast, and the pages are grateful.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A glass tortoise with a clear shell sitting on a stack of fluttering pages, one pink blossom stuck to its shell"
+      },
+      {
+       "id": "card_a1_s01_4",
+       "slot": 4,
+       "name": "Snip Snips the Bunting",
+       "flavor": "Snip says it was already crooked. Snip says a lot of things.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A grey heron with a long scissor-shaped bill cutting a string of triangular red and teal bunting above a cobbled lane"
+      },
+      {
+       "id": "card_a1_s01_5",
+       "slot": 5,
+       "name": "Lantern Quay Lullaby",
+       "flavor": "The lanterns hum at dusk, just a little flat.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A row of folded red lanterns glowing along a stone harbor quay with one small yellow rowboat tied to a post"
+      },
+      {
+       "id": "card_a1_s01_6",
+       "slot": 6,
+       "name": "Honeybee Hill Hum",
+       "flavor": "Even the hive follows a crease pattern, and nobody asked it to.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Striped bees circling a folded golden beehive on a green hill dotted with white daisies and a small wooden signpost"
+      },
+      {
+       "id": "card_a1_s01_7",
+       "slot": 7,
+       "name": "Kettle Canyon Whistle",
+       "flavor": "The kettle boils at noon, and so do several nearby cliffs.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A giant copper kettle perched on a red canyon rim whistling a curl of white steam across a pale blue sky"
+      },
+      {
+       "id": "card_a1_s01_8",
+       "slot": 8,
+       "name": "Vellum Binds On",
+       "flavor": "His feathers rustle on every turn, which is how he tells the time.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A barn owl in round spectacles with page-like layered feathers stitching a thick book spine with red thread at a lamp-lit desk"
+      },
+      {
+       "id": "card_a1_s01_9",
+       "slot": 9,
+       "name": "Crumple Rolls Away",
+       "flavor": "Last seen rolling downhill, giggling, with a very smug crinkle.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A crumpled white ball with two small eyes and a grin rolling down a windmill meadow, leaving a zigzag trail through tall grass"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s02",
+     "order": 2,
+     "name": "Salt & Sails",
+     "description": "Tall ships, tide pools and faraway ports, all smelling faintly of wet paper.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      },
+      {
+       "type": "coins",
+       "cu": 400
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s02_1",
+       "slot": 1,
+       "name": "Barnacle Bookkeeper",
+       "flavor": "The ledger is mostly barnacles now, and it balances better.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small crab wearing round spectacles on a barnacled dock post holding a tiny teal ledger beside a coil of rope"
+      },
+      {
+       "id": "card_a1_s02_2",
+       "slot": 2,
+       "name": "Gull Guesswork",
+       "flavor": "Navigation by seagull is accurate roughly one time in gull.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A plump white seagull standing on a wooden ship's wheel pointing a wing left while a brass compass spins beside it"
+      },
+      {
+       "id": "card_a1_s02_3",
+       "slot": 3,
+       "name": "Tide Pool Tenants",
+       "flavor": "Rent is paid in sea glass, due whenever the tide remembers.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A pink starfish and a green anemone sharing a tide pool with a tiny snail holding a pebble doorstop"
+      },
+      {
+       "id": "card_a1_s02_4",
+       "slot": 4,
+       "name": "Spice Sack Stack",
+       "flavor": "Everything here smells like a sneeze that came out delicious.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tall pyramid of open sacks filled with orange saffron, red chili and green cardamom on a sunny market stall"
+      },
+      {
+       "id": "card_a1_s02_5",
+       "slot": 5,
+       "name": "Soggy Bottle Mail",
+       "flavor": "It arrived eventually. So did the bottle's three previous owners, crabs.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A green glass bottle with a rolled scroll inside washing onto a sandy shore beside a hermit crab peeking at it"
+      },
+      {
+       "id": "card_a1_s02_6",
+       "slot": 6,
+       "name": "Atoll Nap",
+       "flavor": "Marble sleeps on the atoll so slowly the tide takes shifts around her.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A glass tortoise dozing on a small sandy atoll under one palm tree while turquoise waves lap at his shell"
+      },
+      {
+       "id": "card_a1_s02_7",
+       "slot": 7,
+       "name": "Teahouse Tentacle",
+       "flavor": "The kraken pours with six arms and judges with the other two.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A giant violet kraken in a round teahouse pouring green tea from a tiny porcelain pot into small cups"
+      },
+      {
+       "id": "card_a1_s02_8",
+       "slot": 8,
+       "name": "Crumple Sets Sail",
+       "flavor": "Crumple makes a poor sail but an excellent excuse.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A crumpled white ball with a smirk stretched across the mast of a tiny wooden boat, clutching a rolled scroll tightly"
+      },
+      {
+       "id": "card_a1_s02_9",
+       "slot": 9,
+       "name": "The Whale Who Docked",
+       "flavor": "The harbor master lets it park there. He tried arguing once.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A big blue whale moored to a pier with thick ropes and a captain's hat, small sailboats bobbing beside its tail"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s03",
+     "order": 3,
+     "name": "Green Tangle",
+     "description": "Vines, fireflies and treetop trams tangled so thickly that the pages stick together.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 50
+      },
+      {
+       "type": "coins",
+       "cu": 500
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s03_1",
+       "slot": 1,
+       "name": "Dewdrop Doorbell",
+       "flavor": "Ring once and the whole fern rings back, politely.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A single glittering dewdrop hanging beside a tiny round green door set in the trunk of a mossy tree"
+      },
+      {
+       "id": "card_a1_s03_2",
+       "slot": 2,
+       "name": "Firefly Lamplighters",
+       "flavor": "Their shift ends when the first one yawns.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Three glowing fireflies carrying tiny lanterns along a vine strung between two trees at twilight"
+      },
+      {
+       "id": "card_a1_s03_3",
+       "slot": 3,
+       "name": "Bamboo Wind Organ",
+       "flavor": "Every breeze plays a different tune, mostly the same sad one.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A cluster of tall green bamboo stalks of different lengths hollowed like pipes, with a small panda napping beside them"
+      },
+      {
+       "id": "card_a1_s03_4",
+       "slot": 4,
+       "name": "Mangrove Stilt Walk",
+       "flavor": "The mudskipper insists the roots were built for him.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A mudskipper wearing tiny yellow rain boots hopping across tangled mangrove roots above shallow green water"
+      },
+      {
+       "id": "card_a1_s03_5",
+       "slot": 5,
+       "name": "Cloudforest Teapot",
+       "flavor": "Fog steeps for ten minutes, then the whole forest drinks.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A fat ceramic teapot sitting on a mossy log with a ribbon of white fog pouring from its spout into the trees"
+      },
+      {
+       "id": "card_a1_s03_6",
+       "slot": 6,
+       "name": "Sloth Station Master",
+       "flavor": "The train is due. It has been due since Tuesday.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A shaggy sloth in a red station cap hanging from a lamp post and slowly raising a green flag beside a leafy platform"
+      },
+      {
+       "id": "card_a1_s03_7",
+       "slot": 7,
+       "name": "Toucan Tram Conductor",
+       "flavor": "He punches tickets with his beak and sometimes the passengers.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A toucan with a huge orange bill punching a ticket inside a small wooden tram car hung from a high jungle cable"
+      },
+      {
+       "id": "card_a1_s03_8",
+       "slot": 8,
+       "name": "Mossbell Ringing",
+       "flavor": "The moss muffles the clang, so the snails ring it harder.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A huge old bronze bell thick with green moss and snails hanging from a stone arch deep in a misty mountain cloister"
+      },
+      {
+       "id": "card_a1_s03_9",
+       "slot": 9,
+       "name": "The Walking Woods",
+       "flavor": "A grove that migrated overnight and left the shade behind.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A line of trees walking on thick root legs across a sunset meadow, a small bird's nest tilting on one branch"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s04",
+     "order": 4,
+     "name": "Sands of Long Ago",
+     "description": "Sunbaked pages where the first paper makers pressed reeds into sheets.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 60
+      },
+      {
+       "type": "coins",
+       "cu": 650
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s04_1",
+       "slot": 1,
+       "name": "Reed Pen Practice",
+       "flavor": "Ibis wrote his name forty times, once without a smudge.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A white ibis with a curved beak dipping a reed pen into a black ink pot beside a stack of pale reed sheets"
+      },
+      {
+       "id": "card_a1_s04_2",
+       "slot": 2,
+       "name": "Caravan Snack Break",
+       "flavor": "Dates are shared fairly, by whoever the camel stares at.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Three camels in colorful woven blankets resting by a dune and sharing a basket of brown dates"
+      },
+      {
+       "id": "card_a1_s04_3",
+       "slot": 3,
+       "name": "Pressed Reed Sheets",
+       "flavor": "Drying takes a day, a frog sits on the corner to keep time.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Pale golden reed sheets laid flat on a riverbank to dry in the sun with a small green frog sitting on one corner"
+      },
+      {
+       "id": "card_a1_s04_4",
+       "slot": 4,
+       "name": "Terracotta Pot Parade",
+       "flavor": "The pots walk home in a line, clinking like a very small orchestra.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A line of orange clay pots with little legs marching along a dusty hill road, the largest leading with a lid like a hat"
+      },
+      {
+       "id": "card_a1_s04_5",
+       "slot": 5,
+       "name": "Sunken Sundial",
+       "flavor": "It tells time only when the dune lets it, and the dune is moody.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A bronze sundial half buried in golden sand, its long shadow curling like a question mark, a lizard lounging on the dial"
+      },
+      {
+       "id": "card_a1_s04_6",
+       "slot": 6,
+       "name": "Hanging Garden Lift",
+       "flavor": "Ferns go up in a bucket and come down having opinions.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A rope pulley hoisting a wooden bucket of green ferns up a sandstone wall hung with terraces of flowers"
+      },
+      {
+       "id": "card_a1_s04_7",
+       "slot": 7,
+       "name": "Oasis of Echoes",
+       "flavor": "The fox shouted hello, and the pond replied with three alibis.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A small sand-colored fennec fox shouting across a blue oasis pool whose ripples form echoing copies of its face"
+      },
+      {
+       "id": "card_a1_s04_8",
+       "slot": 8,
+       "name": "Stargazer's Dune",
+       "flavor": "He counted every star twice and found one extra, kept as a pet.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A tall jackal on a dune summit peering through a rolled-up scroll like a telescope under a sky of bright constellations"
+      },
+      {
+       "id": "card_a1_s04_9",
+       "slot": 9,
+       "name": "The Missing Corner",
+       "flavor": "One torn edge in a sealed vault, shaped like a ball that left.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A torn-edged ancient sheet displayed under a glass dome in a candlelit sand vault, one corner missing, a scarab beetle pointing at the gap"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s05",
+     "order": 5,
+     "name": "The Sweet Tooth",
+     "description": "A chapter printed on rice paper, entirely edible and slightly nibbled.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 75
+      },
+      {
+       "type": "coins",
+       "cu": 800
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s05_1",
+       "slot": 1,
+       "name": "Gingerbread Gutters",
+       "flavor": "Rainwater turns to icing here, so nobody minds the leaks.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A gingerbread house with white icing gutters and gumdrop shingles, a small bluebird perched on a candy cane chimney"
+      },
+      {
+       "id": "card_a1_s05_2",
+       "slot": 2,
+       "name": "Syrup Slide",
+       "flavor": "The snail took the express route, which is the same route, only stickier.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tiny snail with an amber shell sliding down a glossy waterfall of golden maple syrup between two stacks of waffles"
+      },
+      {
+       "id": "card_a1_s05_3",
+       "slot": 3,
+       "name": "Noodle Knot Bridge",
+       "flavor": "Held together by tradition and quite a lot of sauce.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A long bridge of knotted yellow noodles over a steaming broth river, a mouse in a bowler hat crossing it carefully"
+      },
+      {
+       "id": "card_a1_s05_4",
+       "slot": 4,
+       "name": "Pancake Plateau",
+       "flavor": "Dawn arrives as a pat of butter, melting slowly across the summit.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A tall stack of fluffy pancakes shaped like a canyon mesa with a golden butter pat sliding down its side"
+      },
+      {
+       "id": "card_a1_s05_5",
+       "slot": 5,
+       "name": "Sorbet Scoop Slope",
+       "flavor": "The penguins sled down on cones and skip the landing.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "Two penguins in tiny hats sledding down a pink and green sorbet hill on waffle cones toward a mint-leaf forest"
+      },
+      {
+       "id": "card_a1_s05_6",
+       "slot": 6,
+       "name": "Cheese Moon Miner",
+       "flavor": "He mines a little each night, mostly the nibbling kind.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A mouse in a yellow hard hat chipping cheese from a round golden moon with tiny holes, a small pickaxe in hand"
+      },
+      {
+       "id": "card_a1_s05_7",
+       "slot": 7,
+       "name": "Bubble Tea Float",
+       "flavor": "The otter drifts through the pearls and keeps the straw as a periscope.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A sea otter floating in a giant clear cup of milky tea with dark tapioca pearls and a wide striped straw"
+      },
+      {
+       "id": "card_a1_s05_8",
+       "slot": 8,
+       "name": "Tuck's Crumb Trap",
+       "flavor": "It held for nine seconds, then something hungry and apologetic found it.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A pangolin in a blue apron beside a propped-up box on a stick, a trail of pastry crumbs leading in, one crumb left"
+      },
+      {
+       "id": "card_a1_s05_9",
+       "slot": 9,
+       "name": "The Grand Soufflé",
+       "flavor": "Rises at dawn, falls at lunch, and takes a bow in between.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "An enormous golden soufflé floating like a balloon above a checkered picnic blanket, tiny ants cheering with flags"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s06",
+     "order": 6,
+     "name": "Cogs & Chimneys",
+     "description": "Brass, steam and typewriters, where every page has a moving part.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 90
+      },
+      {
+       "type": "coins",
+       "cu": 1000
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s06_1",
+       "slot": 1,
+       "name": "Umbrella Assembly Line",
+       "flavor": "Forty umbrellas an hour, all of them left on a bus.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Several mice in aprons on a long conveyor belt fitting colorful umbrella canopies onto brass ribs in a brick factory"
+      },
+      {
+       "id": "card_a1_s06_2",
+       "slot": 2,
+       "name": "Typewriter Hop",
+       "flavor": "The grasshopper writes in all caps, mostly through enthusiasm.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A green grasshopper leaping across the round keys of a big black typewriter, a single sheet curling out above"
+      },
+      {
+       "id": "card_a1_s06_3",
+       "slot": 3,
+       "name": "Clocktower Cuckoo",
+       "flavor": "Stuck halfway out the little door since a quarter past noon.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A speckled cuckoo bird half out of a tiny door on a stone clock tower with huge brass hands against a hazy orange sky"
+      },
+      {
+       "id": "card_a1_s06_4",
+       "slot": 4,
+       "name": "Bellows Breath",
+       "flavor": "The foundry inhales through leather and exhales in embers.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A giant leather bellows blowing a bright orange glow into a forge, a small red salamander warming itself on top"
+      },
+      {
+       "id": "card_a1_s06_5",
+       "slot": 5,
+       "name": "Magnet Mountain Mix-up",
+       "flavor": "Spoons, keys and one very surprised sheep, all stuck.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A grey mountain with a horseshoe magnet peak pulling silver spoons, keys and a stuck white sheep up its slope"
+      },
+      {
+       "id": "card_a1_s06_6",
+       "slot": 6,
+       "name": "Lock Hop Barge",
+       "flavor": "The ducklings count the gates, the barge counts the ducklings.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A red barge sitting in a river lock between tall brass gates, five yellow ducklings paddling in a neat row beside it"
+      },
+      {
+       "id": "card_a1_s06_7",
+       "slot": 7,
+       "name": "Airship Anchorage",
+       "flavor": "Parking is a rope, a prayer and one extremely patient lamppost.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A round striped airship tethered with thick ropes to a lamppost on a tall iron tower above rooftops and chimney smoke"
+      },
+      {
+       "id": "card_a1_s06_8",
+       "slot": 8,
+       "name": "Brasswork Bloom",
+       "flavor": "The bee tests every petal for tolerances and then for honey.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A large brass flower with gear-shaped petals slowly opening in a greenhouse, a fuzzy bee landing on its copper center"
+      },
+      {
+       "id": "card_a1_s06_9",
+       "slot": 9,
+       "name": "The Three Drums",
+       "flavor": "Tuck oils the drums that first rolled out the world.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A small pangolin on a ladder oiling three giant interlocking brass drums, each in a different red, blue and yellow hue"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s07",
+     "order": 7,
+     "name": "Frostfold",
+     "description": "Snow-white pages where every footprint is a fresh crease.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 110
+      },
+      {
+       "type": "coins",
+       "cu": 1200
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s07_1",
+       "slot": 1,
+       "name": "Mitten Market Line",
+       "flavor": "Every mitten here has a twin, a rival and an unmatched cousin.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Dozens of knitted red and blue mittens pegged on a clothesline between two stalls, a white hare sorting them in the snow"
+      },
+      {
+       "id": "card_a1_s07_2",
+       "slot": 2,
+       "name": "Hot Spring Soak",
+       "flavor": "The monkey wears a snowball on his head and a look of conquered stress.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A pink-faced snow monkey sitting in a steaming spring with a round snowball balanced on its head, snowy rocks all around"
+      },
+      {
+       "id": "card_a1_s07_3",
+       "slot": 3,
+       "name": "Penguin Promenade",
+       "flavor": "They strut in step, then slip in step. Always in step.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A line of five penguins in striped knitted scarves walking along a seaside ice path, the last one sliding on its belly"
+      },
+      {
+       "id": "card_a1_s07_4",
+       "slot": 4,
+       "name": "Reindeer Relay",
+       "flavor": "Antlers on, ribbon passed, nobody checks who finished first.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A reindeer handing a long red ribbon to a second reindeer on a snowy track lined with small pine trees"
+      },
+      {
+       "id": "card_a1_s07_5",
+       "slot": 5,
+       "name": "Sledder's Summit",
+       "flavor": "The fox goes down faster than the sled, who is still on the hill.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A small orange fox riding a round wooden tray sled down a steep white slope with powder flying behind in a swirl"
+      },
+      {
+       "id": "card_a1_s07_6",
+       "slot": 6,
+       "name": "Icicle Opera",
+       "flavor": "The hare hits the high note and three icicles drop, applauding.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A white hare in a tiny bow tie singing on a stage lined with giant glittering icicle organ pipes"
+      },
+      {
+       "id": "card_a1_s07_7",
+       "slot": 7,
+       "name": "Aurora Camp",
+       "flavor": "A polar bear toasts marshmallows under lights that never get tired.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A white polar bear beside a small orange tent roasting marshmallows on a stick under green and violet curtains of aurora"
+      },
+      {
+       "id": "card_a1_s07_8",
+       "slot": 8,
+       "name": "Palace of Snowglobes",
+       "flavor": "Each globe holds a town. One holds the palace, and it's very meta.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A palace built from giant glass snowglobes, each holding a tiny glowing town, a mouse curator with a feather duster beneath"
+      },
+      {
+       "id": "card_a1_s07_9",
+       "slot": 9,
+       "name": "The Borrowed Scarf",
+       "flavor": "Crumple's first good deed, wrapped twice around a stranger.",
+       "rarity": 4,
+       "golden": true,
+       "artPrompt": "A crumpled white ball with a smile handing a striped green scarf to a shivering fox kit in a swirling blizzard"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s08",
+     "order": 8,
+     "name": "Below the Waves",
+     "description": "Waterproof pages of coral, kelp and extremely polite jellyfish.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 130
+      },
+      {
+       "type": "coins",
+       "cu": 1500
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s08_1",
+       "slot": 1,
+       "name": "Polite Jellyfish",
+       "flavor": "He tips his tiny hat to everyone, even the rocks.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A translucent pink jellyfish tipping a tiny black top hat while drifting past a bed of orange coral"
+      },
+      {
+       "id": "card_a1_s08_2",
+       "slot": 2,
+       "name": "Hermit Crab Move-In",
+       "flavor": "The teapot shell fits perfectly. It pours when he gets angry.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small red hermit crab carrying a blue china teapot as a shell across rippled white sand with a seashell sign behind"
+      },
+      {
+       "id": "card_a1_s08_3",
+       "slot": 3,
+       "name": "Kelp Comb-Over",
+       "flavor": "The otter styles the forest each morning, one fond frond at a time.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A sea otter holding a tiny silver comb, tidying a tall green kelp strand like hair, a small fish watching approvingly"
+      },
+      {
+       "id": "card_a1_s08_4",
+       "slot": 4,
+       "name": "Pearl Post Clerk",
+       "flavor": "Each parcel is sealed with wax and quite a lot of suspicion.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A grey clam sealing a small box with red wax at a counter inside a shell-shaped post office lit by round pearls"
+      },
+      {
+       "id": "card_a1_s08_5",
+       "slot": 5,
+       "name": "Anglerfish Porch Light",
+       "flavor": "He leaves the lamp on for lost shrimp and lazy clownfish.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A dark anglerfish whose glowing lure lights the porch of a small coral cottage, a lost orange shrimp stepping up to knock"
+      },
+      {
+       "id": "card_a1_s08_6",
+       "slot": 6,
+       "name": "Submarine Suburb",
+       "flavor": "Every yard has a seaweed lawn and a strongly worded sea cucumber.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A yellow submarine mowing a green seaweed lawn outside a row of tidy shell houses with round porthole windows"
+      },
+      {
+       "id": "card_a1_s08_7",
+       "slot": 7,
+       "name": "The Sunken Carnival",
+       "flavor": "The carousel still turns, driven by seahorses with something to prove.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A coral carousel with five colorful seahorses spinning beneath a rusty striped tent sunken at the bottom of the sea"
+      },
+      {
+       "id": "card_a1_s08_8",
+       "slot": 8,
+       "name": "Jellyfish Ballroom",
+       "flavor": "They waltz in three-quarter time and about forty-eight tentacles.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A grand glowing ballroom underwater where pairs of luminous blue and pink jellyfish waltz beneath a chandelier of bubbles"
+      },
+      {
+       "id": "card_a1_s08_9",
+       "slot": 9,
+       "name": "Letter in a Bottle",
+       "flavor": "A green bottle, one crumpled message: stop fixing it without me.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A green glass bottle with a crumpled white ball face pressed inside drifting under the glowing moon over a calm lagoon"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s09",
+     "order": 9,
+     "name": "Tall Tales",
+     "description": "Castles, beanstalks and dragons who mostly want a quiet afternoon.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 160
+      },
+      {
+       "type": "coins",
+       "cu": 1900
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s09_1",
+       "slot": 1,
+       "name": "Beanstalk Delivery",
+       "flavor": "A snail with a sack, three weeks late, still cheerful.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A snail with a heavy parcel sack climbing a giant green beanstalk past huge curling leaves toward white clouds"
+      },
+      {
+       "id": "card_a1_s09_2",
+       "slot": 2,
+       "name": "Troll Toll Booth",
+       "flavor": "The toll is one button and a compliment on the bridge.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A big gentle green troll in a small hut at a stone bridge holding a jar full of buttons, a goat waiting to cross"
+      },
+      {
+       "id": "card_a1_s09_3",
+       "slot": 3,
+       "name": "Frog Prince Sulk",
+       "flavor": "He did not ask to be kissed and the ducks keep trying.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A frog in a tiny gold crown sulking on a lily pad while three hopeful ducks in bows paddle toward him"
+      },
+      {
+       "id": "card_a1_s09_4",
+       "slot": 4,
+       "name": "Wizard's Laundry Day",
+       "flavor": "Star-spangled robes dry faster, and some drift off by afternoon.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Long starry blue robes pegged on a clothesline outside a crooked tower, a black cat chasing one robe sleeve in the breeze"
+      },
+      {
+       "id": "card_a1_s09_5",
+       "slot": 5,
+       "name": "Giant's Pantry Pea",
+       "flavor": "One pea, one mouse, and a very long negotiation.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A mouse leaning on a gigantic green pea beside enormous jars and a loaf of bread as tall as a house"
+      },
+      {
+       "id": "card_a1_s09_6",
+       "slot": 6,
+       "name": "Dragon Day Nursery",
+       "flavor": "Mother dragon knits tiny cozy sleeves for the flames.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A big green dragon knitting a scarf by a row of wooden cradles holding three sleeping baby dragons puffing small smoke rings"
+      },
+      {
+       "id": "card_a1_s09_7",
+       "slot": 7,
+       "name": "Unicorn Salon",
+       "flavor": "Eleven curlers, one unicorn, an unreasonable amount of glitter.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A white unicorn with a rainbow mane in pink curlers sitting in a salon chair, a rabbit holding a silver mirror"
+      },
+      {
+       "id": "card_a1_s09_8",
+       "slot": 8,
+       "name": "Thimble Castle",
+       "flavor": "A castle built inside a sewing thimble and still room for a moat.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A tiny stone castle built inside a silver thimble with a red flag on top and a moat made from a thread spool"
+      },
+      {
+       "id": "card_a1_s09_9",
+       "slot": 9,
+       "name": "The First Drawing",
+       "flavor": "Faint pencil lines and a ball tucked in the gate, where it all began.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A faint pencil sketch of a castle on a cream wall with a crumpled ball in the gateway, a goose and hedgehog knight admiring it"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s10",
+     "order": 10,
+     "name": "The Toybox",
+     "description": "Blocks, marbles and wind-up beasts in bright primary colors.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 200
+      },
+      {
+       "type": "coins",
+       "cu": 2400
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s10_1",
+       "slot": 1,
+       "name": "Block Tower Wobble",
+       "flavor": "Six blocks high, then the kitten arrives with intentions.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tower of red, yellow and blue wooden blocks wobbling at the top while a small grey kitten peers up with raised paws"
+      },
+      {
+       "id": "card_a1_s10_2",
+       "slot": 2,
+       "name": "Wind-Up Mouse Gallop",
+       "flavor": "Fully wound, he outruns the cat for exactly forty seconds.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A tin wind-up mouse with a silver key in his back galloping across a polished floor leaving tiny squeaky wheel tracks"
+      },
+      {
+       "id": "card_a1_s10_3",
+       "slot": 3,
+       "name": "Kite String Tangle",
+       "flavor": "The fox wanted a kite, and the kite wanted a quiet life.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A red fox tangled in the string of a yellow diamond kite, one paw pinched, hanging from a clothesline against the sky"
+      },
+      {
+       "id": "card_a1_s10_4",
+       "slot": 4,
+       "name": "Marble Run Racers",
+       "flavor": "Marble watches the race, as she is slower than every contestant.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A wooden marble run with colorful glass marbles speeding through a spiral, a glass tortoise watching calmly from the finish ramp"
+      },
+      {
+       "id": "card_a1_s10_5",
+       "slot": 5,
+       "name": "Tin Robot Tea Party",
+       "flavor": "He pours with great precision, mostly into the teddy's lap.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A small blue tin robot pouring tea into a toy cup for a seated teddy bear and a porcelain doll friend at a tiny table"
+      },
+      {
+       "id": "card_a1_s10_6",
+       "slot": 6,
+       "name": "Plush Peak Climb",
+       "flavor": "The summit is a button. Nobody has reached it, in two hundred years.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "Three tiny teddy bears in knitted hats roped together climbing a soft stuffed mountain with a large button at the peak"
+      },
+      {
+       "id": "card_a1_s10_7",
+       "slot": 7,
+       "name": "Dollhouse Dinner",
+       "flavor": "The mouse family eats in the dining room and sleeps in the oven.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A cutaway dollhouse with a mouse family eating dinner at a small table in a candlelit dining room, wallpaper in green stripes"
+      },
+      {
+       "id": "card_a1_s10_8",
+       "slot": 8,
+       "name": "Bathtub Regatta",
+       "flavor": "The rubber duck commodore refuses to squeak during the national anthem.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "Several small sailboats and one yellow rubber duck racing across a bathtub of white bubbles toward a bar of soap island"
+      },
+      {
+       "id": "card_a1_s10_9",
+       "slot": 9,
+       "name": "Crumple at Play",
+       "flavor": "He tried to be villainous, then found a ball pit, then forgot.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A crumpled white ball with eyes joyfully tumbling in a pit of colorful plastic balls wearing a red building block as a hat"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s11",
+     "order": 11,
+     "name": "Market Roads",
+     "description": "Trade routes, festivals and night markets from a hundred friendly traditions.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 250
+      },
+      {
+       "type": "coins",
+       "cu": 3000
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s11_1",
+       "slot": 1,
+       "name": "Silk Thread Weavers",
+       "flavor": "Eight legs, eight looms, and exactly zero dropped stitches.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A group of small spiders at looms weaving shimmering silk in violet and gold between two lanterns in a desert caravan stop"
+      },
+      {
+       "id": "card_a1_s11_2",
+       "slot": 2,
+       "name": "Marigold Garland Maker",
+       "flavor": "A bee strings the garland, and does a bit of personal tasting.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A fuzzy bee carrying a long string of orange marigolds through a sunny courtyard arch toward a waiting donkey"
+      },
+      {
+       "id": "card_a1_s11_3",
+       "slot": 3,
+       "name": "Thousand Tile Plaza",
+       "flavor": "The lizard rests on the one tile that is slightly wrong, on purpose.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A wide plaza with blue and white tile mosaics, a small green lizard sunning itself on a single crooked tile"
+      },
+      {
+       "id": "card_a1_s11_4",
+       "slot": 4,
+       "name": "Stilt House Sunrise",
+       "flavor": "The tide comes in and the whole street politely lifts its feet.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Wooden houses on tall stilts standing in shallow shining water at sunrise, a white pelican gliding between them"
+      },
+      {
+       "id": "card_a1_s11_5",
+       "slot": 5,
+       "name": "Drumbeat Savanna",
+       "flavor": "The zebras lead in black and white, the giraffes lead in tall.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "Zebras beating round drums under an acacia tree while a young giraffe taps along with its hoof on a hollow log"
+      },
+      {
+       "id": "card_a1_s11_6",
+       "slot": 6,
+       "name": "Yurts Under the Stars",
+       "flavor": "Felt, firelight and goats, one of which is somehow the host.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "Round white felt yurts glowing from within under a sky full of stars, a small goat wearing a bell standing at the door"
+      },
+      {
+       "id": "card_a1_s11_7",
+       "slot": 7,
+       "name": "Lantern Pass Parade",
+       "flavor": "Lit one by one, until the mountain looks like it's thinking.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A long line of glowing red and gold lanterns winding up a mountain trail behind a shaggy yak carrying a bundle"
+      },
+      {
+       "id": "card_a1_s11_8",
+       "slot": 8,
+       "name": "Festival of Colors",
+       "flavor": "The elephants had a head start, and the paint had a field day.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "Two elephants spraying clouds of pink, yellow and blue powder into the air in a village square with laughing monkeys watching"
+      },
+      {
+       "id": "card_a1_s11_9",
+       "slot": 9,
+       "name": "Crumple Hauls Shopping",
+       "flavor": "He balanced six baskets and forgot he was supposed to be sulking.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A crumpled white ball balancing six baskets of vegetables on top of him, a grateful goat shopkeeper holding the door open"
+      }
+     ]
+    },
+    {
+     "id": "set_a1_s12",
+     "order": 12,
+     "name": "Skyward",
+     "description": "Cloud farms, kites and whales that forgot the sea.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 320
+      },
+      {
+       "type": "coins",
+       "cu": 4000
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a1_s12_1",
+       "slot": 1,
+       "name": "Cloud Shepherd Flock",
+       "flavor": "The sheepdog herds clouds, and the clouds mostly herd him.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A black and white sheepdog on a green hill herding a flock of soft fluffy clouds down a path toward a small wooden pen"
+      },
+      {
+       "id": "card_a1_s12_2",
+       "slot": 2,
+       "name": "Weathervane Rebellion",
+       "flavor": "The rooster points south out of spite, and the wind is furious.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A copper rooster weathervane spun backwards on a village roof, a puzzled swallow and flapping flags pointing the other way"
+      },
+      {
+       "id": "card_a1_s12_3",
+       "slot": 3,
+       "name": "Zeppelin Zoo Window",
+       "flavor": "The giraffe has the best view, and a complaint about the ceiling.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A giraffe poking its long neck out of a round zeppelin gondola window above a patchwork of cloud and farmland"
+      },
+      {
+       "id": "card_a1_s12_4",
+       "slot": 4,
+       "name": "Rainbow Repair Yard",
+       "flavor": "Red gets repainted weekly. Violet has a waiting list.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A rainbow arch lowered onto scaffolding while pigeons in tiny overalls paint its violet stripe with brushes and buckets"
+      },
+      {
+       "id": "card_a1_s12_5",
+       "slot": 5,
+       "name": "Nest City Skyline",
+       "flavor": "Skyscrapers of twigs, each with a tiny doorbell and several opinions.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A tall city of woven twig towers in the crown of a giant oak, round windows glowing and small birds coming home"
+      },
+      {
+       "id": "card_a1_s12_6",
+       "slot": 6,
+       "name": "Condor Cliff Updraft",
+       "flavor": "The condor catches a ride on warm air and refuses to pay.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A large condor with wide black wings soaring on a warm updraft beside a red canyon cliff dotted with cactus"
+      },
+      {
+       "id": "card_a1_s12_7",
+       "slot": 7,
+       "name": "Skywhale Station",
+       "flavor": "The whale forgot the sea and found a bus stop instead.",
+       "rarity": 5,
+       "golden": false,
+       "artPrompt": "A huge pale blue whale drifting beside a floating platform with a bench and a yellow lamp, small birds boarding its back"
+      },
+      {
+       "id": "card_a1_s12_8",
+       "slot": 8,
+       "name": "Moonbeam Elevator",
+       "flavor": "The ride is silver, quiet, and priced in lullabies.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A small glass elevator riding a shaft of silver moonlight up through clouds, three sleepy rabbits holding a lantern inside"
+      },
+      {
+       "id": "card_a1_s12_9",
+       "slot": 9,
+       "name": "Crumple Unfolds",
+       "flavor": "One corner opened on purpose, and there is writing inside it.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A crumpled white ball stretched into a glider soaring above clouds with one folded corner open, faint handwriting inside"
+      }
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "type": "energy",
+     "amount": 1500
+    },
+    {
+     "type": "coins",
+     "cu": 20000
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_cabinet"
+    },
+    {
+     "type": "cosmetic",
+     "cosmeticId": "frame_first_edition"
+    }
+   ]
+  },
+  {
+   "id": "album_night_post",
+   "name": "Night Post",
+   "description": "After-hours mail, delivered by lamplight.",
+   "order": 2,
+   "sets": [
+    {
+     "id": "set_a2_s01",
+     "order": 1,
+     "name": "Bone & Fern",
+     "description": "Fossil-old routes where the mail is carried by moonlit footprints and one patient lamp.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 30
+      },
+      {
+       "type": "coins",
+       "cu": 300
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s01_1",
+       "slot": 1,
+       "name": "Fern Lamp Post",
+       "flavor": "A glowworm lamp keeps the oldest street awake.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tall lamp post wrapped in curling green ferns with a glowing yellow glowworm inside the glass, on a muddy trail"
+      },
+      {
+       "id": "card_a2_s01_2",
+       "slot": 2,
+       "name": "Mammoth Mailbag",
+       "flavor": "Heavy mail, but he has the shoulders for it.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small woolly brown mammoth calf carrying a stitched leather mailbag across a snowy moonlit meadow"
+      },
+      {
+       "id": "card_a2_s01_3",
+       "slot": 3,
+       "name": "Cave Wall Postmark",
+       "flavor": "Fresh ochre, still tacky, still addressed to Tuesday.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A cave wall with a red ochre handprint and a round painted sun circle glowing by a small torch"
+      },
+      {
+       "id": "card_a2_s01_4",
+       "slot": 4,
+       "name": "Moonlit Drive-In",
+       "flavor": "The film is a very long rock.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A stone screen shaped like a boulder in a desert with parked dinosaur-shaped carts and a full silver moon"
+      },
+      {
+       "id": "card_a2_s01_5",
+       "slot": 5,
+       "name": "Trilobite Courier",
+       "flavor": "Eleven legs, zero shortcuts.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small gray trilobite scurrying across a tidepool rock carrying a tiny wet envelope on its back"
+      },
+      {
+       "id": "card_a2_s01_6",
+       "slot": 6,
+       "name": "Great Egg Hatch",
+       "flavor": "Cracks first, speeches later.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A giant speckled egg splitting open on a warm volcanic ledge with a tiny orange hatchling peeking out"
+      },
+      {
+       "id": "card_a2_s01_7",
+       "slot": 7,
+       "name": "Amber Night Light",
+       "flavor": "A firefly trapped in time, still glowing politely.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A chunk of golden amber on a forest root with a tiny firefly inside glowing softly among dark ferns"
+      },
+      {
+       "id": "card_a2_s01_8",
+       "slot": 8,
+       "name": "Sabertooth Sled Dogs",
+       "flavor": "Nobody argues about the route.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "Two sabertooth cats pulling a small sled stacked with parcels up a starry snowy slope"
+      },
+      {
+       "id": "card_a2_s01_9",
+       "slot": 9,
+       "name": "Museum Night Shift",
+       "flavor": "The skeletons sort the mail. The mop is on strike.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A tall dinosaur skeleton wearing a tiny cap and sorting envelopes into pigeonholes inside a dim museum hall"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s02",
+     "order": 2,
+     "name": "Encore!",
+     "description": "Late shows, last trains and one final delivery before the lights go down.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      },
+      {
+       "type": "coins",
+       "cu": 400
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s02_1",
+       "slot": 1,
+       "name": "Jazz Cellar Mailbox",
+       "flavor": "Cool to the touch and quietly swinging.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A red mailbox with a saxophone bell leaning out of its slot on a dim cobbled street under a glowing lamp"
+      },
+      {
+       "id": "card_a2_s02_2",
+       "slot": 2,
+       "name": "Drum Kit Echo",
+       "flavor": "A letter dropped here arrives twice.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A canyon of giant red drums with a small fox shouting into one and a ripple of sound rings glowing"
+      },
+      {
+       "id": "card_a2_s02_3",
+       "slot": 3,
+       "name": "Music Box Midnight",
+       "flavor": "Wound up at dusk, it plays till sunrise.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A huge music box with open lid and a tiny dancing ballerina bear spinning under a crescent moon"
+      },
+      {
+       "id": "card_a2_s02_4",
+       "slot": 4,
+       "name": "Brass Band Pier",
+       "flavor": "Their last tune is always for the tide.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Three small otters playing a tuba, a trumpet and a drum on a lamplit wooden boardwalk by dark water"
+      },
+      {
+       "id": "card_a2_s02_5",
+       "slot": 5,
+       "name": "Garden Nightingale",
+       "flavor": "The hedges applaud with considerable rustling.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A nightingale singing from a marble fountain edge in a hedge garden lit by lanterns and a full moon"
+      },
+      {
+       "id": "card_a2_s02_6",
+       "slot": 6,
+       "name": "Disco Stalagmite",
+       "flavor": "Even the rocks have rhythm after dark.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A glittering mirror ball hung in a cave over a dancing group of bats and glowing crystals"
+      },
+      {
+       "id": "card_a2_s02_7",
+       "slot": 7,
+       "name": "Puppet Stage Curtain",
+       "flavor": "The curtain falls and the string ends are finally untangled.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A tiny red curtained stage with a wooden puppet knight bowing under a hanging star lamp"
+      },
+      {
+       "id": "card_a2_s02_8",
+       "slot": 8,
+       "name": "Synthwave Sunset Post",
+       "flavor": "The desert glows pink and nobody asks why.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A neon pink and purple desert road with a lone mailbox and a big striped sun sinking behind palm silhouettes"
+      },
+      {
+       "id": "card_a2_s02_9",
+       "slot": 9,
+       "name": "Encore Moon Stage",
+       "flavor": "The moon stays up past bedtime for the applause.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A huge glowing moon above a grassy open stage with a crowd of small animals holding up sparklers"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s03",
+     "order": 3,
+     "name": "The Underneath",
+     "description": "Below-ground post offices lit by glowworms, crystals and sleepy lanterns.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 50
+      },
+      {
+       "type": "coins",
+       "cu": 500
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s03_1",
+       "slot": 1,
+       "name": "Mole Metro Lamp",
+       "flavor": "Every stop is called Dark. The lamps help.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small brown mole holding a brass lantern on a tiled underground train platform with a tiny tram arriving"
+      },
+      {
+       "id": "card_a2_s03_2",
+       "slot": 2,
+       "name": "Crystal Choir Pitch",
+       "flavor": "Humming in the key of purple.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Tall purple crystals arranged in rows like singers inside a cave with a small glowing note-shaped light above"
+      },
+      {
+       "id": "card_a2_s03_3",
+       "slot": 3,
+       "name": "Geode Front Desk",
+       "flavor": "The bell is a polished quartz. Check-out is at sunrise.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A cracked open geode lobby with amethyst walls, a tiny bell on a counter and a snail concierge"
+      },
+      {
+       "id": "card_a2_s03_4",
+       "slot": 4,
+       "name": "Garage Night Shift",
+       "flavor": "Oil cans clink till dawn.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A goblin-green workshop with a small mechanical beetle on a lift surrounded by hanging brass gears and a lamp"
+      },
+      {
+       "id": "card_a2_s03_5",
+       "slot": 5,
+       "name": "Hidden River Ferry",
+       "flavor": "The ferryman has one oar and a very good lantern.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tiny rowboat with a lantern on the bow gliding down an underground river with a duck passenger"
+      },
+      {
+       "id": "card_a2_s03_6",
+       "slot": 6,
+       "name": "Glowworm Gallery",
+       "flavor": "Every worm is a light bulb with opinions.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "Thousands of tiny blue glowing worms hanging like strings from a cave ceiling above a still pool"
+      },
+      {
+       "id": "card_a2_s03_7",
+       "slot": 7,
+       "name": "Lava Lamp Lounge",
+       "flavor": "The couches are warm and the bubbles are slow.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A giant orange lava lamp glowing in a dim cave with a cushion sofa and a sleeping salamander"
+      },
+      {
+       "id": "card_a2_s03_8",
+       "slot": 8,
+       "name": "Potato Cellar Parcels",
+       "flavor": "Every parcel is an eye-catching lumpy shape.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A cellar full of smiling brown potatoes wearing tags and tied with string on wooden shelves, one lamp glowing"
+      },
+      {
+       "id": "card_a2_s03_9",
+       "slot": 9,
+       "name": "Heart of the World",
+       "flavor": "It beats once a century, and the mail waits.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A glowing orange crystal sphere with a slow pulse at the bottom of a deep cave with ladders and rope lamps"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s04",
+     "order": 4,
+     "name": "Tiny Places",
+     "description": "Miniature mailrooms lit by single candles, fireflies and a desk lamp.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 60
+      },
+      {
+       "type": "coins",
+       "cu": 650
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s04_1",
+       "slot": 1,
+       "name": "Teacup Lighthouse",
+       "flavor": "Steam is the fog signal.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A small white teacup with a candle lighthouse rising from its saucer and a sugar cube dock beside it"
+      },
+      {
+       "id": "card_a2_s04_2",
+       "slot": 2,
+       "name": "Windowsill Moonlight",
+       "flavor": "The jungle is a basil pot and the tigers are very small.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A pot of basil leaves on a windowsill with a tiny striped cat walking under a glowing crescent moon"
+      },
+      {
+       "id": "card_a2_s04_3",
+       "slot": 3,
+       "name": "Drawer Depot Lamp",
+       "flavor": "The paper clips are the rail tracks.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "An open desk drawer with a tiny train on paperclip rails and a bright button lamp"
+      },
+      {
+       "id": "card_a2_s04_4",
+       "slot": 4,
+       "name": "Dewdrop Dome Dusk",
+       "flavor": "The whole garden fits inside, upside down.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A single big dewdrop on a leaf blade reflecting an upside-down tiny garden and an orange sunset"
+      },
+      {
+       "id": "card_a2_s04_5",
+       "slot": 5,
+       "name": "Circuit Night City",
+       "flavor": "Its streetlights are green and never blink.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A green circuit board city with tiny glowing chip skyscrapers and a ladybug-sized delivery drone"
+      },
+      {
+       "id": "card_a2_s04_6",
+       "slot": 6,
+       "name": "Ladybug Landing Light",
+       "flavor": "Red wings on, little lantern on.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A ladybug landing on a bright green leaf pad carrying a tiny glowing lantern in the dusk"
+      },
+      {
+       "id": "card_a2_s04_7",
+       "slot": 7,
+       "name": "Soap Bubble Nebula",
+       "flavor": "It is mostly rainbow and not at all sturdy.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A cluster of big shimmering soap bubbles in the dark with tiny stars and a snail floating inside one"
+      },
+      {
+       "id": "card_a2_s04_8",
+       "slot": 8,
+       "name": "Mushroom Motel Neon",
+       "flavor": "Vacancy: all the caps.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A red spotted mushroom with a glowing sign-shaped lamp, window lights and a hedgehog guest on the porch"
+      },
+      {
+       "id": "card_a2_s04_9",
+       "slot": 9,
+       "name": "Sewing Box Citadel",
+       "flavor": "Needle towers, thimble gates and a sleepy spool dragon.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A wooden sewing box fortress with needle towers, a thimble gate and a sleeping spool-shaped dragon guarding it"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s05",
+     "order": 5,
+     "name": "Game Day",
+     "description": "Late matches under floodlights, with the post running just behind the ball.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 75
+      },
+      {
+       "type": "coins",
+       "cu": 800
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s05_1",
+       "slot": 1,
+       "name": "Surf Shack Sunset",
+       "flavor": "The last wave brings the first stars.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A little hut on a beach with surfboards stacked outside and a crab on a board in the orange sunset"
+      },
+      {
+       "id": "card_a2_s05_2",
+       "slot": 2,
+       "name": "Mini Golf Moon",
+       "flavor": "A hole in one, and a hole in two, and a hole in space.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A tiny golf course on the moon with a green hole, a flag and a star-capped penguin lining up a shot"
+      },
+      {
+       "id": "card_a2_s05_3",
+       "slot": 3,
+       "name": "Regatta Lanterns",
+       "flavor": "Every boat is lit and only some are racing.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A line of small sailboats with glowing lanterns racing down a dark river with reflections"
+      },
+      {
+       "id": "card_a2_s05_4",
+       "slot": 4,
+       "name": "Roller Rink Disco",
+       "flavor": "Wheels go round, lights go round, nobody goes home.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A small raccoon in roller skates under a spinning disco ball on a polished wooden rink"
+      },
+      {
+       "id": "card_a2_s05_5",
+       "slot": 5,
+       "name": "Everybody Stadium",
+       "flavor": "Everyone cheered. The popcorn lost track.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A huge round stadium glowing at night full of tiny animals waving little flags and glowing sticks"
+      },
+      {
+       "id": "card_a2_s05_6",
+       "slot": 6,
+       "name": "Snowball Stadium",
+       "flavor": "Tonight's score: five snowmen to two.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A snowy arena with a tidy row of snowmen on one side and floodlights beaming down in the dark"
+      },
+      {
+       "id": "card_a2_s05_7",
+       "slot": 7,
+       "name": "Arcade Night Row",
+       "flavor": "The tokens are the real currency.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A row of glowing arcade cabinets in a dim hall with a robot frog pressing a big red button"
+      },
+      {
+       "id": "card_a2_s05_8",
+       "slot": 8,
+       "name": "Kite Surf Flats",
+       "flavor": "Wind and moon share the board.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A fox on a kite-surfing board gliding across a shiny tidal flat beneath a huge round moon and a glowing kite"
+      },
+      {
+       "id": "card_a2_s05_9",
+       "slot": 9,
+       "name": "Marathon Final Mile",
+       "flavor": "The last runner arrives, still carrying the mail.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A snail crossing a finish ribbon beside a lamp post carrying a little satchel with a crowd of beetles cheering"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s06",
+     "order": 6,
+     "name": "Moonlit Mischief",
+     "description": "Ghost letters, black cat rooftops and a friendly village full of after-dark pranks.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 90
+      },
+      {
+       "type": "coins",
+       "cu": 1000
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s06_1",
+       "slot": 1,
+       "name": "Pumpkin Lantern Lane",
+       "flavor": "Grinning gourds light the way home.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A winding dirt lane lined with carved glowing orange pumpkins under a hazy moon"
+      },
+      {
+       "id": "card_a2_s06_2",
+       "slot": 2,
+       "name": "Ghost Ship Galley",
+       "flavor": "Dinner is whatever the fog is cooking.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A pale see-through ship's kitchen with a floating pot, a ghost cook and glowing green soup on a moonlit sea"
+      },
+      {
+       "id": "card_a2_s06_3",
+       "slot": 3,
+       "name": "Bubbling Potion Mail",
+       "flavor": "Return to sender, or at least to the stirrer.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A green swamp cauldron bubbling with purple smoke and a frog stirring it beside a rolled envelope"
+      },
+      {
+       "id": "card_a2_s06_4",
+       "slot": 4,
+       "name": "Black Cat Rooftop",
+       "flavor": "She delivers the post wherever the moon is sitting.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A glossy black cat walking along a rooftop ridge past a chimney with a full golden moon behind"
+      },
+      {
+       "id": "card_a2_s06_5",
+       "slot": 5,
+       "name": "Bat Belfry Crags",
+       "flavor": "They hang the letters by their toes.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A tower on a craggy cliff with a dozen small bats hanging upside down holding envelopes in the dark"
+      },
+      {
+       "id": "card_a2_s06_6",
+       "slot": 6,
+       "name": "Scarecrow Social",
+       "flavor": "Hay-flavored punch and a very still dance floor.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Three friendly scarecrows in a cornfield with lanterns, one in a top hat holding a cup and an owl watching"
+      },
+      {
+       "id": "card_a2_s06_7",
+       "slot": 7,
+       "name": "Sleepy Sphinx Spa",
+       "flavor": "Slow riddles, fast naps.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A stone sphinx cat with cucumber slices over its eyes in a moonlit desert pool"
+      },
+      {
+       "id": "card_a2_s06_8",
+       "slot": 8,
+       "name": "Werewolf Barbershop",
+       "flavor": "Full moon, full trim.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A wolf in a barber chair with a comb, a mirror and a glowing full moon in the window, a hedgehog stylist at work"
+      },
+      {
+       "id": "card_a2_s06_9",
+       "slot": 9,
+       "name": "Midnight Masquerade",
+       "flavor": "Every mask is a different secret, and every secret is a letter.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A grand ballroom of animals in sparkling masks dancing beneath a chandelier of candles with a moon-shaped balcony"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s07",
+     "order": 7,
+     "name": "Wild Weather",
+     "description": "Every forecast at once, delivered by lamplight and umbrella.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 110
+      },
+      {
+       "type": "coins",
+       "cu": 1200
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s07_1",
+       "slot": 1,
+       "name": "Thunder Bowling Night",
+       "flavor": "Strike! The sky claims the credit.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A long bowling lane in dark clouds with a lightning bolt as a ball hitting cloud-shaped pins"
+      },
+      {
+       "id": "card_a2_s07_2",
+       "slot": 2,
+       "name": "Monsoon Terrace Lamps",
+       "flavor": "The paddies shimmer even in the downpour.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "Stepped green rice terraces in heavy rain with a row of glowing lamps and a water buffalo under a big leaf"
+      },
+      {
+       "id": "card_a2_s07_3",
+       "slot": 3,
+       "name": "Eye of the Storm",
+       "flavor": "The calmest spot in the world, if you can find the door.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A perfectly calm circle of starry sky inside a swirling ring of storm clouds with a little weathervane at the center"
+      },
+      {
+       "id": "card_a2_s07_4",
+       "slot": 4,
+       "name": "Fogbank Ferry",
+       "flavor": "Foghorn on, lamp on, hopes on.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A small ferry with a glowing lantern and a foghorn pushing through thick gray fog toward a dock"
+      },
+      {
+       "id": "card_a2_s07_5",
+       "slot": 5,
+       "name": "Twister Cafe Night",
+       "flavor": "The coffee is spinning, and so is the waiter.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A farmhouse cafe with a small tornado swirling out of a coffee cup and a cow calmly drinking at a table"
+      },
+      {
+       "id": "card_a2_s07_6",
+       "slot": 6,
+       "name": "Blizzard Workshop",
+       "flavor": "Snowflakes are cut by hand, one at a time.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A cabin workshop with a penguin cutting out snowflakes by a glowing lamp while the wind swirls outside"
+      },
+      {
+       "id": "card_a2_s07_7",
+       "slot": 7,
+       "name": "Season Switchyard",
+       "flavor": "All four seasons wait on the same track.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Four little colored trains in spring green, summer yellow, autumn red and winter white on parallel tracks at a signal lamp"
+      },
+      {
+       "id": "card_a2_s07_8",
+       "slot": 8,
+       "name": "Rainbow's End Depot",
+       "flavor": "The treasure is a very tidy pile of letters.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A river bank where a rainbow touches down onto a small wooden depot holding a pot overflowing with colorful envelopes"
+      },
+      {
+       "id": "card_a2_s07_9",
+       "slot": 9,
+       "name": "Cloud Factory Nine",
+       "flavor": "Night shift stuffs the pillows.",
+       "rarity": 4,
+       "golden": true,
+       "artPrompt": "A huge factory with conveyor belts folding fluffy white clouds into pillow shapes under a glowing moon"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s08",
+     "order": 8,
+     "name": "Neon Tomorrow",
+     "description": "Humming night cities where drones deliver and nobody forgets to say goodnight.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 130
+      },
+      {
+       "type": "coins",
+       "cu": 1500
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s08_1",
+       "slot": 1,
+       "name": "Neon Rain Courier",
+       "flavor": "Splashes in pink, in blue and in green.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A little robot with a glowing umbrella walking down a wet street reflecting pink and blue neon signs"
+      },
+      {
+       "id": "card_a2_s08_2",
+       "slot": 2,
+       "name": "Drone Post Plaza",
+       "flavor": "Eight drones, one chimney, no complaints.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A circular landing pad with eight small glowing drones carrying envelopes and a tall antenna blinking"
+      },
+      {
+       "id": "card_a2_s08_3",
+       "slot": 3,
+       "name": "Solarpunk Shore",
+       "flavor": "The panels follow the moon on a night shift.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A beach with big petal-shaped solar panels, a wind turbine and a small sailboat beneath a violet sky"
+      },
+      {
+       "id": "card_a2_s08_4",
+       "slot": 4,
+       "name": "Hologram Harbor",
+       "flavor": "The ships are real. The waves are mostly lights.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A harbor with a glowing blue holographic ship and wave pattern beside a real small tugboat at night"
+      },
+      {
+       "id": "card_a2_s08_5",
+       "slot": 5,
+       "name": "Robot Retirement Row",
+       "flavor": "Rocking chairs, with a lovely creak.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A row of small porch rocking chairs with retired round robots knitting and sipping oil tea under a warm lamp"
+      },
+      {
+       "id": "card_a2_s08_6",
+       "slot": 6,
+       "name": "Data Garden",
+       "flavor": "Every flower is a tiny server, and each has a name.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A garden of blue glowing flowers with circuit petals, with a bee drone hovering among them"
+      },
+      {
+       "id": "card_a2_s08_7",
+       "slot": 7,
+       "name": "Recycled Reef",
+       "flavor": "Bottles became coral and everyone moved in.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A reef built from colorful glass bottles and tin cans with a clownfish inside a bottle and a glowing jellyfish above"
+      },
+      {
+       "id": "card_a2_s08_8",
+       "slot": 8,
+       "name": "Noodle Bot Bazaar",
+       "flavor": "Seven arms, nine bowls, one broth.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A cheerful orange robot with many arms serving steaming bowls of noodles under glowing round lanterns at a market stall"
+      },
+      {
+       "id": "card_a2_s08_9",
+       "slot": 9,
+       "name": "City in a Bottle",
+       "flavor": "The moon is a cork and the lights are all on.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A glass bottle holding a tiny glowing city with towers and bridges, sealed by a round silver cork moon"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s09",
+     "order": 9,
+     "name": "Garden of Giants",
+     "description": "Great leaves, snail mail and moths for night shifts in a garden grown tall.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 160
+      },
+      {
+       "type": "coins",
+       "cu": 1900
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s09_1",
+       "slot": 1,
+       "name": "Sunflower Skyline",
+       "flavor": "Tall as towers, nodding goodnight to the sun.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A row of giant sunflowers shaped like skyscrapers with tiny windows lit and a ladybug on the tallest petal"
+      },
+      {
+       "id": "card_a2_s09_2",
+       "slot": 2,
+       "name": "Snail Mail Trail",
+       "flavor": "Slow, silvery and strangely always on time.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A snail with a small satchel leaving a shimmering trail across a mossy log under a crescent moon"
+      },
+      {
+       "id": "card_a2_s09_3",
+       "slot": 3,
+       "name": "Pollen Party Moon",
+       "flavor": "Bees dance, moths cut in, everyone is dusty.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A cluster of bees and moths dancing around a glowing white flower under a big pale moon"
+      },
+      {
+       "id": "card_a2_s09_4",
+       "slot": 4,
+       "name": "Cactus Cantina",
+       "flavor": "The cactus bar serves prickly pear juice.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A big green cactus with arms carrying string lights, a tiny armadillo musician and a desert sunset"
+      },
+      {
+       "id": "card_a2_s09_5",
+       "slot": 5,
+       "name": "Lily Pad Landing",
+       "flavor": "Frogs queue by size and then by volume.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A line of green frogs waiting on lily pads with a glowing lantern fly floating over them in the dusk"
+      },
+      {
+       "id": "card_a2_s09_6",
+       "slot": 6,
+       "name": "Topiary Trouble",
+       "flavor": "The hedge dragon escaped again, politely.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A hedge shaped like a dragon stepping out of a garden maze with a worried gardener beetle holding shears"
+      },
+      {
+       "id": "card_a2_s09_7",
+       "slot": 7,
+       "name": "The World Tree Inn",
+       "flavor": "Rooms by the branch, breakfast by the leaf.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A vast ancient tree with a lit inn built into its trunk, lanterns on branches and a cozy owl innkeeper"
+      },
+      {
+       "id": "card_a2_s09_8",
+       "slot": 8,
+       "name": "Beetle Derby Downs",
+       "flavor": "Racing numbers are painted on their shells.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "Shiny beetles with numbered racing shells sprinting down a dirt track in a grass field at dusk"
+      },
+      {
+       "id": "card_a2_s09_9",
+       "slot": 9,
+       "name": "Greenhouse Galaxy",
+       "flavor": "The tomatoes orbit. The sunflowers face the nearest star.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A round glass greenhouse floating in space with tomatoes orbiting, sunflowers turned toward a bright star"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s10",
+     "order": 10,
+     "name": "Starbound",
+     "description": "Moon bistros and ringed rinks, with the last post of the night orbiting overhead.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 200
+      },
+      {
+       "type": "coins",
+       "cu": 2400
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s10_1",
+       "slot": 1,
+       "name": "Moon Base Bistro",
+       "flavor": "Cheese is the specialty, obviously.",
+       "rarity": 1,
+       "golden": false,
+       "artPrompt": "A glass dome restaurant on the gray moon with tables, a small round rover waiter and the blue Earth behind"
+      },
+      {
+       "id": "card_a2_s10_2",
+       "slot": 2,
+       "name": "Crater Lake Camp",
+       "flavor": "The marshmallows float on their own.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A small tent beside a glowing blue lake in a crater with a campfire and floating marshmallows"
+      },
+      {
+       "id": "card_a2_s10_3",
+       "slot": 3,
+       "name": "Saturn Ring Rink",
+       "flavor": "Skaters orbit the planet, slowly and with style.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A big ringed planet in deep space with three penguins in scarves ice skating along its shimmering golden rings"
+      },
+      {
+       "id": "card_a2_s10_4",
+       "slot": 4,
+       "name": "Alien Allotments",
+       "flavor": "Space beans are always the first to grow.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Tiny green aliens with watering cans tending rows of glowing purple vegetables in a garden under two moons"
+      },
+      {
+       "id": "card_a2_s10_5",
+       "slot": 5,
+       "name": "Red Planet Rodeo",
+       "flavor": "A lasso, a hat and some low gravity.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A cowboy-hatted fox bouncing on a space bull across red dusty plains with dust clouds and two small moons"
+      },
+      {
+       "id": "card_a2_s10_6",
+       "slot": 6,
+       "name": "Black Hole Buffet",
+       "flavor": "All you can eat and then some.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A long table of floating dishes swirling toward a black hole with a startled astronaut cat holding a plate"
+      },
+      {
+       "id": "card_a2_s10_7",
+       "slot": 7,
+       "name": "Nebula Night Market",
+       "flavor": "The stalls sell stardust by the scoop.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A bustling market in a glowing pink nebula with stalls, lanterns and a vendor shaking jars of stardust"
+      },
+      {
+       "id": "card_a2_s10_8",
+       "slot": 8,
+       "name": "Cosmic Car Wash",
+       "flavor": "Soap suds and comet dust spin together.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A little spaceship driving through a rainbow of rotating brushes and foam bubbles with stars behind"
+      },
+      {
+       "id": "card_a2_s10_9",
+       "slot": 9,
+       "name": "Constellation Quay",
+       "flavor": "The ships dock at the bear, the swan and the ladle.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A starry harbor where lantern-lit boats are tied to constellation shapes outlined in sparkling dots"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s11",
+     "order": 11,
+     "name": "Clockwise",
+     "description": "Yesterday, tomorrow and several Tuesdays, all delivered somewhere near midnight.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 250
+      },
+      {
+       "type": "coins",
+       "cu": 3000
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s11_1",
+       "slot": 1,
+       "name": "Yesterday Station",
+       "flavor": "The train is always just leaving, slowly.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A steam train departing a platform with a large station clock whose hands spin backward and a glowing lamp"
+      },
+      {
+       "id": "card_a2_s11_2",
+       "slot": 2,
+       "name": "Moonshot Suburbia",
+       "flavor": "Rocket in the garage, hedge in the orbit.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A neat row of houses with a small rocket parked on a front lawn pointing at a bright moon"
+      },
+      {
+       "id": "card_a2_s11_3",
+       "slot": 3,
+       "name": "Inventor's Rooftop",
+       "flavor": "Chimneys with wings and a brave kettle.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "Rooftops with a homemade flying machine of wings and gears, a cat inventor and a glowing night window"
+      },
+      {
+       "id": "card_a2_s11_4",
+       "slot": 4,
+       "name": "The Great Exposition",
+       "flavor": "Every marvel is half finished and fully lit.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A glass palace garden with glowing displays of gadgets, a steam fountain and a peacock in front of fireworks"
+      },
+      {
+       "id": "card_a2_s11_5",
+       "slot": 5,
+       "name": "Backwards Boulevard",
+       "flavor": "Tomorrow's lamps light up first.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A city street where the lamps light up before the sun sets and a cat walks backward past a clock with reversed numbers"
+      },
+      {
+       "id": "card_a2_s11_6",
+       "slot": 6,
+       "name": "Porcelain Palace",
+       "flavor": "Fragile, polite and everything chimes.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A palace made of blue and white porcelain with delicate towers and a swan teapot on a moonlit pond"
+      },
+      {
+       "id": "card_a2_s11_7",
+       "slot": 7,
+       "name": "Silent Film Studio",
+       "flavor": "The sandstorm is a special effect, and the camel is a star.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A desert movie set with a spotlight, a flickering camera and a camel in a tiny top hat"
+      },
+      {
+       "id": "card_a2_s11_8",
+       "slot": 8,
+       "name": "Tomorrow's Attic",
+       "flavor": "Boxes of things that haven't happened yet.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A dusty attic with glowing boxes labeled by star shapes, a hovering robot lamp and a rocking horse"
+      },
+      {
+       "id": "card_a2_s11_9",
+       "slot": 9,
+       "name": "Hourglass Dunes",
+       "flavor": "The sand falls up at midnight.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "Huge sand dunes shaped like a giant hourglass with sparkling grains rising into the starry sky"
+      }
+     ]
+    },
+    {
+     "id": "set_a2_s12",
+     "order": 12,
+     "name": "Dreamfolds",
+     "description": "Pillows, moons and the last softly folded mail of the night.",
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 320
+      },
+      {
+       "type": "coins",
+       "cu": 4000
+      },
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "cards": [
+      {
+       "id": "card_a2_s12_1",
+       "slot": 1,
+       "name": "Pillow Fort Pass",
+       "flavor": "Guarded by one tired teddy and a very large cushion.",
+       "rarity": 2,
+       "golden": false,
+       "artPrompt": "A mountain pass built from big fluffy pillows with a small teddy bear sentry and a lantern in a blanket tent"
+      },
+      {
+       "id": "card_a2_s12_2",
+       "slot": 2,
+       "name": "Staircase to Where",
+       "flavor": "Fifty steps up and only the clouds know why.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A long spiral stone staircase climbing into soft pink clouds with a lantern at the top and a sleepy owl"
+      },
+      {
+       "id": "card_a2_s12_3",
+       "slot": 3,
+       "name": "The Moon's Bedroom",
+       "flavor": "Slippers by the crater, covers up to the chin.",
+       "rarity": 3,
+       "golden": false,
+       "artPrompt": "A huge crescent moon tucked into a bed with a quilt, a round pillow and a lamp on a nightstand"
+      },
+      {
+       "id": "card_a2_s12_4",
+       "slot": 4,
+       "name": "Floating Piano Sea",
+       "flavor": "Every wave is a key, and the whales play the bass.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A huge grand piano floating on a calm sea with waves shaped like keys and a whale blowing a note"
+      },
+      {
+       "id": "card_a2_s12_5",
+       "slot": 5,
+       "name": "Forgotten Umbrellas",
+       "flavor": "They only open when you stop needing them.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A field of open colorful umbrellas floating gently over a dark misty hillside with one lantern glowing"
+      },
+      {
+       "id": "card_a2_s12_6",
+       "slot": 6,
+       "name": "Sheep Count Crossing",
+       "flavor": "Number forty-two is looking for number forty-one.",
+       "rarity": 4,
+       "golden": false,
+       "artPrompt": "A road crossing with a line of fluffy sheep leaping over a small fence under a crescent moon and signal light"
+      },
+      {
+       "id": "card_a2_s12_7",
+       "slot": 7,
+       "name": "Cloud Nine Bakery",
+       "flavor": "The croissants rise on their own and drift off.",
+       "rarity": 5,
+       "golden": false,
+       "artPrompt": "A bakery on a cloud with a small baker bear pulling a tray of fluffy rolls from a glowing oven"
+      },
+      {
+       "id": "card_a2_s12_8",
+       "slot": 8,
+       "name": "Inside-Out House",
+       "flavor": "The garden is indoors and the sofa is in the rain.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A cozy house with a sofa outside under a street lamp and flowers and a fireplace growing on the ceiling"
+      },
+      {
+       "id": "card_a2_s12_9",
+       "slot": 9,
+       "name": "The Snooze Button",
+       "flavor": "One more minute turns into five hundred.",
+       "rarity": 5,
+       "golden": true,
+       "artPrompt": "A giant round alarm clock with a big glowing snooze button and a sleeping cat curled up on top"
+      }
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "type": "energy",
+     "amount": 1500
+    },
+    {
+     "type": "coins",
+     "cu": 20000
+    },
+    {
+     "type": "chest",
+     "chestId": "chest_cabinet"
+    },
+    {
+     "type": "cosmetic",
+     "cosmeticId": "frame_night_post"
+    }
+   ]
+  }
+ ]
+}

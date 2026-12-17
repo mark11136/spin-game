@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "displayNameSingular": "Parcel",
+ "oddsUnit": "percent per Stamp",
+ "rules": {
+  "drawOrder": "For each Stamp: draw the rarity from odds, then a uniform Stamp of that rarity from the active album. A guarantee replaces the last Stamp if no earlier one qualifies.",
+  "gilded": "Gilded Stamps are drawn like any other Stamp of their rarity.",
+  "pity": {
+   "parcelsWithoutNewStamp": 4,
+   "effect": "The next parcel replaces one duplicate with an unowned, non-gilded Stamp of the same rarity, if one exists."
+  },
+  "emptyRarityFallback": "If the active album has no Stamp of the drawn rarity, use the next lower rarity."
+ },
+ "chests": [
+  {
+   "id": "chest_envelope",
+   "name": "Plain Envelope",
+   "description": "Thin, flat and full of hope.",
+   "cards": 2,
+   "odds": {
+    "1": 62,
+    "2": 28,
+    "3": 9,
+    "4": 1,
+    "5": 0
+   },
+   "guarantee": null,
+   "extras": [],
+   "priceCu": 400,
+   "dailyLimit": 5,
+   "unlockTheme": 4
+  },
+  {
+   "id": "chest_parcel",
+   "name": "Brown Parcel",
+   "description": "String, wax and a satisfying rattle.",
+   "cards": 4,
+   "odds": {
+    "1": 50,
+    "2": 32,
+    "3": 15,
+    "4": 2.8,
+    "5": 0.2
+   },
+   "guarantee": null,
+   "extras": [],
+   "priceCu": 1000,
+   "dailyLimit": 3,
+   "unlockTheme": 4
+  },
+  {
+   "id": "chest_hatbox",
+   "name": "Hatbox",
+   "description": "Round, elegant and suspiciously heavy for a hat.",
+   "cards": 5,
+   "odds": {
+    "1": 36,
+    "2": 35,
+    "3": 22.4,
+    "4": 6,
+    "5": 0.6
+   },
+   "guarantee": {
+    "count": 1,
+    "minRarity": 3
+   },
+   "extras": [],
+   "priceCu": 2400,
+   "dailyLimit": 2,
+   "unlockTheme": 8
+  },
+  {
+   "id": "chest_trunk",
+   "name": "Steamer Trunk",
+   "description": "It has been to more places than you have.",
+   "cards": 6,
+   "odds": {
+    "1": 25,
+    "2": 33,
+    "3": 29.6,
+    "4": 10.8,
+    "5": 1.6
+   },
+   "guarantee": {
+    "count": 1,
+    "minRarity": 4
+   },
+   "extras": [],
+   "priceCu": 5500,
+   "dailyLimit": 1,
+   "unlockTheme": 15
+  },
+  {
+   "id": "chest_cabinet",
+   "name": "Curio Cabinet",
+   "description": "Forty tiny drawers, all of them humming.",
+   "cards": 8,
+   "odds": {
+    "1": 12,
+    "2": 26,
+    "3": 36,
+    "4": 20.5,
+    "5": 5.5
+   },
+   "guarantee": {
+    "count": 1,
+    "minRarity": 4,
+    "mustBeNew": true
+   },
+   "extras": [],
+   "priceCu": null,
+   "dailyLimit": null,
+   "unlockTheme": 20
+  },
+  {
+   "id": "chest_gilded",
+   "name": "Gilded Case",
+   "description": "Opens with a small, smug click.",
+   "cards": 3,
+   "odds": {
+    "1": 0,
+    "2": 0,
+    "3": 45,
+    "4": 38,
+    "5": 17
+   },
+   "guarantee": {
+    "count": 1,
+    "gilded": true
+   },
+   "extras": [],
+   "priceCu": null,
+   "dailyLimit": null,
+   "unlockTheme": 15
+  },
+  {
+   "id": "chest_hamper",
+   "name": "Club Hamper",
+   "description": "Packed by the whole Book Club, and it shows.",
+   "cards": 4,
+   "odds": {
+    "1": 38,
+    "2": 33,
+    "3": 21.5,
+    "4": 6.7,
+    "5": 0.8
+   },
+   "guarantee": null,
+   "extras": [
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 1
+    }
+   ],
+   "priceCu": null,
+   "dailyLimit": null,
+   "unlockTheme": 10
+  },
+  {
+   "id": "chest_picnic",
+   "name": "Picnic Basket",
+   "description": "No Stamps inside, just snacks for small friends.",
+   "cards": 0,
+   "odds": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "guarantee": null,
+   "extras": [
+    {
+     "type": "companion_food",
+     "foodId": "food_biscuit",
+     "amount": 2
+    },
+    {
+     "type": "companion_food",
+     "foodId": "food_tart",
+     "amount": 1
+    },
+    {
+     "type": "companion_xp",
+     "amount": 20
+    }
+   ],
+   "priceCu": 600,
+   "dailyLimit": 3,
+   "unlockTheme": 4
+  }
+ ],
+ "scrapValues": {
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 8,
+  "5": 20
+ },
+ "gildedScrapMultiplier": 2,
+ "scrapBench": [
+  {
+   "id": "bench_envelope",
+   "name": "Plain Envelope",
+   "cost": 15,
+   "weeklyLimit": 10,
+   "reward": {
+    "type": "chest",
+    "chestId": "chest_envelope"
+   }
+  },
+  {
+   "id": "bench_hatbox",
+   "name": "Hatbox",
+   "cost": 90,
+   "weeklyLimit": 3,
+   "reward": {
+    "type": "chest",
+    "chestId": "chest_hatbox"
+   }
+  },
+  {
+   "id": "bench_trunk",
+   "name": "Steamer Trunk",
+   "cost": 220,
+   "weeklyLimit": 2,
+   "reward": {
+    "type": "chest",
+    "chestId": "chest_trunk"
+   }
+  },
+  {
+   "id": "bench_ink",
+   "name": "40 Ink",
+   "cost": 60,
+   "weeklyLimit": 3,
+   "reward": {
+    "type": "energy",
+    "amount": 40
+   }
+  },
+  {
+   "id": "bench_pick_common",
+   "name": "Pick a missing 1 to 3 star Stamp",
+   "cost": 50,
+   "weeklyLimit": 5,
+   "reward": {
+    "type": "card_pick",
+    "maxRarity": 3,
+    "gildedAllowed": false
+   }
+  },
+  {
+   "id": "bench_pick_rare",
+   "name": "Pick a missing 4 star Stamp",
+   "cost": 110,
+   "weeklyLimit": 2,
+   "reward": {
+    "type": "card_pick",
+    "maxRarity": 4,
+    "gildedAllowed": false
+   }
+  },
+  {
+   "id": "bench_pick_epic",
+   "name": "Pick a missing 5 star Stamp",
+   "cost": 220,
+   "weeklyLimit": 1,
+   "reward": {
+    "type": "card_pick",
+    "maxRarity": 5,
+    "gildedAllowed": false
+   }
+  },
+  {
+   "id": "bench_pick_gilded",
+   "name": "Pick any missing Gilded Stamp",
+   "cost": 350,
+   "weeklyLimit": 1,
+   "reward": {
+    "type": "card_pick",
+    "maxRarity": 5,
+    "gildedAllowed": true
+   }
+  }
+ ]
+}

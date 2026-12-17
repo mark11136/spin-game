@@ -1,0 +1,3114 @@
+{
+ "version": 1,
+ "resetUtcHour": 0,
+ "resetNote": "Daily systems reset at 00:00 UTC. A device clock set backwards never grants a second reset: the save keeps the highest day index seen.",
+ "fortuneFolder": {
+  "name": "Fortune Folder",
+  "unlockTheme": 3,
+  "delight": "You operate a real folded fortune teller, and it always has something nice to say.",
+  "steps": [
+   "Pick one of 4 corner colors (coral, teal, gold, violet). The folder opens and closes once for each letter of the color name.",
+   "Pick one of the 4 visible numbers. The folder opens and closes that many times.",
+   "Pick one of the 4 visible flaps. It lifts, shows the prize and a fortune line."
+  ],
+  "flaps": 8,
+  "resolution": "The prize is drawn from the table before the animation. Color and number only decide which flaps are visible, so there is no wrong choice. This is stated in the info panel.",
+  "table": [
+   {
+    "id": "ff_ink_small",
+    "weight": 26,
+    "label": "15 Ink",
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 15
+     }
+    ]
+   },
+   {
+    "id": "ff_foil_small",
+    "weight": 24,
+    "label": "200 CU Foil",
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 200
+     }
+    ]
+   },
+   {
+    "id": "ff_ink_mid",
+    "weight": 16,
+    "label": "25 Ink",
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     }
+    ]
+   },
+   {
+    "id": "ff_foil_mid",
+    "weight": 12,
+    "label": "400 CU Foil",
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 400
+     }
+    ]
+   },
+   {
+    "id": "ff_parcel",
+    "weight": 10,
+    "label": "Brown Parcel",
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_parcel"
+     }
+    ]
+   },
+   {
+    "id": "ff_tart",
+    "weight": 6,
+    "label": "Jam Tart and 10 Ink",
+    "rewards": [
+     {
+      "type": "companion_food",
+      "foodId": "food_tart",
+      "amount": 1
+     },
+     {
+      "type": "energy",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "id": "ff_ink_big",
+    "weight": 4,
+    "label": "60 Ink",
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 60
+     }
+    ]
+   },
+   {
+    "id": "ff_trunk",
+    "weight": 2,
+    "label": "Steamer Trunk",
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_trunk"
+     }
+    ]
+   }
+  ],
+  "streak": {
+   "description": "Opening the folder on days in a row adds a ribbon. Missing a day removes one ribbon instead of resetting to zero.",
+   "maxRibbons": 7,
+   "bonusByRibbons": [
+    [],
+    [
+     {
+      "type": "energy",
+      "amount": 2
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 4
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 8
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 10
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 12
+     }
+    ],
+    [
+     {
+      "type": "energy",
+      "amount": 15
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   ]
+  },
+  "fortunes": [
+   "A small fold today, a tall tower tomorrow.",
+   "Someone will compliment your creases.",
+   "Beware of cats who are only pretending to sleep.",
+   "Good news is on its way, by snail.",
+   "You will find a button. Keep it.",
+   "A friend thinks of you, probably with a moustache drawn on.",
+   "Today is crisp. So are you.",
+   "The corner you worry about is the best corner.",
+   "Measure twice, giggle once.",
+   "An unexpected tart improves everything.",
+   "Your lucky shape is the trapezoid.",
+   "Let the ink dry before you decide.",
+   "A door you did not draw will open.",
+   "The wind is on your side of the page.",
+   "You are somebody’s favorite margin note.",
+   "Tape is not failure. Tape is a plan.",
+   "Look under the third flap, always.",
+   "Something round will roll in your favor.",
+   "Nap like a heron: on one leg, with confidence.",
+   "The next page is even better.",
+   "A puddle is only a small invitation.",
+   "Your patience has excellent posture.",
+   "Give a biscuit, get an octopus.",
+   "It was never crumpled. It was resting."
+  ]
+ },
+ "loginCalendar": {
+  "name": "The Desk Calendar",
+  "unlockTheme": 3,
+  "lengthDays": 28,
+  "rule": "One leaf per day visited, in order. Missed days do not skip leaves. After day 28 it starts again.",
+  "days": [
+   {
+    "day": 1,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 110
+     }
+    ]
+   },
+   {
+    "day": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "rewards": [
+     {
+      "type": "companion_food",
+      "foodId": "food_biscuit",
+      "amount": 2
+     }
+    ]
+   },
+   {
+    "day": 4,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   },
+   {
+    "day": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 16
+     }
+    ]
+   },
+   {
+    "day": 6,
+    "rewards": [
+     {
+      "type": "shield",
+      "amount": 1
+     },
+     {
+      "type": "coins",
+      "cu": 160
+     }
+    ]
+   },
+   {
+    "day": 7,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_parcel"
+     },
+     {
+      "type": "energy",
+      "amount": 27
+     }
+    ]
+   },
+   {
+    "day": 8,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 180
+     }
+    ]
+   },
+   {
+    "day": 9,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     }
+    ]
+   },
+   {
+    "day": 10,
+    "rewards": [
+     {
+      "type": "companion_food",
+      "foodId": "food_biscuit",
+      "amount": 2
+     }
+    ]
+   },
+   {
+    "day": 11,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   },
+   {
+    "day": 12,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 18
+     }
+    ]
+   },
+   {
+    "day": 13,
+    "rewards": [
+     {
+      "type": "shield",
+      "amount": 1
+     },
+     {
+      "type": "coins",
+      "cu": 230
+     }
+    ]
+   },
+   {
+    "day": 14,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "energy",
+      "amount": 34
+     }
+    ]
+   },
+   {
+    "day": 15,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 250
+     }
+    ]
+   },
+   {
+    "day": 16,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 14
+     }
+    ]
+   },
+   {
+    "day": 17,
+    "rewards": [
+     {
+      "type": "companion_food",
+      "foodId": "food_biscuit",
+      "amount": 2
+     }
+    ]
+   },
+   {
+    "day": 18,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   },
+   {
+    "day": 19,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 19
+     }
+    ]
+   },
+   {
+    "day": 20,
+    "rewards": [
+     {
+      "type": "shield",
+      "amount": 1
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "day": 21,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "energy",
+      "amount": 41
+     }
+    ]
+   },
+   {
+    "day": 22,
+    "rewards": [
+     {
+      "type": "coins",
+      "cu": 320
+     }
+    ]
+   },
+   {
+    "day": 23,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 15
+     }
+    ]
+   },
+   {
+    "day": 24,
+    "rewards": [
+     {
+      "type": "companion_food",
+      "foodId": "food_biscuit",
+      "amount": 2
+     }
+    ]
+   },
+   {
+    "day": 25,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     }
+    ]
+   },
+   {
+    "day": 26,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 21
+     }
+    ]
+   },
+   {
+    "day": 27,
+    "rewards": [
+     {
+      "type": "shield",
+      "amount": 1
+     },
+     {
+      "type": "coins",
+      "cu": 370
+     }
+    ]
+   },
+   {
+    "day": 28,
+    "rewards": [
+     {
+      "type": "chest",
+      "chestId": "chest_trunk"
+     },
+     {
+      "type": "energy",
+      "amount": 100
+     }
+    ]
+   }
+  ]
+ },
+ "errands": {
+  "name": "Errands",
+  "unlockTheme": 3,
+  "perDay": 5,
+  "pickRule": "Each day, draw without replacement by weight from errands with minTheme <= current page: 2 of tier 1, 2 of tier 2, 1 of tier 3. If a tier has too few, fill from the tier below. Skip errands whose system is not active today (minigame errands need a live minigame).",
+  "rerollsPerDay": 1,
+  "allDoneRewards": [
+   {
+    "type": "chest",
+    "chestId": "chest_envelope"
+   },
+   {
+    "type": "energy",
+    "amount": 15
+   }
+  ],
+  "weeklyMeter": {
+   "target": 25,
+   "rewards": [
+    {
+     "type": "chest",
+     "chestId": "chest_hatbox"
+    },
+    {
+     "type": "energy",
+     "amount": 40
+    }
+   ],
+   "resets": "Monday 00:00 UTC"
+  },
+  "readingPointsPerErrand": 25,
+  "scaleNote": "press and ink_spent count Pressure, so ten presses at x5 count as fifty.",
+  "pool": [
+   {
+    "id": "errand_press_20",
+    "text": "Roll the Press 20 times",
+    "metric": "press",
+    "target": 20,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_press_60",
+    "text": "Roll the Press 60 times",
+    "metric": "press",
+    "target": 60,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_press_150",
+    "text": "Roll the Press 150 times",
+    "metric": "press",
+    "target": 150,
+    "minTheme": 12,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_ink_50",
+    "text": "Use 50 Ink",
+    "metric": "ink_spent",
+    "target": 50,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_ink_150",
+    "text": "Use 150 Ink",
+    "metric": "ink_spent",
+    "target": 150,
+    "minTheme": 8,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_ink_300",
+    "text": "Use 300 Ink",
+    "metric": "ink_spent",
+    "target": 300,
+    "minTheme": 15,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": true
+   },
+   {
+    "id": "errand_triple_5",
+    "text": "Print 5 triples",
+    "metric": "triple",
+    "target": 5,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_triple_15",
+    "text": "Print 15 triples",
+    "metric": "triple",
+    "target": 15,
+    "minTheme": 6,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_triple_35",
+    "text": "Print 35 triples",
+    "metric": "triple",
+    "target": 35,
+    "minTheme": 14,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_sun_10",
+    "text": "Land 10 Foil Suns",
+    "metric": "land_sun",
+    "target": 10,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_sun_30",
+    "text": "Land 30 Foil Suns",
+    "metric": "land_sun",
+    "target": 30,
+    "minTheme": 8,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_leaf_30",
+    "text": "Land 30 Foil Leaves",
+    "metric": "land_leaf",
+    "target": 30,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_dot_60",
+    "text": "Land 60 Foil Dots",
+    "metric": "land_dot",
+    "target": 60,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_crease_10",
+    "text": "Land 10 Origami Squares",
+    "metric": "land_crease",
+    "target": 10,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_crease_30",
+    "text": "Land 30 Origami Squares",
+    "metric": "land_crease",
+    "target": 30,
+    "minTheme": 9,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_prank_2",
+    "text": "Launch 2 Pranks",
+    "metric": "prank_done",
+    "target": 2,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_prank_5",
+    "text": "Launch 5 Pranks",
+    "metric": "prank_done",
+    "target": 5,
+    "minTheme": 7,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_prank_10",
+    "text": "Launch 10 Pranks",
+    "metric": "prank_done",
+    "target": 10,
+    "minTheme": 16,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_flop_3",
+    "text": "Flop 3 rival pop-ups",
+    "metric": "prank_success",
+    "target": 3,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_revenge_1",
+    "text": "Return a Prank from your revenge list",
+    "metric": "revenge_done",
+    "target": 1,
+    "minTheme": 6,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 5,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_caper_1",
+    "text": "Finish a Flap Caper",
+    "metric": "caper_done",
+    "target": 1,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_caper_4",
+    "text": "Finish 4 Flap Capers",
+    "metric": "caper_done",
+    "target": 4,
+    "minTheme": 8,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_caper_7",
+    "text": "Finish 7 Flap Capers",
+    "metric": "caper_done",
+    "target": 7,
+    "minTheme": 18,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_clean_2",
+    "text": "Leave 2 Capers without waking the cat",
+    "metric": "caper_clean",
+    "target": 2,
+    "minTheme": 6,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_lode_2",
+    "text": "Find 2 Mother Lodes",
+    "metric": "mother_lode",
+    "target": 2,
+    "minTheme": 9,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_build_2",
+    "text": "Build 2 pop-up levels",
+    "metric": "build_level",
+    "target": 2,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_build_5",
+    "text": "Build 5 pop-up levels",
+    "metric": "build_level",
+    "target": 5,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_build_10",
+    "text": "Build 10 pop-up levels",
+    "metric": "build_level",
+    "target": 10,
+    "minTheme": 10,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_crisp_2",
+    "text": "Make 2 crisp pulls",
+    "metric": "crisp_pull",
+    "target": 2,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_crisp_6",
+    "text": "Make 6 crisp pulls",
+    "metric": "crisp_pull",
+    "target": 6,
+    "minTheme": 10,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_page_1",
+    "text": "Complete a page",
+    "metric": "page_complete",
+    "target": 1,
+    "minTheme": 4,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 5,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_foldling_1",
+    "text": "Finish a Foldling",
+    "metric": "foldling_done",
+    "target": 1,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_foldling_4",
+    "text": "Finish 4 Foldlings",
+    "metric": "foldling_done",
+    "target": 4,
+    "minTheme": 12,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_weight_2",
+    "text": "Land 6 Paperweights",
+    "metric": "land_weight",
+    "target": 6,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_inkdrop_12",
+    "text": "Land 12 Ink Drops",
+    "metric": "land_ink",
+    "target": 12,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_parcel_1",
+    "text": "Open a parcel",
+    "metric": "parcel_open",
+    "target": 1,
+    "minTheme": 4,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_parcel_3",
+    "text": "Open 3 parcels",
+    "metric": "parcel_open",
+    "target": 3,
+    "minTheme": 9,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_stamp_2",
+    "text": "Add 2 new Stamps to your album",
+    "metric": "stamp_new",
+    "target": 2,
+    "minTheme": 5,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 6,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_gift_5",
+    "text": "Send 5 Postcards",
+    "metric": "gift_sent",
+    "target": 5,
+    "minTheme": 5,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_gift_claim",
+    "text": "Claim 3 Postcards",
+    "metric": "gift_claimed",
+    "target": 3,
+    "minTheme": 6,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_feed_1",
+    "text": "Feed a companion",
+    "metric": "companion_fed",
+    "target": 1,
+    "minTheme": 5,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_feed_3",
+    "text": "Feed companions 3 times",
+    "metric": "companion_fed",
+    "target": 3,
+    "minTheme": 14,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_mini_3",
+    "text": "Play a minigame 3 times",
+    "metric": "minigame_play",
+    "target": 3,
+    "minTheme": 6,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 6,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_mile_2",
+    "text": "Claim 2 event milestones",
+    "metric": "milestone_claimed",
+    "target": 2,
+    "minTheme": 6,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_mile_5",
+    "text": "Claim 5 event milestones",
+    "metric": "milestone_claimed",
+    "target": 5,
+    "minTheme": 10,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_bookmark_1",
+    "text": "Collect Bookmark royalties",
+    "metric": "bookmark_collected",
+    "target": 1,
+    "minTheme": 10,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_club_50",
+    "text": "Give 50 points to your Book Club",
+    "metric": "club_point",
+    "target": 50,
+    "minTheme": 10,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_scrap_15",
+    "text": "Spend 15 Scraps",
+    "metric": "scraps_spent",
+    "target": 15,
+    "minTheme": 16,
+    "tier": 2,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 8
+     },
+     {
+      "type": "coins",
+      "cu": 60
+     }
+    ],
+    "weight": 5,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_earn_600",
+    "text": "Earn a good pile of Foil",
+    "metric": "foil_earned_cu",
+    "target": 600,
+    "minTheme": 3,
+    "tier": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 6
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   },
+   {
+    "id": "errand_earn_3000",
+    "text": "Earn a great heap of Foil",
+    "metric": "foil_earned_cu",
+    "target": 3000,
+    "minTheme": 12,
+    "tier": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 12
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "weight": 10,
+    "scaleByPressure": false
+   }
+  ]
+ },
+ "achievements": {
+  "name": "Ribbons",
+  "unlockTheme": 7,
+  "retroactive": true,
+  "list": [
+   {
+    "id": "ribbon_press_1",
+    "groupId": "ribbon_press",
+    "tier": 1,
+    "name": "Heavy Roller I",
+    "text": "Roll the Press 100 times",
+    "metric": "press",
+    "target": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_press_2",
+    "groupId": "ribbon_press",
+    "tier": 2,
+    "name": "Heavy Roller II",
+    "text": "Roll the Press 2,000 times",
+    "metric": "press",
+    "target": 2000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_press_3",
+    "groupId": "ribbon_press",
+    "tier": 3,
+    "name": "Heavy Roller III",
+    "text": "Roll the Press 20,000 times",
+    "metric": "press",
+    "target": 20000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_press_4",
+    "groupId": "ribbon_press",
+    "tier": 4,
+    "name": "Heavy Roller IV",
+    "text": "Roll the Press 150,000 times",
+    "metric": "press",
+    "target": 150000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 100
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_trunk"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_triple_1",
+    "groupId": "ribbon_triple",
+    "tier": 1,
+    "name": "Three Cheers I",
+    "text": "Print 25 triples",
+    "metric": "triple",
+    "target": 25,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_triple_2",
+    "groupId": "ribbon_triple",
+    "tier": 2,
+    "name": "Three Cheers II",
+    "text": "Print 500 triples",
+    "metric": "triple",
+    "target": 500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_triple_3",
+    "groupId": "ribbon_triple",
+    "tier": 3,
+    "name": "Three Cheers III",
+    "text": "Print 5,000 triples",
+    "metric": "triple",
+    "target": 5000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_sun_1",
+    "groupId": "ribbon_sun",
+    "tier": 1,
+    "name": "Sunbather I",
+    "text": "Land 50 Foil Suns",
+    "metric": "land_sun",
+    "target": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_sun_2",
+    "groupId": "ribbon_sun",
+    "tier": 2,
+    "name": "Sunbather II",
+    "text": "Land 1,000 Foil Suns",
+    "metric": "land_sun",
+    "target": 1000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_sun_3",
+    "groupId": "ribbon_sun",
+    "tier": 3,
+    "name": "Sunbather III",
+    "text": "Land 10,000 Foil Suns",
+    "metric": "land_sun",
+    "target": 10000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_prank_1",
+    "groupId": "ribbon_prank",
+    "tier": 1,
+    "name": "Serial Doodler I",
+    "text": "Launch 10 Pranks",
+    "metric": "prank_done",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_prank_2",
+    "groupId": "ribbon_prank",
+    "tier": 2,
+    "name": "Serial Doodler II",
+    "text": "Launch 200 Pranks",
+    "metric": "prank_done",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_prank_3",
+    "groupId": "ribbon_prank",
+    "tier": 3,
+    "name": "Serial Doodler III",
+    "text": "Launch 2,000 Pranks",
+    "metric": "prank_done",
+    "target": 2000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "cosmetic",
+      "cosmeticId": "doodle_rubber_duck"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_flop_1",
+    "groupId": "ribbon_flop",
+    "tier": 1,
+    "name": "Master of Mischief I",
+    "text": "Flop 5 pop-ups",
+    "metric": "prank_success",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_flop_2",
+    "groupId": "ribbon_flop",
+    "tier": 2,
+    "name": "Master of Mischief II",
+    "text": "Flop 150 pop-ups",
+    "metric": "prank_success",
+    "target": 150,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_flop_3",
+    "groupId": "ribbon_flop",
+    "tier": 3,
+    "name": "Master of Mischief III",
+    "text": "Flop 1,500 pop-ups",
+    "metric": "prank_success",
+    "target": 1500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "cosmetic",
+      "cosmeticId": "doodle_bow_tie"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_revenge_1",
+    "groupId": "ribbon_revenge",
+    "tier": 1,
+    "name": "Return to Sender I",
+    "text": "Return 1 Pranks",
+    "metric": "revenge_done",
+    "target": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_revenge_2",
+    "groupId": "ribbon_revenge",
+    "tier": 2,
+    "name": "Return to Sender II",
+    "text": "Return 25 Pranks",
+    "metric": "revenge_done",
+    "target": 25,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_revenge_3",
+    "groupId": "ribbon_revenge",
+    "tier": 3,
+    "name": "Return to Sender III",
+    "text": "Return 250 Pranks",
+    "metric": "revenge_done",
+    "target": 250,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_caper_1",
+    "groupId": "ribbon_caper",
+    "tier": 1,
+    "name": "Cat Burgled I",
+    "text": "Finish 5 Flap Capers",
+    "metric": "caper_done",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_caper_2",
+    "groupId": "ribbon_caper",
+    "tier": 2,
+    "name": "Cat Burgled II",
+    "text": "Finish 100 Flap Capers",
+    "metric": "caper_done",
+    "target": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_caper_3",
+    "groupId": "ribbon_caper",
+    "tier": 3,
+    "name": "Cat Burgled III",
+    "text": "Finish 1,000 Flap Capers",
+    "metric": "caper_done",
+    "target": 1000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_clean_1",
+    "groupId": "ribbon_clean",
+    "tier": 1,
+    "name": "Velvet Shoes I",
+    "text": "Finish 5 Capers without waking the cat",
+    "metric": "caper_clean",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_clean_2",
+    "groupId": "ribbon_clean",
+    "tier": 2,
+    "name": "Velvet Shoes II",
+    "text": "Finish 50 Capers without waking the cat",
+    "metric": "caper_clean",
+    "target": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_clean_3",
+    "groupId": "ribbon_clean",
+    "tier": 3,
+    "name": "Velvet Shoes III",
+    "text": "Finish 600 Capers without waking the cat",
+    "metric": "caper_clean",
+    "target": 600,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "cosmetic",
+      "cosmeticId": "portrait_cat"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_lode_1",
+    "groupId": "ribbon_lode",
+    "tier": 1,
+    "name": "Mother Lode I",
+    "text": "Find the Mother Lode 3 times",
+    "metric": "mother_lode",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_lode_2",
+    "groupId": "ribbon_lode",
+    "tier": 2,
+    "name": "Mother Lode II",
+    "text": "Find the Mother Lode 75 times",
+    "metric": "mother_lode",
+    "target": 75,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_lode_3",
+    "groupId": "ribbon_lode",
+    "tier": 3,
+    "name": "Mother Lode III",
+    "text": "Find the Mother Lode 750 times",
+    "metric": "mother_lode",
+    "target": 750,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_build_1",
+    "groupId": "ribbon_build",
+    "tier": 1,
+    "name": "Paper Engineer I",
+    "text": "Build 20 pop-up levels",
+    "metric": "build_level",
+    "target": 20,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_build_2",
+    "groupId": "ribbon_build",
+    "tier": 2,
+    "name": "Paper Engineer II",
+    "text": "Build 500 pop-up levels",
+    "metric": "build_level",
+    "target": 500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_build_3",
+    "groupId": "ribbon_build",
+    "tier": 3,
+    "name": "Paper Engineer III",
+    "text": "Build 3,000 pop-up levels",
+    "metric": "build_level",
+    "target": 3000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_crisp_1",
+    "groupId": "ribbon_crisp",
+    "tier": 1,
+    "name": "Crisp Operator I",
+    "text": "Make 10 crisp pulls",
+    "metric": "crisp_pull",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_crisp_2",
+    "groupId": "ribbon_crisp",
+    "tier": 2,
+    "name": "Crisp Operator II",
+    "text": "Make 200 crisp pulls",
+    "metric": "crisp_pull",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_crisp_3",
+    "groupId": "ribbon_crisp",
+    "tier": 3,
+    "name": "Crisp Operator III",
+    "text": "Make 1,500 crisp pulls",
+    "metric": "crisp_pull",
+    "target": 1500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_page_1",
+    "groupId": "ribbon_page",
+    "tier": 1,
+    "name": "Page Turner I",
+    "text": "Complete 3 pages",
+    "metric": "page_complete",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_page_2",
+    "groupId": "ribbon_page",
+    "tier": 2,
+    "name": "Page Turner II",
+    "text": "Complete 25 pages",
+    "metric": "page_complete",
+    "target": 25,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_page_3",
+    "groupId": "ribbon_page",
+    "tier": 3,
+    "name": "Page Turner III",
+    "text": "Complete 100 pages",
+    "metric": "page_complete",
+    "target": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_page_4",
+    "groupId": "ribbon_page",
+    "tier": 4,
+    "name": "Page Turner IV",
+    "text": "Complete 300 pages",
+    "metric": "page_complete",
+    "target": 300,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 100
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_trunk"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_foldling_1",
+    "groupId": "ribbon_foldling",
+    "tier": 1,
+    "name": "Flock Keeper I",
+    "text": "Finish 5 Foldlings",
+    "metric": "foldling_done",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_foldling_2",
+    "groupId": "ribbon_foldling",
+    "tier": 2,
+    "name": "Flock Keeper II",
+    "text": "Finish 100 Foldlings",
+    "metric": "foldling_done",
+    "target": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_foldling_3",
+    "groupId": "ribbon_foldling",
+    "tier": 3,
+    "name": "Flock Keeper III",
+    "text": "Finish 1,000 Foldlings",
+    "metric": "foldling_done",
+    "target": 1000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_topsy_1",
+    "groupId": "ribbon_topsy",
+    "tier": 1,
+    "name": "Head Over Heels I",
+    "text": "Finish 1 Topsy Pages",
+    "metric": "topsy_done",
+    "target": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_topsy_2",
+    "groupId": "ribbon_topsy",
+    "tier": 2,
+    "name": "Head Over Heels II",
+    "text": "Finish 20 Topsy Pages",
+    "metric": "topsy_done",
+    "target": 20,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_topsy_3",
+    "groupId": "ribbon_topsy",
+    "tier": 3,
+    "name": "Head Over Heels III",
+    "text": "Finish 200 Topsy Pages",
+    "metric": "topsy_done",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_block_1",
+    "groupId": "ribbon_block",
+    "tier": 1,
+    "name": "Weatherproof I",
+    "text": "Block 3 Pranks with a Paperweight",
+    "metric": "weight_block",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_block_2",
+    "groupId": "ribbon_block",
+    "tier": 2,
+    "name": "Weatherproof II",
+    "text": "Block 50 Pranks with a Paperweight",
+    "metric": "weight_block",
+    "target": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_block_3",
+    "groupId": "ribbon_block",
+    "tier": 3,
+    "name": "Weatherproof III",
+    "text": "Block 400 Pranks with a Paperweight",
+    "metric": "weight_block",
+    "target": 400,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "cosmetic",
+      "cosmeticId": "doodle_tiny_umbrella"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_smooth_1",
+    "groupId": "ribbon_smooth",
+    "tier": 1,
+    "name": "No Hard Feelings I",
+    "text": "Smooth 3 pop-ups",
+    "metric": "smooth_done",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_smooth_2",
+    "groupId": "ribbon_smooth",
+    "tier": 2,
+    "name": "No Hard Feelings II",
+    "text": "Smooth 40 pop-ups",
+    "metric": "smooth_done",
+    "target": 40,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_parcel_1",
+    "groupId": "ribbon_parcel",
+    "tier": 1,
+    "name": "Unboxer I",
+    "text": "Open 10 parcels",
+    "metric": "parcel_open",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_parcel_2",
+    "groupId": "ribbon_parcel",
+    "tier": 2,
+    "name": "Unboxer II",
+    "text": "Open 200 parcels",
+    "metric": "parcel_open",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_parcel_3",
+    "groupId": "ribbon_parcel",
+    "tier": 3,
+    "name": "Unboxer III",
+    "text": "Open 2,000 parcels",
+    "metric": "parcel_open",
+    "target": 2000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_stamp_1",
+    "groupId": "ribbon_stamp",
+    "tier": 1,
+    "name": "Philatelist I",
+    "text": "Add 20 new Stamps",
+    "metric": "stamp_new",
+    "target": 20,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_stamp_2",
+    "groupId": "ribbon_stamp",
+    "tier": 2,
+    "name": "Philatelist II",
+    "text": "Add 108 new Stamps",
+    "metric": "stamp_new",
+    "target": 108,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_stamp_3",
+    "groupId": "ribbon_stamp",
+    "tier": 3,
+    "name": "Philatelist III",
+    "text": "Add 216 new Stamps",
+    "metric": "stamp_new",
+    "target": 216,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_set_1",
+    "groupId": "ribbon_set",
+    "tier": 1,
+    "name": "Complete the Set I",
+    "text": "Complete 1 Stamp sets",
+    "metric": "set_complete",
+    "target": 1,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_set_2",
+    "groupId": "ribbon_set",
+    "tier": 2,
+    "name": "Complete the Set II",
+    "text": "Complete 12 Stamp sets",
+    "metric": "set_complete",
+    "target": 12,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_set_3",
+    "groupId": "ribbon_set",
+    "tier": 3,
+    "name": "Complete the Set III",
+    "text": "Complete 24 Stamp sets",
+    "metric": "set_complete",
+    "target": 24,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_scraps_1",
+    "groupId": "ribbon_scraps",
+    "tier": 1,
+    "name": "Waste Not I",
+    "text": "Spend 50 Scraps",
+    "metric": "scraps_spent",
+    "target": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_scraps_2",
+    "groupId": "ribbon_scraps",
+    "tier": 2,
+    "name": "Waste Not II",
+    "text": "Spend 1,000 Scraps",
+    "metric": "scraps_spent",
+    "target": 1000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_gift_1",
+    "groupId": "ribbon_gift",
+    "tier": 1,
+    "name": "Dear Friend I",
+    "text": "Send 25 Postcards",
+    "metric": "gift_sent",
+    "target": 25,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_gift_2",
+    "groupId": "ribbon_gift",
+    "tier": 2,
+    "name": "Dear Friend II",
+    "text": "Send 500 Postcards",
+    "metric": "gift_sent",
+    "target": 500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_gift_3",
+    "groupId": "ribbon_gift",
+    "tier": 3,
+    "name": "Dear Friend III",
+    "text": "Send 5,000 Postcards",
+    "metric": "gift_sent",
+    "target": 5000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_swap_1",
+    "groupId": "ribbon_swap",
+    "tier": 1,
+    "name": "Fair Trade I",
+    "text": "Complete 3 Stamp Swaps",
+    "metric": "swap_done",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_swap_2",
+    "groupId": "ribbon_swap",
+    "tier": 2,
+    "name": "Fair Trade II",
+    "text": "Complete 50 Stamp Swaps",
+    "metric": "swap_done",
+    "target": 50,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_feed_1",
+    "groupId": "ribbon_feed",
+    "tier": 1,
+    "name": "Snack Provider I",
+    "text": "Feed companions 5 times",
+    "metric": "companion_fed",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_feed_2",
+    "groupId": "ribbon_feed",
+    "tier": 2,
+    "name": "Snack Provider II",
+    "text": "Feed companions 100 times",
+    "metric": "companion_fed",
+    "target": 100,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_feed_3",
+    "groupId": "ribbon_feed",
+    "tier": 3,
+    "name": "Snack Provider III",
+    "text": "Feed companions 800 times",
+    "metric": "companion_fed",
+    "target": 800,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mini_1",
+    "groupId": "ribbon_mini",
+    "tier": 1,
+    "name": "Side Quest I",
+    "text": "Play 10 minigame rounds",
+    "metric": "minigame_play",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mini_2",
+    "groupId": "ribbon_mini",
+    "tier": 2,
+    "name": "Side Quest II",
+    "text": "Play 200 minigame rounds",
+    "metric": "minigame_play",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mini_3",
+    "groupId": "ribbon_mini",
+    "tier": 3,
+    "name": "Side Quest III",
+    "text": "Play 2,000 minigame rounds",
+    "metric": "minigame_play",
+    "target": 2000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mile_1",
+    "groupId": "ribbon_mile",
+    "tier": 1,
+    "name": "Milestone Collector I",
+    "text": "Claim 10 event milestones",
+    "metric": "milestone_claimed",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mile_2",
+    "groupId": "ribbon_mile",
+    "tier": 2,
+    "name": "Milestone Collector II",
+    "text": "Claim 250 event milestones",
+    "metric": "milestone_claimed",
+    "target": 250,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_mile_3",
+    "groupId": "ribbon_mile",
+    "tier": 3,
+    "name": "Milestone Collector III",
+    "text": "Claim 2,500 event milestones",
+    "metric": "milestone_claimed",
+    "target": 2500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_login_1",
+    "groupId": "ribbon_login",
+    "tier": 1,
+    "name": "Regular Reader I",
+    "text": "Open the Atlas on 7 different days",
+    "metric": "login_day",
+    "target": 7,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_login_2",
+    "groupId": "ribbon_login",
+    "tier": 2,
+    "name": "Regular Reader II",
+    "text": "Open the Atlas on 60 different days",
+    "metric": "login_day",
+    "target": 60,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_login_3",
+    "groupId": "ribbon_login",
+    "tier": 3,
+    "name": "Regular Reader III",
+    "text": "Open the Atlas on 365 different days",
+    "metric": "login_day",
+    "target": 365,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_errand_1",
+    "groupId": "ribbon_errand",
+    "tier": 1,
+    "name": "Reliable I",
+    "text": "Finish 10 errands",
+    "metric": "errand_done",
+    "target": 10,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_errand_2",
+    "groupId": "ribbon_errand",
+    "tier": 2,
+    "name": "Reliable II",
+    "text": "Finish 200 errands",
+    "metric": "errand_done",
+    "target": 200,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_errand_3",
+    "groupId": "ribbon_errand",
+    "tier": 3,
+    "name": "Reliable III",
+    "text": "Finish 1,500 errands",
+    "metric": "errand_done",
+    "target": 1500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_club_1",
+    "groupId": "ribbon_club",
+    "tier": 1,
+    "name": "Team Player I",
+    "text": "Give 500 points to your Book Club",
+    "metric": "club_point",
+    "target": 500,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_club_2",
+    "groupId": "ribbon_club",
+    "tier": 2,
+    "name": "Team Player II",
+    "text": "Give 10,000 points to your Book Club",
+    "metric": "club_point",
+    "target": 10000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_club_3",
+    "groupId": "ribbon_club",
+    "tier": 3,
+    "name": "Team Player III",
+    "text": "Give 100,000 points to your Book Club",
+    "metric": "club_point",
+    "target": 100000,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 50
+     },
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     }
+    ]
+   },
+   {
+    "id": "ribbon_bookmark_1",
+    "groupId": "ribbon_bookmark",
+    "tier": 1,
+    "name": "Royalties I",
+    "text": "Collect Bookmark royalties 5 times",
+    "metric": "bookmark_collected",
+    "target": 5,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_bookmark_2",
+    "groupId": "ribbon_bookmark",
+    "tier": 2,
+    "name": "Royalties II",
+    "text": "Collect Bookmark royalties 150 times",
+    "metric": "bookmark_collected",
+    "target": 150,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   },
+   {
+    "id": "ribbon_doodle_1",
+    "groupId": "ribbon_doodle",
+    "tier": 1,
+    "name": "Doodle Keeper I",
+    "text": "Keep 3 doodles left by rivals",
+    "metric": "doodle_kept",
+    "target": 3,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 100
+     }
+    ]
+   },
+   {
+    "id": "ribbon_doodle_2",
+    "groupId": "ribbon_doodle",
+    "tier": 2,
+    "name": "Doodle Keeper II",
+    "text": "Keep 30 doodles left by rivals",
+    "metric": "doodle_kept",
+    "target": 30,
+    "rewards": [
+     {
+      "type": "energy",
+      "amount": 25
+     },
+     {
+      "type": "coins",
+      "cu": 300
+     }
+    ]
+   }
+  ]
+ }
+}

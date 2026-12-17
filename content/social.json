@@ -1,0 +1,254 @@
+{
+ "version": 1,
+ "disclosure": "Rivals, Pen Pals and Book Clubs are simulated in this version.",
+ "penPals": {
+  "name": "Pen Pals",
+  "unlockTheme": 5,
+  "countByTheme": [
+   {
+    "fromTheme": 5,
+    "count": 5
+   },
+   {
+    "fromTheme": 8,
+    "count": 10
+   },
+   {
+    "fromTheme": 12,
+    "count": 16
+   },
+   {
+    "fromTheme": 20,
+    "count": 24
+   },
+   {
+    "fromTheme": 30,
+    "count": 30
+   }
+  ],
+  "maxPals": 30,
+  "gifts": {
+   "name": "Postcards",
+   "sendPerDay": 30,
+   "claimPerDay": 30,
+   "reward": [
+    {
+     "type": "energy",
+     "amount": 1
+    },
+    {
+     "type": "coins",
+     "cu": 3
+    }
+   ],
+   "replyChancePerPalPerDay": 0.65,
+   "sendThanks": [
+    {
+     "type": "coins",
+     "cu": 2
+    }
+   ],
+   "expiresSeconds": 259200,
+   "behavior": "Each Pen Pal sends at most one Postcard per day at a seeded time. The chance rises to 0.8 for a day after the player sent them one."
+  },
+  "swaps": {
+   "unlockTheme": 15,
+   "offersPerDay": 3,
+   "maxRarity": 4,
+   "missingStampChance": 0.3,
+   "requestsPerDay": 1,
+   "requestFillChanceByRarity": {
+    "1": 0.6,
+    "2": 0.5,
+    "3": 0.35,
+    "4": 0.15,
+    "5": 0.03
+   },
+   "requestFillHours": [
+    2,
+    10
+   ],
+   "rule": "An offer asks for one duplicate and gives one Stamp of the same rarity, 1 to 4 stars. In 30% of offers it is a Stamp the player is missing. A request names one missing, non-gilded Stamp and may be filled 2 to 10 hours later. Gilded Stamps can be swapped only during Golden Post.",
+   "giftDuplicatePerDay": 3,
+   "giftDuplicateThanks": [
+    {
+     "type": "coins",
+     "cu": 20
+    }
+   ]
+  }
+ },
+ "clubs": {
+  "name": "Book Clubs",
+  "unlockTheme": 10,
+  "size": 20,
+  "choices": 5,
+  "switchCooldownSeconds": 86400,
+  "joinReward": [
+   {
+    "type": "energy",
+    "amount": 20
+   }
+  ],
+  "memberActivity": {
+   "expectedPointsPerDayPerMember": 185,
+   "sigma": 0.6,
+   "quietMemberFraction": 0.2,
+   "note": "19 simulated members x about 185 points per day gives about 10,500 points in 72 hours. Curves follow a day rhythm fixed by seed."
+  },
+  "weeklyGoal": {
+   "name": "This Week’s Reading",
+   "resets": "Monday 08:00 UTC",
+   "pointSources": [
+    {
+     "metric": "ink_spent",
+     "points": 1
+    },
+    {
+     "metric": "page_complete",
+     "points": 100
+    },
+    {
+     "metric": "errand_done",
+     "points": 10
+    }
+   ],
+   "tiers": [
+    {
+     "points": 6000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      },
+      {
+       "type": "coins",
+       "cu": 150
+      }
+     ]
+    },
+    {
+     "points": 13000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      },
+      {
+       "type": "energy",
+       "amount": 15
+      }
+     ]
+    },
+    {
+     "points": 20000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hamper"
+      },
+      {
+       "type": "energy",
+       "amount": 25
+      }
+     ]
+    },
+    {
+     "points": 27000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hamper"
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      },
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    }
+   ],
+   "minPlayerPointsToClaim": 200
+  },
+  "hamper": {
+   "chestId": "chest_hamper",
+   "description": "The Club Hamper is filled by weekly tiers and by Chapter Challenge."
+  },
+  "leaderboard": {
+   "clubsPerTable": 20,
+   "rivalClubPoints": {
+    "median": 18000,
+    "sigma": 0.35,
+    "note": "Final weekly points of each other club, lognormal, fixed by the week seed; they grow along a day curve."
+   },
+   "rankRewards": [
+    {
+     "from": 1,
+     "to": 1,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 60
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ]
+    },
+    {
+     "from": 2,
+     "to": 5,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "from": 6,
+     "to": 10,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 20
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "from": 11,
+     "to": 20,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 10
+      }
+     ]
+    }
+   ]
+  },
+  "cheers": [
+   "Nice fold!",
+   "Who has tape?",
+   "Good morning, bookworms",
+   "Mind the cat",
+   "So close!",
+   "Tea break",
+   "That was crisp",
+   "Onward, page turners"
+  ],
+  "cheerNote": "Only these preset cheers exist. There is no free text chat."
+ }
+}

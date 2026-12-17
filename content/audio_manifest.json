@@ -1,0 +1,6486 @@
+{
+ "version": 1,
+ "fileRule": "If file is null or missing, the procedural recipe or fallback is used. Drop-in files go to art/audio/<id>.ogg and .m4a.",
+ "mixer": {
+  "buses": [
+   {
+    "id": "music",
+    "default": 0.55
+   },
+   {
+    "id": "ambience",
+    "default": 0.35
+   },
+   {
+    "id": "sfx",
+    "default": 0.8
+   },
+   {
+    "id": "ui",
+    "default": 0.6
+   }
+  ],
+  "ducking": "Music drops by 6 dB for 700 ms when a win_big, win_epic, page or set sound plays.",
+  "maxVoices": 24,
+  "unlock": "Audio starts after the first touch."
+ },
+ "layerFormat": "wave, frequency sweep in Hz (exponential), attack / hold / decay in ms, gain 0–1, optional delay, filter, vibrato and repeat. For noise the frequency is the center of the filter.",
+ "sfx": [
+  {
+   "id": "sfx_ui_tap",
+   "group": "UI",
+   "usedFor": "Any button press",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3200,
+      "freqEnd": 3200,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 24,
+      "gain": 0.25,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2600
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 620,
+      "freqEnd": 520,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 40,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_back",
+   "group": "UI",
+   "usedFor": "Back or close",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 520,
+      "freqEnd": 360,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 60,
+      "gain": 0.22
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1800,
+      "freqEnd": 1800,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 30,
+      "gain": 0.12,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_toggle",
+   "group": "UI",
+   "usedFor": "Switch toggled",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 500,
+      "freqEnd": 760,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 50,
+      "gain": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_tab",
+   "group": "UI",
+   "usedFor": "Tab changed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2400,
+      "freqEnd": 2400,
+      "attackMs": 2,
+      "holdMs": 10,
+      "decayMs": 50,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_open_panel",
+   "group": "UI",
+   "usedFor": "Panel or sheet slides in",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 2600,
+      "attackMs": 20,
+      "holdMs": 40,
+      "decayMs": 140,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1400
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 300,
+      "freqEnd": 420,
+      "attackMs": 5,
+      "holdMs": 20,
+      "decayMs": 90,
+      "gain": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_close_panel",
+   "group": "UI",
+   "usedFor": "Panel or sheet slides out",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 800,
+      "attackMs": 10,
+      "holdMs": 30,
+      "decayMs": 120,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1300
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_scroll_tick",
+   "group": "UI",
+   "usedFor": "Dial or list snaps to a step",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 4200,
+      "freqEnd": 4200,
+      "attackMs": 1,
+      "holdMs": 2,
+      "decayMs": 14,
+      "gain": 0.18,
+      "filter": {
+       "type": "highpass",
+       "freq": 3000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_denied",
+   "group": "UI",
+   "usedFor": "Not enough of something, locked item",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 220,
+      "freqEnd": 180,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.25
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 220,
+      "freqEnd": 170,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.25,
+      "delayMs": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_toast",
+   "group": "UI",
+   "usedFor": "Toast appears",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 660,
+      "freqEnd": 880,
+      "attackMs": 4,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_type",
+   "group": "UI",
+   "usedFor": "Speech bubble text, per 3 letters",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 420,
+      "freqEnd": 440,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 22,
+      "gain": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_badge",
+   "group": "UI",
+   "usedFor": "Red dot or badge appears",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 900,
+      "freqEnd": 1200,
+      "attackMs": 2,
+      "holdMs": 16,
+      "decayMs": 70,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_counter_tick",
+   "group": "UI",
+   "usedFor": "Counter rolling up, per step",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1400,
+      "freqEnd": 1500,
+      "attackMs": 1,
+      "holdMs": 3,
+      "decayMs": 16,
+      "gain": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_counter_end",
+   "group": "UI",
+   "usedFor": "Counter reaches its value",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 1050,
+      "freqEnd": 1400,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 160,
+      "gain": 0.24
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_slider",
+   "group": "UI",
+   "usedFor": "Slider moved",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 1,
+      "holdMs": 3,
+      "decayMs": 18,
+      "gain": 0.12,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ui_confirm",
+   "group": "UI",
+   "usedFor": "Positive confirmation",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 2,
+      "holdMs": 80,
+      "decayMs": 160,
+      "gain": 0.22,
+      "delayMs": 90
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_down",
+   "group": "Press",
+   "usedFor": "Press button pushed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 90,
+      "freqEnd": 60,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.35,
+      "filter": {
+       "type": "lowpass",
+       "freq": 400
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 700,
+      "freqEnd": 700,
+      "attackMs": 1,
+      "holdMs": 20,
+      "decayMs": 80,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_drum_loop",
+   "group": "Press",
+   "usedFor": "Drums rolling, loops",
+   "file": null,
+   "maxInstances": 1,
+   "loop": true,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 500,
+      "freqEnd": 500,
+      "attackMs": 10,
+      "holdMs": 80,
+      "decayMs": 20,
+      "gain": 0.22,
+      "filter": {
+       "type": "bandpass",
+       "freq": 600
+      },
+      "repeat": {
+       "count": 8,
+       "gapMs": 110
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 110,
+      "freqEnd": 120,
+      "attackMs": 5,
+      "holdMs": 60,
+      "decayMs": 20,
+      "gain": 0.12,
+      "repeat": {
+       "count": 8,
+       "gapMs": 110
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_stop_1",
+   "group": "Press",
+   "usedFor": "First drum stops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1200,
+      "freqEnd": 1200,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 60,
+      "gain": 0.4,
+      "filter": {
+       "type": "bandpass",
+       "freq": 900
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 180,
+      "freqEnd": 140,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 60,
+      "gain": 0.22,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_stop_2",
+   "group": "Press",
+   "usedFor": "Second drum stops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1300,
+      "freqEnd": 1300,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 60,
+      "gain": 0.42,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 200,
+      "freqEnd": 150,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 60,
+      "gain": 0.24,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_stop_3",
+   "group": "Press",
+   "usedFor": "Third drum stops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1500,
+      "freqEnd": 1500,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 80,
+      "gain": 0.46,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1100
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 230,
+      "freqEnd": 160,
+      "attackMs": 1,
+      "holdMs": 18,
+      "decayMs": 80,
+      "gain": 0.28,
+      "filter": {
+       "type": "lowpass",
+       "freq": 1000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_anticipation",
+   "group": "Press",
+   "usedFor": "Third drum keeps rolling after a pair",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 300,
+      "freqEnd": 900,
+      "attackMs": 40,
+      "holdMs": 600,
+      "decayMs": 120,
+      "gain": 0.22,
+      "vibrato": {
+       "rateHz": 12,
+       "depthSemitones": 0.6
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1600,
+      "freqEnd": 1600,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 20,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1800
+      },
+      "repeat": {
+       "count": 12,
+       "gapMs": 70
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_anticipation_crumple",
+   "group": "Press",
+   "usedFor": "Two Crumples, third drum rolling",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 200,
+      "freqEnd": 1000,
+      "attackMs": 60,
+      "holdMs": 1000,
+      "decayMs": 160,
+      "gain": 0.24,
+      "vibrato": {
+       "rateHz": 9,
+       "depthSemitones": 1
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 80,
+      "freqEnd": 110,
+      "attackMs": 40,
+      "holdMs": 900,
+      "decayMs": 120,
+      "gain": 0.1,
+      "filter": {
+       "type": "lowpass",
+       "freq": 300
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_small",
+   "group": "Press",
+   "usedFor": "Small mixed result",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1250,
+      "freqEnd": 1450,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 60,
+      "gain": 0.22
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1650,
+      "freqEnd": 1650,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 70,
+      "gain": 0.16,
+      "delayMs": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_auto_on",
+   "group": "Press",
+   "usedFor": "Auto Press starts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 330,
+      "freqEnd": 660,
+      "attackMs": 10,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22
+     },
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 5,
+      "holdMs": 30,
+      "decayMs": 60,
+      "gain": 0.14,
+      "filter": {
+       "type": "bandpass",
+       "freq": 900
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_auto_off",
+   "group": "Press",
+   "usedFor": "Auto Press stops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 660,
+      "freqEnd": 330,
+      "attackMs": 5,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_pressure_up",
+   "group": "Press",
+   "usedFor": "Pressure dial up, pitch rises per step",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2000,
+      "freqEnd": 2000,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 30,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2200
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 520,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 60,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_pressure_down",
+   "group": "Press",
+   "usedFor": "Pressure dial down",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1600,
+      "freqEnd": 1600,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 30,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1600
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 420,
+      "freqEnd": 340,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 60,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_press_empty",
+   "group": "Press",
+   "usedFor": "Button pushed with no Ink",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 500,
+      "freqEnd": 500,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 400
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 180,
+      "freqEnd": 120,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 120,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ink_drop",
+   "group": "Ink",
+   "usedFor": "A drop falls into the bottle",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 900,
+      "freqEnd": 1500,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 70,
+      "gain": 0.28
+     },
+     {
+      "wave": "sine",
+      "freqStart": 500,
+      "freqEnd": 320,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 90,
+      "gain": 0.16,
+      "delayMs": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ink_gain",
+   "group": "Ink",
+   "usedFor": "Ink reward arrives",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 700,
+      "freqEnd": 1300,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 70,
+      "gain": 0.24,
+      "repeat": {
+       "count": 5,
+       "gapMs": 60
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ink_full",
+   "group": "Ink",
+   "usedFor": "Bottle becomes full",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 520,
+      "freqEnd": 780,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 160,
+      "gain": 0.22
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1040,
+      "freqEnd": 1040,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 220,
+      "gain": 0.16,
+      "delayMs": 120
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ink_shake",
+   "group": "Ink",
+   "usedFor": "Shaking the bottle, loops",
+   "file": null,
+   "maxInstances": 1,
+   "loop": true,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 8,
+      "holdMs": 40,
+      "decayMs": 50,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 800
+      },
+      "repeat": {
+       "count": 6,
+       "gapMs": 90
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 400,
+      "freqEnd": 700,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 40,
+      "gain": 0.12,
+      "repeat": {
+       "count": 6,
+       "gapMs": 90
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_win_small",
+   "group": "Win",
+   "usedFor": "Win tier small",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 100,
+      "gain": 0.24
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 140,
+      "gain": 0.22,
+      "delayMs": 80
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_win_medium",
+   "group": "Win",
+   "usedFor": "Win tier medium",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 100,
+      "gain": 0.25
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 100,
+      "gain": 0.25,
+      "delayMs": 90
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 2,
+      "holdMs": 80,
+      "decayMs": 220,
+      "gain": 0.26,
+      "delayMs": 180
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_win_big",
+   "group": "Win",
+   "usedFor": "Win tier big",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.16,
+      "delayMs": 100,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.16,
+      "delayMs": 200,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 3,
+      "holdMs": 180,
+      "decayMs": 380,
+      "gain": 0.2,
+      "delayMs": 300,
+      "filter": {
+       "type": "lowpass",
+       "freq": 4000
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 6000,
+      "freqEnd": 6000,
+      "attackMs": 5,
+      "holdMs": 100,
+      "decayMs": 500,
+      "gain": 0.12,
+      "delayMs": 300,
+      "filter": {
+       "type": "highpass",
+       "freq": 5000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_win_epic",
+   "group": "Win",
+   "usedFor": "Win tier epic",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 392,
+      "freqEnd": 392,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 100,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2800
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 100,
+      "gain": 0.16,
+      "delayMs": 130,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2800
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 100,
+      "gain": 0.16,
+      "delayMs": 260,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2800
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 100,
+      "gain": 0.17,
+      "delayMs": 390,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 4,
+      "holdMs": 380,
+      "decayMs": 800,
+      "gain": 0.22,
+      "delayMs": 520,
+      "filter": {
+       "type": "lowpass",
+       "freq": 4200
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 262,
+      "freqEnd": 523,
+      "attackMs": 5,
+      "holdMs": 400,
+      "decayMs": 500,
+      "gain": 0.18,
+      "delayMs": 520
+     },
+     {
+      "wave": "noise",
+      "freqStart": 7000,
+      "freqEnd": 7000,
+      "attackMs": 5,
+      "holdMs": 200,
+      "decayMs": 900,
+      "gain": 0.14,
+      "delayMs": 520,
+      "filter": {
+       "type": "highpass",
+       "freq": 5000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_foil_fountain",
+   "group": "Win",
+   "usedFor": "Foil pieces flying, loops",
+   "file": null,
+   "maxInstances": 1,
+   "loop": true,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 2100,
+      "freqEnd": 2600,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 30,
+      "gain": 0.1,
+      "repeat": {
+       "count": 10,
+       "gapMs": 45
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 7000,
+      "freqEnd": 7000,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 20,
+      "gain": 0.08,
+      "filter": {
+       "type": "highpass",
+       "freq": 6000
+      },
+      "repeat": {
+       "count": 10,
+       "gapMs": 45
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_foil_land",
+   "group": "Win",
+   "usedFor": "One Foil piece reaches the counter",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1700,
+      "freqEnd": 2100,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 36,
+      "gain": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_confetti_pop",
+   "group": "Win",
+   "usedFor": "Confetti burst",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1800,
+      "freqEnd": 1800,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 160,
+      "gain": 0.34,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1500
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 6000,
+      "freqEnd": 6000,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 240,
+      "gain": 0.14,
+      "filter": {
+       "type": "highpass",
+       "freq": 5000
+      },
+      "delayMs": 20
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_triple_dot",
+   "group": "Win",
+   "usedFor": "Three Foil Dots",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 1,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.22,
+      "repeat": {
+       "count": 3,
+       "gapMs": 70
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_triple_leaf",
+   "group": "Win",
+   "usedFor": "Three Foil Leaves",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 1047,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 110,
+      "gain": 0.22,
+      "repeat": {
+       "count": 3,
+       "gapMs": 80
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 5000,
+      "freqEnd": 5000,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 160,
+      "gain": 0.08,
+      "filter": {
+       "type": "highpass",
+       "freq": 4000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_triple_sun",
+   "group": "Win",
+   "usedFor": "Three Foil Suns",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 1047,
+      "attackMs": 5,
+      "holdMs": 160,
+      "decayMs": 240,
+      "gain": 0.26
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1568,
+      "freqEnd": 1568,
+      "attackMs": 5,
+      "holdMs": 120,
+      "decayMs": 360,
+      "gain": 0.16,
+      "delayMs": 160
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_tab_out",
+   "group": "Build",
+   "usedFor": "Pull-tab slides out",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1400,
+      "freqEnd": 2200,
+      "attackMs": 4,
+      "holdMs": 30,
+      "decayMs": 70,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1700
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_pull_loop",
+   "group": "Build",
+   "usedFor": "Tab being pulled, pitch follows position",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 800,
+      "freqEnd": 1600,
+      "attackMs": 10,
+      "holdMs": 60,
+      "decayMs": 20,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1200
+      },
+      "repeat": {
+       "count": 4,
+       "gapMs": 80
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 180,
+      "freqEnd": 320,
+      "attackMs": 10,
+      "holdMs": 60,
+      "decayMs": 20,
+      "gain": 0.1,
+      "repeat": {
+       "count": 4,
+       "gapMs": 80
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_gold_zone",
+   "group": "Build",
+   "usedFor": "Finger enters the gold zone",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1318,
+      "freqEnd": 1318,
+      "attackMs": 1,
+      "holdMs": 20,
+      "decayMs": 80,
+      "gain": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_pop",
+   "group": "Build",
+   "usedFor": "Pop-up springs up",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 160,
+      "freqEnd": 640,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 140,
+      "gain": 0.34
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1200,
+      "freqEnd": 1200,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 90,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_crisp",
+   "group": "Build",
+   "usedFor": "Crisp pull",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 196,
+      "freqEnd": 880,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 150,
+      "gain": 0.34
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1760,
+      "freqEnd": 1760,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 240,
+      "gain": 0.2,
+      "delayMs": 80
+     },
+     {
+      "wave": "noise",
+      "freqStart": 5000,
+      "freqEnd": 5000,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 120,
+      "gain": 0.14,
+      "filter": {
+       "type": "highpass",
+       "freq": 4000
+      },
+      "delayMs": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_level_1",
+   "group": "Build",
+   "usedFor": "Crease level done",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2200,
+      "freqEnd": 2200,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 90,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2000
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 392,
+      "freqEnd": 392,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 110,
+      "gain": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_level_2",
+   "group": "Build",
+   "usedFor": "Cut level done",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 2,
+      "holdMs": 12,
+      "decayMs": 60,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 3000
+      },
+      "repeat": {
+       "count": 2,
+       "gapMs": 90
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 494,
+      "freqEnd": 494,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 120,
+      "gain": 0.18,
+      "delayMs": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_level_3",
+   "group": "Build",
+   "usedFor": "Pop level done",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 294,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 160,
+      "gain": 0.28
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 200,
+      "gain": 0.2,
+      "delayMs": 110
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_level_4",
+   "group": "Build",
+   "usedFor": "Gild level done",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 120,
+      "gain": 0.24
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 740,
+      "freqEnd": 740,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 120,
+      "gain": 0.24,
+      "delayMs": 100
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 120,
+      "gain": 0.24,
+      "delayMs": 200
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1760,
+      "freqEnd": 1760,
+      "attackMs": 4,
+      "holdMs": 120,
+      "decayMs": 500,
+      "gain": 0.2,
+      "delayMs": 300
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_star",
+   "group": "Build",
+   "usedFor": "Star flies to the counter",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1047,
+      "freqEnd": 2093,
+      "attackMs": 4,
+      "holdMs": 50,
+      "decayMs": 160,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_build_smooth",
+   "group": "Build",
+   "usedFor": "Flopped pop-up smoothed out",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 900,
+      "attackMs": 10,
+      "holdMs": 120,
+      "decayMs": 160,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1600
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 300,
+      "freqEnd": 520,
+      "attackMs": 10,
+      "holdMs": 80,
+      "decayMs": 140,
+      "gain": 0.18,
+      "delayMs": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_page_grand_pop",
+   "group": "Page",
+   "usedFor": "Grand Pop: the page folds and springs up",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 600,
+      "freqEnd": 200,
+      "attackMs": 10,
+      "holdMs": 160,
+      "decayMs": 120,
+      "gain": 0.3,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 130,
+      "freqEnd": 780,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 260,
+      "gain": 0.36,
+      "delayMs": 420
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1500,
+      "freqEnd": 1500,
+      "attackMs": 1,
+      "holdMs": 30,
+      "decayMs": 300,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1300
+      },
+      "delayMs": 420
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1568,
+      "freqEnd": 1568,
+      "attackMs": 4,
+      "holdMs": 160,
+      "decayMs": 700,
+      "gain": 0.18,
+      "delayMs": 560
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_page_turn",
+   "group": "Page",
+   "usedFor": "Page turn with curl",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 700,
+      "freqEnd": 2600,
+      "attackMs": 40,
+      "holdMs": 380,
+      "decayMs": 220,
+      "gain": 0.34,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_page_unlock",
+   "group": "Page",
+   "usedFor": "New page opens",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 440,
+      "attackMs": 4,
+      "holdMs": 80,
+      "decayMs": 140,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 554,
+      "freqEnd": 554,
+      "attackMs": 4,
+      "holdMs": 80,
+      "decayMs": 140,
+      "gain": 0.22,
+      "delayMs": 120
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 4,
+      "holdMs": 80,
+      "decayMs": 140,
+      "gain": 0.22,
+      "delayMs": 240
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 4,
+      "holdMs": 160,
+      "decayMs": 420,
+      "gain": 0.24,
+      "delayMs": 360
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_page_chapter",
+   "group": "Page",
+   "usedFor": "Chapter finale fanfare",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 349,
+      "freqEnd": 349,
+      "attackMs": 4,
+      "holdMs": 160,
+      "decayMs": 120,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2600
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 440,
+      "freqEnd": 440,
+      "attackMs": 4,
+      "holdMs": 160,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 200,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2600
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 4,
+      "holdMs": 160,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 400,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2600
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 698,
+      "freqEnd": 698,
+      "attackMs": 5,
+      "holdMs": 480,
+      "decayMs": 900,
+      "gain": 0.22,
+      "delayMs": 600,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3600
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 175,
+      "freqEnd": 349,
+      "attackMs": 6,
+      "holdMs": 500,
+      "decayMs": 600,
+      "gain": 0.2,
+      "delayMs": 600
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_page_scene_next",
+   "group": "Page",
+   "usedFor": "Next storyboard frame",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1000,
+      "freqEnd": 1900,
+      "attackMs": 12,
+      "holdMs": 70,
+      "decayMs": 110,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1400
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_start",
+   "group": "Prank",
+   "usedFor": "Prank begins",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 392,
+      "freqEnd": 587,
+      "attackMs": 3,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.24
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2400,
+      "freqEnd": 2400,
+      "attackMs": 4,
+      "holdMs": 40,
+      "decayMs": 110,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2200
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_doodle",
+   "group": "Prank",
+   "usedFor": "Doodle chosen",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 40,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2800
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 700,
+      "freqEnd": 900,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 50,
+      "gain": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_fly",
+   "group": "Prank",
+   "usedFor": "Plane loops over the page",
+   "file": null,
+   "maxInstances": 1,
+   "loop": true,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 900,
+      "freqEnd": 1500,
+      "attackMs": 60,
+      "holdMs": 700,
+      "decayMs": 240,
+      "gain": 0.18,
+      "vibrato": {
+       "rateHz": 6,
+       "depthSemitones": 1.2
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2200,
+      "freqEnd": 3200,
+      "attackMs": 60,
+      "holdMs": 700,
+      "decayMs": 240,
+      "gain": 0.1,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2600
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_flop",
+   "group": "Prank",
+   "usedFor": "Pop-up folds down with a wheeze",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sawtooth",
+      "freqStart": 420,
+      "freqEnd": 110,
+      "attackMs": 20,
+      "holdMs": 320,
+      "decayMs": 220,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 1200
+      },
+      "vibrato": {
+       "rateHz": 14,
+       "depthSemitones": 0.5
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 500,
+      "freqEnd": 500,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 180,
+      "gain": 0.34,
+      "filter": {
+       "type": "lowpass",
+       "freq": 700
+      },
+      "delayMs": 460
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_sticker",
+   "group": "Prank",
+   "usedFor": "Doodle lands",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 480,
+      "freqEnd": 900,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 60,
+      "gain": 0.26
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 2600,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 40,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2400
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_block",
+   "group": "Prank",
+   "usedFor": "Plane bounces off a Paperweight",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1865,
+      "freqEnd": 1865,
+      "attackMs": 1,
+      "holdMs": 20,
+      "decayMs": 520,
+      "gain": 0.26
+     },
+     {
+      "wave": "sine",
+      "freqStart": 2793,
+      "freqEnd": 2793,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 380,
+      "gain": 0.14
+     },
+     {
+      "wave": "noise",
+      "freqStart": 5000,
+      "freqEnd": 5000,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 60,
+      "gain": 0.16,
+      "filter": {
+       "type": "highpass",
+       "freq": 4000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_prank_giggle",
+   "group": "Prank",
+   "usedFor": "Rival reacts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 600,
+      "freqEnd": 760,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 40,
+      "gain": 0.18,
+      "repeat": {
+       "count": 4,
+       "gapMs": 85
+      },
+      "vibrato": {
+       "rateHz": 10,
+       "depthSemitones": 0.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_weight_gain",
+   "group": "Defense",
+   "usedFor": "Paperweight gained",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1245,
+      "freqEnd": 1245,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 360,
+      "gain": 0.22
+     },
+     {
+      "wave": "sine",
+      "freqStart": 830,
+      "freqEnd": 830,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 300,
+      "gain": 0.18,
+      "delayMs": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_weight_lost",
+   "group": "Defense",
+   "usedFor": "Paperweight used up",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1245,
+      "freqEnd": 820,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 320,
+      "gain": 0.2
+     },
+     {
+      "wave": "noise",
+      "freqStart": 400,
+      "freqEnd": 400,
+      "attackMs": 4,
+      "holdMs": 50,
+      "decayMs": 160,
+      "gain": 0.18,
+      "filter": {
+       "type": "lowpass",
+       "freq": 600
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_start",
+   "group": "Caper",
+   "usedFor": "Room goes dark, lamp on",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 196,
+      "freqEnd": 147,
+      "attackMs": 30,
+      "holdMs": 240,
+      "decayMs": 260,
+      "gain": 0.22
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1200,
+      "freqEnd": 1200,
+      "attackMs": 2,
+      "holdMs": 10,
+      "decayMs": 40,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1000
+      },
+      "delayMs": 260
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_cover",
+   "group": "Caper",
+   "usedFor": "Cover chosen",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1200,
+      "freqEnd": 2000,
+      "attackMs": 8,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_lift",
+   "group": "Caper",
+   "usedFor": "Flap lifts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1500,
+      "freqEnd": 2600,
+      "attackMs": 6,
+      "holdMs": 40,
+      "decayMs": 80,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2000
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 330,
+      "freqEnd": 440,
+      "attackMs": 4,
+      "holdMs": 30,
+      "decayMs": 60,
+      "gain": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_foil",
+   "group": "Caper",
+   "usedFor": "Foil behind the flap",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1318,
+      "freqEnd": 1568,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 110,
+      "gain": 0.22
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1976,
+      "freqEnd": 1976,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 130,
+      "gain": 0.14,
+      "delayMs": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_lode",
+   "group": "Caper",
+   "usedFor": "Mother Lode found",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.24
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 831,
+      "freqEnd": 831,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.24,
+      "delayMs": 80
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.24,
+      "delayMs": 160
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1319,
+      "freqEnd": 1319,
+      "attackMs": 3,
+      "holdMs": 160,
+      "decayMs": 480,
+      "gain": 0.26,
+      "delayMs": 240
+     },
+     {
+      "wave": "noise",
+      "freqStart": 7000,
+      "freqEnd": 7000,
+      "attackMs": 4,
+      "holdMs": 80,
+      "decayMs": 500,
+      "gain": 0.1,
+      "filter": {
+       "type": "highpass",
+       "freq": 6000
+      },
+      "delayMs": 240
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_creak",
+   "group": "Caper",
+   "usedFor": "Creaky flap",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sawtooth",
+      "freqStart": 190,
+      "freqEnd": 260,
+      "attackMs": 20,
+      "holdMs": 180,
+      "decayMs": 90,
+      "gain": 0.18,
+      "filter": {
+       "type": "bandpass",
+       "freq": 900
+      },
+      "vibrato": {
+       "rateHz": 18,
+       "depthSemitones": 0.7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_snore",
+   "group": "Caper",
+   "usedFor": "Cat snores, loops",
+   "file": null,
+   "maxInstances": 1,
+   "loop": true,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 220,
+      "freqEnd": 320,
+      "attackMs": 160,
+      "holdMs": 340,
+      "decayMs": 360,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 500
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_wake",
+   "group": "Caper",
+   "usedFor": "Cat wakes",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sawtooth",
+      "freqStart": 420,
+      "freqEnd": 760,
+      "attackMs": 30,
+      "holdMs": 160,
+      "decayMs": 180,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 2400
+      },
+      "vibrato": {
+       "rateHz": 7,
+       "depthSemitones": 0.8
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 160,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 900
+      },
+      "delayMs": 340
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_caper_tiptoe",
+   "group": "Caper",
+   "usedFor": "Tiptoe Out",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 440,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 50,
+      "gain": 0.18
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 494,
+      "freqEnd": 494,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 50,
+      "gain": 0.18,
+      "delayMs": 120
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 554,
+      "freqEnd": 554,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 50,
+      "gain": 0.18,
+      "delayMs": 240
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 1,
+      "holdMs": 40,
+      "decayMs": 160,
+      "gain": 0.2,
+      "delayMs": 360
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_news_unfold",
+   "group": "News",
+   "usedFor": "Margin News unfolds",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1100,
+      "freqEnd": 2400,
+      "attackMs": 10,
+      "holdMs": 130,
+      "decayMs": 160,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1700
+      },
+      "repeat": {
+       "count": 2,
+       "gapMs": 170
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_add",
+   "group": "Foldling",
+   "usedFor": "One Fold added",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 2600,
+      "attackMs": 2,
+      "holdMs": 12,
+      "decayMs": 50,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2400
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 70,
+      "gain": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_complete",
+   "group": "Foldling",
+   "usedFor": "Foldling comes alive",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 80,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 740,
+      "freqEnd": 740,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 80,
+      "gain": 0.22,
+      "delayMs": 80
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 260,
+      "gain": 0.24,
+      "delayMs": 160
+     },
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 4,
+      "holdMs": 40,
+      "decayMs": 120,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2800
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_crane",
+   "group": "Foldling",
+   "usedFor": "Crane flies",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 10,
+      "holdMs": 60,
+      "decayMs": 70,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1000
+      },
+      "repeat": {
+       "count": 4,
+       "gapMs": 150
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1175,
+      "freqEnd": 1397,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 120,
+      "gain": 0.14,
+      "delayMs": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_frog",
+   "group": "Foldling",
+   "usedFor": "Frog hops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 180,
+      "freqEnd": 360,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 70,
+      "gain": 0.28,
+      "repeat": {
+       "count": 3,
+       "gapMs": 220
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_boat",
+   "group": "Foldling",
+   "usedFor": "Boat sails",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 500,
+      "freqEnd": 900,
+      "attackMs": 80,
+      "holdMs": 300,
+      "decayMs": 260,
+      "gain": 0.2,
+      "filter": {
+       "type": "lowpass",
+       "freq": 1000
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 294,
+      "freqEnd": 294,
+      "attackMs": 10,
+      "holdMs": 200,
+      "decayMs": 260,
+      "gain": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fold_dragon",
+   "group": "Foldling",
+   "usedFor": "Dragon roars, politely",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sawtooth",
+      "freqStart": 110,
+      "freqEnd": 220,
+      "attackMs": 60,
+      "holdMs": 380,
+      "decayMs": 320,
+      "gain": 0.2,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      },
+      "vibrato": {
+       "rateHz": 8,
+       "depthSemitones": 0.8
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 700,
+      "freqEnd": 700,
+      "attackMs": 60,
+      "holdMs": 380,
+      "decayMs": 320,
+      "gain": 0.18,
+      "filter": {
+       "type": "bandpass",
+       "freq": 700
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_topsy_flip",
+   "group": "Topsy",
+   "usedFor": "The Atlas turns over",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 220,
+      "freqEnd": 880,
+      "attackMs": 30,
+      "holdMs": 500,
+      "decayMs": 160,
+      "gain": 0.24,
+      "vibrato": {
+       "rateHz": 5,
+       "depthSemitones": 1
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 400,
+      "freqEnd": 2000,
+      "attackMs": 30,
+      "holdMs": 600,
+      "decayMs": 200,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1100
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_topsy_land",
+   "group": "Topsy",
+   "usedFor": "Upside-down world lands",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 70,
+      "freqEnd": 50,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 260,
+      "gain": 0.34,
+      "filter": {
+       "type": "lowpass",
+       "freq": 300
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 500,
+      "freqEnd": 500,
+      "attackMs": 1,
+      "holdMs": 30,
+      "decayMs": 220,
+      "gain": 0.28,
+      "filter": {
+       "type": "lowpass",
+       "freq": 700
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_topsy_press",
+   "group": "Topsy",
+   "usedFor": "Free press",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 660,
+      "freqEnd": 440,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 90,
+      "gain": 0.22
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1400,
+      "freqEnd": 1400,
+      "attackMs": 2,
+      "holdMs": 16,
+      "decayMs": 60,
+      "gain": 0.2,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1300
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_topsy_return",
+   "group": "Topsy",
+   "usedFor": "The world turns back",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 880,
+      "freqEnd": 220,
+      "attackMs": 30,
+      "holdMs": 460,
+      "decayMs": 180,
+      "gain": 0.24,
+      "vibrato": {
+       "rateHz": 5,
+       "depthSemitones": 1
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2000,
+      "freqEnd": 400,
+      "attackMs": 30,
+      "holdMs": 500,
+      "decayMs": 200,
+      "gain": 0.22,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1100
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_crumple_grumble",
+   "group": "Topsy",
+   "usedFor": "Crumple speaks",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sawtooth",
+      "freqStart": 170,
+      "freqEnd": 140,
+      "attackMs": 6,
+      "holdMs": 50,
+      "decayMs": 40,
+      "gain": 0.14,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      },
+      "repeat": {
+       "count": 3,
+       "gapMs": 90
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_parcel_shake",
+   "group": "Parcel",
+   "usedFor": "Parcel wobbles before opening",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 700,
+      "freqEnd": 700,
+      "attackMs": 6,
+      "holdMs": 40,
+      "decayMs": 50,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 700
+      },
+      "repeat": {
+       "count": 4,
+       "gapMs": 110
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_parcel_open",
+   "group": "Parcel",
+   "usedFor": "Lid lifts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 2800,
+      "attackMs": 6,
+      "holdMs": 90,
+      "decayMs": 130,
+      "gain": 0.32,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1700
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 262,
+      "freqEnd": 523,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 140,
+      "gain": 0.2,
+      "delayMs": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_stamp_reveal",
+   "group": "Parcel",
+   "usedFor": "Stamp turns over",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2400,
+      "freqEnd": 2400,
+      "attackMs": 2,
+      "holdMs": 18,
+      "decayMs": 60,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2400
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_stamp_new",
+   "group": "Parcel",
+   "usedFor": "New Stamp",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1319,
+      "freqEnd": 1319,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 120,
+      "gain": 0.2
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1760,
+      "freqEnd": 1760,
+      "attackMs": 2,
+      "holdMs": 40,
+      "decayMs": 240,
+      "gain": 0.2,
+      "delayMs": 80
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_stamp_rare",
+   "group": "Parcel",
+   "usedFor": "4 or 5 star Stamp",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 100,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 100,
+      "gain": 0.22,
+      "delayMs": 90
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1175,
+      "freqEnd": 1175,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 100,
+      "gain": 0.22,
+      "delayMs": 180
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1568,
+      "freqEnd": 1568,
+      "attackMs": 4,
+      "holdMs": 200,
+      "decayMs": 600,
+      "gain": 0.24,
+      "delayMs": 270
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_stamp_duplicate",
+   "group": "Parcel",
+   "usedFor": "Duplicate becomes Scraps",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3400,
+      "freqEnd": 3400,
+      "attackMs": 2,
+      "holdMs": 14,
+      "decayMs": 50,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 3200
+      },
+      "repeat": {
+       "count": 3,
+       "gapMs": 60
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_stamp_place",
+   "group": "Album",
+   "usedFor": "Stamp pressed into the album",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 70,
+      "gain": 0.32,
+      "filter": {
+       "type": "lowpass",
+       "freq": 1200
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 330,
+      "freqEnd": 330,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 70,
+      "gain": 0.16
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_set_complete",
+   "group": "Album",
+   "usedFor": "Set completed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22,
+      "delayMs": 90
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22,
+      "delayMs": 180
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 90,
+      "gain": 0.22,
+      "delayMs": 270
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1319,
+      "freqEnd": 1319,
+      "attackMs": 4,
+      "holdMs": 240,
+      "decayMs": 600,
+      "gain": 0.24,
+      "delayMs": 360
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_album_complete",
+   "group": "Album",
+   "usedFor": "Album completed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 4,
+      "holdMs": 120,
+      "decayMs": 120,
+      "gain": 0.16,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 4,
+      "holdMs": 120,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 160,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 4,
+      "holdMs": 120,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 320,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3200
+      }
+     },
+     {
+      "wave": "square",
+      "freqStart": 1319,
+      "freqEnd": 1319,
+      "attackMs": 5,
+      "holdMs": 500,
+      "decayMs": 1100,
+      "gain": 0.2,
+      "delayMs": 480,
+      "filter": {
+       "type": "lowpass",
+       "freq": 4200
+      }
+     },
+     {
+      "wave": "noise",
+      "freqStart": 7000,
+      "freqEnd": 7000,
+      "attackMs": 5,
+      "holdMs": 300,
+      "decayMs": 1000,
+      "gain": 0.12,
+      "filter": {
+       "type": "highpass",
+       "freq": 6000
+      },
+      "delayMs": 480
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_scrap_spend",
+   "group": "Album",
+   "usedFor": "Scraps spent",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 1200,
+      "attackMs": 4,
+      "holdMs": 50,
+      "decayMs": 90,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2200
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 3,
+      "holdMs": 40,
+      "decayMs": 120,
+      "gain": 0.16,
+      "delayMs": 80
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_swap_done",
+   "group": "Album",
+   "usedFor": "Swap completed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1600,
+      "freqEnd": 1600,
+      "attackMs": 4,
+      "holdMs": 40,
+      "decayMs": 70,
+      "gain": 0.22,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1600
+      },
+      "repeat": {
+       "count": 2,
+       "gapMs": 120
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 50,
+      "decayMs": 140,
+      "gain": 0.18,
+      "delayMs": 220
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_wake",
+   "group": "Companion",
+   "usedFor": "Companion wakes up",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 392,
+      "freqEnd": 784,
+      "attackMs": 8,
+      "holdMs": 80,
+      "decayMs": 140,
+      "gain": 0.24
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1175,
+      "freqEnd": 1175,
+      "attackMs": 3,
+      "holdMs": 30,
+      "decayMs": 160,
+      "gain": 0.14,
+      "delayMs": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_munch",
+   "group": "Companion",
+   "usedFor": "Companion eats",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1300,
+      "freqEnd": 1300,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 34,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1200
+      },
+      "repeat": {
+       "count": 4,
+       "gapMs": 120
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_blot",
+   "group": "Companion",
+   "usedFor": "Blot voice",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 520,
+      "freqEnd": 700,
+      "attackMs": 3,
+      "holdMs": 40,
+      "decayMs": 60,
+      "gain": 0.2,
+      "repeat": {
+       "count": 2,
+       "gapMs": 110
+      },
+      "vibrato": {
+       "rateHz": 12,
+       "depthSemitones": 0.6
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_snip",
+   "group": "Companion",
+   "usedFor": "Snip voice",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 4200,
+      "freqEnd": 4200,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 30,
+      "gain": 0.28,
+      "filter": {
+       "type": "highpass",
+       "freq": 3000
+      },
+      "repeat": {
+       "count": 2,
+       "gapMs": 90
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 466,
+      "freqEnd": 440,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 80,
+      "gain": 0.14,
+      "delayMs": 200
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_marble",
+   "group": "Companion",
+   "usedFor": "Marble voice",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 330,
+      "freqEnd": 294,
+      "attackMs": 8,
+      "holdMs": 120,
+      "decayMs": 180,
+      "gain": 0.2
+     },
+     {
+      "wave": "sine",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 260,
+      "gain": 0.1,
+      "delayMs": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_level",
+   "group": "Companion",
+   "usedFor": "Companion levels up",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 80,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 740,
+      "freqEnd": 740,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 80,
+      "gain": 0.22,
+      "delayMs": 90
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 3,
+      "holdMs": 120,
+      "decayMs": 320,
+      "gain": 0.24,
+      "delayMs": 180
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_companion_yawn",
+   "group": "Companion",
+   "usedFor": "Companion falls asleep",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 520,
+      "freqEnd": 260,
+      "attackMs": 60,
+      "holdMs": 260,
+      "decayMs": 220,
+      "gain": 0.16
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_gift_send",
+   "group": "Social",
+   "usedFor": "Postcard sent",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1600,
+      "freqEnd": 3000,
+      "attackMs": 6,
+      "holdMs": 70,
+      "decayMs": 120,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2200
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 880,
+      "freqEnd": 1175,
+      "attackMs": 4,
+      "holdMs": 40,
+      "decayMs": 100,
+      "gain": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_gift_claim",
+   "group": "Social",
+   "usedFor": "Postcard claimed",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 90,
+      "gain": 0.2
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1319,
+      "freqEnd": 1319,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 140,
+      "gain": 0.18,
+      "delayMs": 70
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_club_point",
+   "group": "Social",
+   "usedFor": "Club goal bar grows",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 494,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 80,
+      "gain": 0.16
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_club_tier",
+   "group": "Social",
+   "usedFor": "Club gift reached",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 3,
+      "holdMs": 70,
+      "decayMs": 100,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 120,
+      "decayMs": 320,
+      "gain": 0.24,
+      "delayMs": 120
+     },
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 900,
+      "attackMs": 5,
+      "holdMs": 120,
+      "decayMs": 300,
+      "gain": 0.12,
+      "filter": {
+       "type": "bandpass",
+       "freq": 900
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_cheer",
+   "group": "Social",
+   "usedFor": "Cheer sent",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 2,
+      "holdMs": 24,
+      "decayMs": 50,
+      "gain": 0.18
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.18,
+      "delayMs": 70
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fortune_fold",
+   "group": "Daily",
+   "usedFor": "Fortune Folder opens or closes once",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1900,
+      "freqEnd": 1900,
+      "attackMs": 2,
+      "holdMs": 16,
+      "decayMs": 56,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1800
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_fortune_reveal",
+   "group": "Daily",
+   "usedFor": "Fortune flap lifts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 988,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 140,
+      "gain": 0.22
+     },
+     {
+      "wave": "sine",
+      "freqStart": 1976,
+      "freqEnd": 1976,
+      "attackMs": 3,
+      "holdMs": 40,
+      "decayMs": 300,
+      "gain": 0.12,
+      "delayMs": 120
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_calendar_tear",
+   "group": "Daily",
+   "usedFor": "Calendar leaf torn off",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 3800,
+      "attackMs": 4,
+      "holdMs": 150,
+      "decayMs": 90,
+      "gain": 0.3,
+      "filter": {
+       "type": "bandpass",
+       "freq": 3000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_errand_tick",
+   "group": "Daily",
+   "usedFor": "Errand completed",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 2800,
+      "freqEnd": 2800,
+      "attackMs": 1,
+      "holdMs": 30,
+      "decayMs": 40,
+      "gain": 0.22,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2600
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 100,
+      "gain": 0.18,
+      "delayMs": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_ribbon_pin",
+   "group": "Daily",
+   "usedFor": "Ribbon pinned",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1800,
+      "freqEnd": 1800,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 50,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1600
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 698,
+      "freqEnd": 1047,
+      "attackMs": 3,
+      "holdMs": 50,
+      "decayMs": 180,
+      "gain": 0.2,
+      "delayMs": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_royalties_collect",
+   "group": "Daily",
+   "usedFor": "Bookmark royalties collected",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1175,
+      "freqEnd": 1568,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 80,
+      "gain": 0.18,
+      "repeat": {
+       "count": 3,
+       "gapMs": 70
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_event_token",
+   "group": "Event",
+   "usedFor": "Event token collected",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1480,
+      "freqEnd": 1760,
+      "attackMs": 1,
+      "holdMs": 12,
+      "decayMs": 60,
+      "gain": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_event_step",
+   "group": "Event",
+   "usedFor": "Milestone reached",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 80,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 3,
+      "holdMs": 90,
+      "decayMs": 260,
+      "gain": 0.24,
+      "delayMs": 90
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_event_start",
+   "group": "Event",
+   "usedFor": "Event card opens",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1300,
+      "freqEnd": 2400,
+      "attackMs": 10,
+      "holdMs": 100,
+      "decayMs": 140,
+      "gain": 0.26,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1700
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 659,
+      "attackMs": 5,
+      "holdMs": 80,
+      "decayMs": 160,
+      "gain": 0.18,
+      "delayMs": 80
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_event_rank_up",
+   "group": "Event",
+   "usedFor": "Rank improved",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 494,
+      "freqEnd": 988,
+      "attackMs": 4,
+      "holdMs": 90,
+      "decayMs": 160,
+      "gain": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_event_final",
+   "group": "Event",
+   "usedFor": "Whole ladder finished",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 3,
+      "holdMs": 70,
+      "decayMs": 90,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 3,
+      "holdMs": 70,
+      "decayMs": 90,
+      "gain": 0.22,
+      "delayMs": 100
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 3,
+      "holdMs": 70,
+      "decayMs": 90,
+      "gain": 0.22,
+      "delayMs": 200
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 1047,
+      "freqEnd": 1047,
+      "attackMs": 4,
+      "holdMs": 260,
+      "decayMs": 600,
+      "gain": 0.26,
+      "delayMs": 300
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_pass_shelf",
+   "group": "Event",
+   "usedFor": "Library shelf opens",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 700,
+      "freqEnd": 700,
+      "attackMs": 10,
+      "holdMs": 90,
+      "decayMs": 120,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 700
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 392,
+      "freqEnd": 523,
+      "attackMs": 4,
+      "holdMs": 60,
+      "decayMs": 160,
+      "gain": 0.18,
+      "delayMs": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_start",
+   "group": "Minigame",
+   "usedFor": "Minigame play starts",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 523,
+      "freqEnd": 523,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 60,
+      "gain": 0.2
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 2,
+      "holdMs": 50,
+      "decayMs": 60,
+      "gain": 0.2,
+      "delayMs": 110
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 784,
+      "freqEnd": 784,
+      "attackMs": 2,
+      "holdMs": 90,
+      "decayMs": 180,
+      "gain": 0.22,
+      "delayMs": 220
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_good",
+   "group": "Minigame",
+   "usedFor": "Good action",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1175,
+      "freqEnd": 1568,
+      "attackMs": 2,
+      "holdMs": 20,
+      "decayMs": 90,
+      "gain": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_miss",
+   "group": "Minigame",
+   "usedFor": "Missed action",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 260,
+      "freqEnd": 200,
+      "attackMs": 3,
+      "holdMs": 70,
+      "decayMs": 120,
+      "gain": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_result",
+   "group": "Minigame",
+   "usedFor": "Result card",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 2,
+      "holdMs": 60,
+      "decayMs": 80,
+      "gain": 0.22
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 3,
+      "holdMs": 140,
+      "decayMs": 320,
+      "gain": 0.24,
+      "delayMs": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_tick",
+   "group": "Minigame",
+   "usedFor": "Last 3 seconds tick",
+   "file": null,
+   "maxInstances": 6,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "square",
+      "freqStart": 880,
+      "freqEnd": 880,
+      "attackMs": 1,
+      "holdMs": 10,
+      "decayMs": 30,
+      "gain": 0.14,
+      "filter": {
+       "type": "lowpass",
+       "freq": 3000
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_bubble",
+   "group": "Minigame",
+   "usedFor": "Bubble pops",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 500,
+      "freqEnd": 1300,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 40,
+      "gain": 0.28
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2600,
+      "freqEnd": 2600,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 20,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2400
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_merge",
+   "group": "Minigame",
+   "usedFor": "Buttons merge, pitch rises with level",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 660,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.24
+     },
+     {
+      "wave": "noise",
+      "freqStart": 2200,
+      "freqEnd": 2200,
+      "attackMs": 1,
+      "holdMs": 8,
+      "decayMs": 40,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2200
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_marble",
+   "group": "Minigame",
+   "usedFor": "Marble hits a paddle",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 1400,
+      "freqEnd": 1200,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 44,
+      "gain": 0.24
+     },
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 1,
+      "holdMs": 4,
+      "decayMs": 20,
+      "gain": 0.12,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2800
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_splash",
+   "group": "Minigame",
+   "usedFor": "Line or fish splash",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 900,
+      "freqEnd": 2200,
+      "attackMs": 4,
+      "holdMs": 40,
+      "decayMs": 180,
+      "gain": 0.28,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1400
+      }
+     },
+     {
+      "wave": "sine",
+      "freqStart": 600,
+      "freqEnd": 900,
+      "attackMs": 2,
+      "holdMs": 14,
+      "decayMs": 80,
+      "gain": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_stack",
+   "group": "Minigame",
+   "usedFor": "Layer lands",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 600,
+      "freqEnd": 600,
+      "attackMs": 1,
+      "holdMs": 20,
+      "decayMs": 90,
+      "gain": 0.34,
+      "filter": {
+       "type": "lowpass",
+       "freq": 900
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 262,
+      "freqEnd": 330,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 90,
+      "gain": 0.16
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_climb",
+   "group": "Minigame",
+   "usedFor": "Leaf step",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 392,
+      "freqEnd": 523,
+      "attackMs": 2,
+      "holdMs": 30,
+      "decayMs": 70,
+      "gain": 0.22
+     },
+     {
+      "wave": "noise",
+      "freqStart": 1800,
+      "freqEnd": 1800,
+      "attackMs": 2,
+      "holdMs": 14,
+      "decayMs": 60,
+      "gain": 0.14,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1600
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_mini_snail",
+   "group": "Minigame",
+   "usedFor": "Snail slides",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 280,
+      "freqEnd": 420,
+      "attackMs": 20,
+      "holdMs": 160,
+      "decayMs": 120,
+      "gain": 0.18,
+      "vibrato": {
+       "rateHz": 5,
+       "depthSemitones": 0.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_shop_open",
+   "group": "Shop",
+   "usedFor": "Shop bell",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 2093,
+      "freqEnd": 2093,
+      "attackMs": 1,
+      "holdMs": 16,
+      "decayMs": 420,
+      "gain": 0.2
+     },
+     {
+      "wave": "sine",
+      "freqStart": 2637,
+      "freqEnd": 2637,
+      "attackMs": 1,
+      "holdMs": 14,
+      "decayMs": 360,
+      "gain": 0.14,
+      "delayMs": 80
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_shop_buy",
+   "group": "Shop",
+   "usedFor": "TEST MODE purchase delivered",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 1500,
+      "freqEnd": 1500,
+      "attackMs": 3,
+      "holdMs": 40,
+      "decayMs": 80,
+      "gain": 0.24,
+      "filter": {
+       "type": "bandpass",
+       "freq": 1500
+      }
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 659,
+      "freqEnd": 659,
+      "attackMs": 3,
+      "holdMs": 60,
+      "decayMs": 100,
+      "gain": 0.22,
+      "delayMs": 80
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 988,
+      "freqEnd": 988,
+      "attackMs": 4,
+      "holdMs": 120,
+      "decayMs": 320,
+      "gain": 0.22,
+      "delayMs": 180
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_tutorial_bubble",
+   "group": "Tutorial",
+   "usedFor": "Speech bubble opens",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 1,
+    "layers": [
+     {
+      "wave": "sine",
+      "freqStart": 560,
+      "freqEnd": 760,
+      "attackMs": 3,
+      "holdMs": 24,
+      "decayMs": 80,
+      "gain": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_tutorial_point",
+   "group": "Tutorial",
+   "usedFor": "Pointing hand taps",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "noise",
+      "freqStart": 3000,
+      "freqEnd": 3000,
+      "attackMs": 1,
+      "holdMs": 6,
+      "decayMs": 30,
+      "gain": 0.16,
+      "filter": {
+       "type": "bandpass",
+       "freq": 2800
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sfx_save_restored",
+   "group": "System",
+   "usedFor": "Save recovered notice",
+   "file": null,
+   "maxInstances": 3,
+   "loop": false,
+   "recipe": {
+    "masterGain": 0.8,
+    "pitchJitterSemitones": 0,
+    "layers": [
+     {
+      "wave": "triangle",
+      "freqStart": 440,
+      "freqEnd": 440,
+      "attackMs": 4,
+      "holdMs": 80,
+      "decayMs": 120,
+      "gain": 0.18
+     },
+     {
+      "wave": "triangle",
+      "freqStart": 587,
+      "freqEnd": 587,
+      "attackMs": 4,
+      "holdMs": 100,
+      "decayMs": 240,
+      "gain": 0.18,
+      "delayMs": 140
+     }
+    ]
+   }
+  }
+ ],
+ "music": [
+  {
+   "id": "sunny_stroll",
+   "file": null,
+   "bpm": 104,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 36.9,
+   "instrumentation": [
+    "ukulele strum",
+    "whistling",
+    "soft kick",
+    "shaker"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "whistle",
+     "brush"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.63
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, sky, kindness, morning walk. ukulele strum, whistling, soft kick, shaker. 104 BPM, C major, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "harbor_shanty",
+   "file": null,
+   "bpm": 96,
+   "meter": "6/8",
+   "key": "D",
+   "scale": "mixolydian",
+   "loopBars": 16,
+   "loopSeconds": 30,
+   "instrumentation": [
+    "concertina",
+    "hand drum",
+    "fiddle pizzicato",
+    "wooden knocks"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "bVII",
+     "IV",
+     "I"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "reed",
+     "drum_hand",
+     "pluck_dark"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.57
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, rolling sea song without words. concertina, hand drum, fiddle pizzicato, wooden knocks. 96 BPM, D mixolydian, 6/8. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "market_bustle",
+   "file": null,
+   "bpm": 116,
+   "meter": "4/4",
+   "key": "A",
+   "scale": "dorian",
+   "loopBars": 16,
+   "loopSeconds": 33.1,
+   "instrumentation": [
+    "plucked lute",
+    "frame drum",
+    "finger cymbals",
+    "clarinet"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "IV",
+     "i",
+     "VII"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_dark",
+     "drum_hand",
+     "reed"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.7
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, busy friendly market. plucked lute, frame drum, finger cymbals, clarinet. 116 BPM, A dorian, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "jungle_groove",
+   "file": null,
+   "bpm": 108,
+   "meter": "4/4",
+   "key": "G",
+   "scale": "mixolydian",
+   "loopBars": 16,
+   "loopSeconds": 35.6,
+   "instrumentation": [
+    "marimba",
+    "log drum",
+    "shaker",
+    "bird-like flute"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "bVII",
+     "I",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "marimba",
+     "log_drum",
+     "flute"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.65
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, lush and bouncy. marimba, log drum, shaker, bird-like flute. 108 BPM, G mixolydian, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "desert_caravan",
+   "file": null,
+   "bpm": 88,
+   "meter": "4/4",
+   "key": "E",
+   "scale": "phrygian dominant",
+   "loopBars": 16,
+   "loopSeconds": 43.6,
+   "instrumentation": [
+    "low plucked strings",
+    "soft frame drum",
+    "breathy flute"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "bII",
+     "I",
+     "bvii"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_dark",
+     "drum_hand",
+     "flute"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.52
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, slow walking sway. low plucked strings, soft frame drum, breathy flute. 88 BPM, E phrygian dominant, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "mountain_echo",
+   "file": null,
+   "bpm": 76,
+   "meter": "3/4",
+   "key": "F",
+   "scale": "lydian",
+   "loopBars": 16,
+   "loopSeconds": 37.9,
+   "instrumentation": [
+    "wood flute",
+    "distant horn",
+    "harp"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "II",
+     "I",
+     "V"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "flute",
+     "horn",
+     "harp"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.45
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, wide and clear. wood flute, distant horn, harp. 76 BPM, F lydian, 3/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "frost_chimes",
+   "file": null,
+   "bpm": 84,
+   "meter": "4/4",
+   "key": "B",
+   "scale": "minor",
+   "loopBars": 16,
+   "loopSeconds": 45.7,
+   "instrumentation": [
+    "celesta",
+    "soft strings",
+    "bowed glass shimmer"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "VI",
+     "III",
+     "VII"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "bell",
+     "pad_soft",
+     "glass"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, quiet sparkle. celesta, soft strings, bowed glass shimmer. 84 BPM, B minor, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "deep_blue",
+   "file": null,
+   "bpm": 70,
+   "meter": "4/4",
+   "key": "Eb",
+   "scale": "lydian",
+   "loopBars": 16,
+   "loopSeconds": 54.9,
+   "instrumentation": [
+    "vibraphone",
+    "slow pads",
+    "bubbles"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "II",
+     "vi",
+     "I"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "vibe",
+     "pad_soft",
+     "bubble"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.41
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, slow floating. vibraphone, slow pads, bubbles. 70 BPM, Eb lydian, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "sky_drift",
+   "file": null,
+   "bpm": 80,
+   "meter": "6/8",
+   "key": "A",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 36,
+   "instrumentation": [
+    "harp",
+    "airy strings",
+    "soft bells"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "iii",
+     "IV",
+     "V"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "harp",
+     "pad_soft",
+     "bell"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.47
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, weightless. harp, airy strings, soft bells. 80 BPM, A major, 6/8. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "cosmic_pulse",
+   "file": null,
+   "bpm": 112,
+   "meter": "4/4",
+   "key": "D",
+   "scale": "minor",
+   "loopBars": 16,
+   "loopSeconds": 34.3,
+   "instrumentation": [
+    "warm arpeggio synth",
+    "round bass",
+    "glassy lead"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "VI",
+     "III",
+     "VII"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "arp",
+     "bass_round",
+     "glass"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.68
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, friendly space travel. warm arpeggio synth, round bass, glassy lead. 112 BPM, D minor, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "clockwork_waltz",
+   "file": null,
+   "bpm": 132,
+   "meter": "3/4",
+   "key": "G",
+   "scale": "minor",
+   "loopBars": 24,
+   "loopSeconds": 32.7,
+   "instrumentation": [
+    "pizzicato",
+    "glockenspiel",
+    "ticking",
+    "bassoon"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "iv",
+     "V",
+     "i"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bell",
+     "tick"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.8
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, tiny machine dance. pizzicato, glockenspiel, ticking, bassoon. 132 BPM, G minor, 3/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "spooky_tiptoe",
+   "file": null,
+   "bpm": 92,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "harmonic minor",
+   "loopBars": 16,
+   "loopSeconds": 41.7,
+   "instrumentation": [
+    "bassoon",
+    "pizzicato",
+    "music saw",
+    "finger snaps"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "V",
+     "i",
+     "bVI"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "reed",
+     "pluck_dark",
+     "saw_sing"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.55
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, sneaking, smiling. bassoon, pizzicato, music saw, finger snaps. 92 BPM, C harmonic minor, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "royal_parade",
+   "file": null,
+   "bpm": 100,
+   "meter": "4/4",
+   "key": "Bb",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 38.4,
+   "instrumentation": [
+    "light brass",
+    "snare",
+    "flute",
+    "glockenspiel"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "IV",
+     "V",
+     "I"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "horn",
+     "snare_soft",
+     "flute"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.6
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, proud, small parade. light brass, snare, flute, glockenspiel. 100 BPM, Bb major, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "cozy_hearth",
+   "file": null,
+   "bpm": 78,
+   "meter": "4/4",
+   "key": "F",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 49.2,
+   "instrumentation": [
+    "soft guitar",
+    "brushed drum",
+    "upright bass",
+    "clarinet"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "vi",
+     "ii",
+     "V"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_dark",
+     "brush",
+     "reed"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.46
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, warm kitchen evening. soft guitar, brushed drum, upright bass, clarinet. 78 BPM, F major, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "dream_lullaby",
+   "file": null,
+   "bpm": 66,
+   "meter": "3/4",
+   "key": "Ab",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 43.6,
+   "instrumentation": [
+    "music box",
+    "reversed pads",
+    "soft choir vowels"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "vi",
+     "IV",
+     "iv"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "bell",
+     "pad_soft",
+     "choir"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.39
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, half asleep. music box, reversed pads, soft choir vowels. 66 BPM, Ab major, 3/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "toybox_romp",
+   "file": null,
+   "bpm": 128,
+   "meter": "2/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 24,
+   "loopSeconds": 22.5,
+   "instrumentation": [
+    "toy piano",
+    "kazoo",
+    "claps",
+    "slide whistle"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "IV",
+     "I",
+     "V"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "toy_piano",
+     "kazoo",
+     "clap"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.77
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, silly and quick. toy piano, kazoo, claps, slide whistle. 128 BPM, C major, 2/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "retro_arcade",
+   "file": null,
+   "bpm": 124,
+   "meter": "4/4",
+   "key": "E",
+   "scale": "minor",
+   "loopBars": 16,
+   "loopSeconds": 31,
+   "instrumentation": [
+    "square-wave lead",
+    "bouncy bass",
+    "tight drums"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "VII",
+     "VI",
+     "VII"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "square_lead",
+     "bass_round",
+     "kit_tight"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.75
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, swinging neon. square-wave lead, bouncy bass, tight drums. 124 BPM, E minor, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  },
+  {
+   "id": "ember_drums",
+   "file": null,
+   "bpm": 102,
+   "meter": "4/4",
+   "key": "D",
+   "scale": "minor pentatonic",
+   "loopBars": 16,
+   "loopSeconds": 37.6,
+   "instrumentation": [
+    "toms",
+    "low flute",
+    "hand claps",
+    "seed shakers"
+   ],
+   "fallback": {
+    "progression": [
+     "i",
+     "i",
+     "bVII",
+     "i"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "tom",
+     "flute_low",
+     "shaker"
+    ],
+    "bass": "root on beat 1, fifth on the middle beat",
+    "melody": "random walk on the scale with steps of 1 or 2, rests 35%, chord tone on every beat 1, seeded by theme index",
+    "density": 0.61
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game, warm ground rhythm. toms, low flute, hand claps, seed shakers. 102 BPM, D minor pentatonic, 4/4. No vocals with words, no sudden endings, seamless loop, light mix with room for sound effects."
+  }
+ ],
+ "specialMusic": [
+  {
+   "id": "music_press",
+   "use": "Main reel screen base groove, layered under the page mood at 40%",
+   "file": null,
+   "bpm": 104,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 36.9,
+   "instrumentation": [
+    "press rattle turned into rhythm",
+    "warm bass",
+    "light claps"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: press rattle turned into rhythm, warm bass, light claps. 104 BPM, C major, 4/4, seamless loop, no lyrics."
+  },
+  {
+   "id": "music_caper",
+   "use": "Flap Caper",
+   "file": null,
+   "bpm": 90,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 42.7,
+   "instrumentation": [
+    "tiptoe pizzicato",
+    "soft snore on every fourth bar"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: tiptoe pizzicato, soft snore on every fourth bar. 90 BPM, C major, 4/4, seamless loop, no lyrics."
+  },
+  {
+   "id": "music_topsy",
+   "use": "Topsy Page",
+   "file": null,
+   "bpm": 140,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 27.4,
+   "instrumentation": [
+    "the page mood played backwards with slide whistle and tuba"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: the page mood played backwards with slide whistle and tuba. 140 BPM, C major, 4/4, seamless loop, no lyrics."
+  },
+  {
+   "id": "music_minigame",
+   "use": "All minigames",
+   "file": null,
+   "bpm": 126,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 30.5,
+   "instrumentation": [
+    "bright ukulele",
+    "claps",
+    "glockenspiel"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: bright ukulele, claps, glockenspiel. 126 BPM, C major, 4/4, seamless loop, no lyrics."
+  },
+  {
+   "id": "music_map",
+   "use": "Atlas Index and menus",
+   "file": null,
+   "bpm": 72,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 53.3,
+   "instrumentation": [
+    "harp",
+    "soft paper rustle",
+    "distant music box"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: harp, soft paper rustle, distant music box. 72 BPM, C major, 4/4, seamless loop, no lyrics."
+  },
+  {
+   "id": "music_finale",
+   "use": "Page 300 and chapter finales",
+   "file": null,
+   "bpm": 92,
+   "meter": "4/4",
+   "key": "C",
+   "scale": "major",
+   "loopBars": 16,
+   "loopSeconds": 41.7,
+   "instrumentation": [
+    "full small orchestra",
+    "whistling theme"
+   ],
+   "fallback": {
+    "progression": [
+     "I",
+     "V",
+     "vi",
+     "IV"
+    ],
+    "barsPerChord": 2,
+    "patches": [
+     "pluck_bright",
+     "bass_round",
+     "brush"
+    ],
+    "bass": "root on beat 1",
+    "melody": "the four-note Pop Atlas motif: 5 1 2 3, repeated with answers",
+    "density": 0.5
+   },
+   "aiPrompt": "Instrumental loop for a cozy mobile game: full small orchestra, whistling theme. 92 BPM, C major, 4/4, seamless loop, no lyrics."
+  }
+ ],
+ "patches": [
+  {
+   "id": "pluck_bright",
+   "wave": "triangle",
+   "attackMs": 2,
+   "decayMs": 180,
+   "sustain": 0,
+   "releaseMs": 60,
+   "lowpassHz": 5200,
+   "note": "ukulele-like"
+  },
+  {
+   "id": "pluck_dark",
+   "wave": "triangle",
+   "attackMs": 3,
+   "decayMs": 320,
+   "sustain": 0,
+   "releaseMs": 90,
+   "lowpassHz": 2200,
+   "note": "lute or guitar"
+  },
+  {
+   "id": "whistle",
+   "wave": "sine",
+   "attackMs": 40,
+   "decayMs": 80,
+   "sustain": 0.7,
+   "releaseMs": 120,
+   "lowpassHz": 6000,
+   "note": "vibrato 5 Hz, 0.3 semitones"
+  },
+  {
+   "id": "reed",
+   "wave": "sawtooth",
+   "attackMs": 30,
+   "decayMs": 90,
+   "sustain": 0.6,
+   "releaseMs": 110,
+   "lowpassHz": 1800,
+   "note": "clarinet, concertina, bassoon"
+  },
+  {
+   "id": "flute",
+   "wave": "sine",
+   "attackMs": 45,
+   "decayMs": 90,
+   "sustain": 0.65,
+   "releaseMs": 140,
+   "lowpassHz": 4200,
+   "note": "add 4% noise"
+  },
+  {
+   "id": "flute_low",
+   "wave": "sine",
+   "attackMs": 60,
+   "decayMs": 120,
+   "sustain": 0.6,
+   "releaseMs": 180,
+   "lowpassHz": 1600,
+   "note": "one octave lower, 6% noise"
+  },
+  {
+   "id": "horn",
+   "wave": "sawtooth",
+   "attackMs": 60,
+   "decayMs": 160,
+   "sustain": 0.55,
+   "releaseMs": 200,
+   "lowpassHz": 1300,
+   "note": "distant brass"
+  },
+  {
+   "id": "harp",
+   "wave": "triangle",
+   "attackMs": 2,
+   "decayMs": 600,
+   "sustain": 0,
+   "releaseMs": 300,
+   "lowpassHz": 4200,
+   "note": "long pluck"
+  },
+  {
+   "id": "bell",
+   "wave": "sine",
+   "attackMs": 1,
+   "decayMs": 700,
+   "sustain": 0,
+   "releaseMs": 400,
+   "lowpassHz": 9000,
+   "note": "add partial at 2.76 x at 30%"
+  },
+  {
+   "id": "glass",
+   "wave": "sine",
+   "attackMs": 90,
+   "decayMs": 300,
+   "sustain": 0.4,
+   "releaseMs": 600,
+   "lowpassHz": 7000,
+   "note": "slow tremolo"
+  },
+  {
+   "id": "vibe",
+   "wave": "sine",
+   "attackMs": 3,
+   "decayMs": 900,
+   "sustain": 0,
+   "releaseMs": 400,
+   "lowpassHz": 5200,
+   "note": "tremolo 4 Hz"
+  },
+  {
+   "id": "marimba",
+   "wave": "sine",
+   "attackMs": 1,
+   "decayMs": 200,
+   "sustain": 0,
+   "releaseMs": 60,
+   "lowpassHz": 3800,
+   "note": "add partial at 4 x at 20%, 40 ms"
+  },
+  {
+   "id": "toy_piano",
+   "wave": "triangle",
+   "attackMs": 1,
+   "decayMs": 240,
+   "sustain": 0,
+   "releaseMs": 60,
+   "lowpassHz": 7800,
+   "note": "detune 6 cents"
+  },
+  {
+   "id": "kazoo",
+   "wave": "sawtooth",
+   "attackMs": 20,
+   "decayMs": 60,
+   "sustain": 0.7,
+   "releaseMs": 70,
+   "lowpassHz": 2600,
+   "note": "vibrato 6 Hz"
+  },
+  {
+   "id": "saw_sing",
+   "wave": "sine",
+   "attackMs": 160,
+   "decayMs": 160,
+   "sustain": 0.8,
+   "releaseMs": 260,
+   "lowpassHz": 4800,
+   "note": "glide 90 ms between notes"
+  },
+  {
+   "id": "square_lead",
+   "wave": "square",
+   "attackMs": 4,
+   "decayMs": 90,
+   "sustain": 0.45,
+   "releaseMs": 60,
+   "lowpassHz": 3600,
+   "note": "pulse width 35%"
+  },
+  {
+   "id": "arp",
+   "wave": "triangle",
+   "attackMs": 3,
+   "decayMs": 130,
+   "sustain": 0.1,
+   "releaseMs": 90,
+   "lowpassHz": 3400,
+   "note": "sixteenth notes over chord tones"
+  },
+  {
+   "id": "bass_round",
+   "wave": "sine",
+   "attackMs": 6,
+   "decayMs": 180,
+   "sustain": 0.6,
+   "releaseMs": 80,
+   "lowpassHz": 700,
+   "note": "add triangle at 25%"
+  },
+  {
+   "id": "pad_soft",
+   "wave": "triangle",
+   "attackMs": 600,
+   "decayMs": 400,
+   "sustain": 0.7,
+   "releaseMs": 1200,
+   "lowpassHz": 1400,
+   "note": "two voices, 8 cents apart"
+  },
+  {
+   "id": "choir",
+   "wave": "sine",
+   "attackMs": 400,
+   "decayMs": 300,
+   "sustain": 0.7,
+   "releaseMs": 900,
+   "lowpassHz": 2000,
+   "note": "formant bands at 600 and 1100 Hz"
+  },
+  {
+   "id": "bubble",
+   "wave": "sine",
+   "attackMs": 2,
+   "decayMs": 70,
+   "sustain": 0,
+   "releaseMs": 30,
+   "lowpassHz": 3000,
+   "note": "pitch sweep up one octave, random times"
+  },
+  {
+   "id": "tick",
+   "wave": "noise",
+   "attackMs": 1,
+   "decayMs": 18,
+   "sustain": 0,
+   "releaseMs": 8,
+   "lowpassHz": 6000,
+   "note": "bandpass 3 kHz"
+  },
+  {
+   "id": "brush",
+   "wave": "noise",
+   "attackMs": 6,
+   "decayMs": 90,
+   "sustain": 0,
+   "releaseMs": 40,
+   "lowpassHz": 5200,
+   "note": "backbeat"
+  },
+  {
+   "id": "snare_soft",
+   "wave": "noise",
+   "attackMs": 1,
+   "decayMs": 110,
+   "sustain": 0,
+   "releaseMs": 50,
+   "lowpassHz": 4200,
+   "note": "add sine 180 Hz"
+  },
+  {
+   "id": "drum_hand",
+   "wave": "sine",
+   "attackMs": 1,
+   "decayMs": 150,
+   "sustain": 0,
+   "releaseMs": 60,
+   "lowpassHz": 900,
+   "note": "sweep 190 to 90 Hz"
+  },
+  {
+   "id": "log_drum",
+   "wave": "sine",
+   "attackMs": 1,
+   "decayMs": 190,
+   "sustain": 0,
+   "releaseMs": 70,
+   "lowpassHz": 1400,
+   "note": "sweep 260 to 180 Hz"
+  },
+  {
+   "id": "tom",
+   "wave": "sine",
+   "attackMs": 1,
+   "decayMs": 260,
+   "sustain": 0,
+   "releaseMs": 90,
+   "lowpassHz": 700,
+   "note": "sweep 150 to 70 Hz"
+  },
+  {
+   "id": "clap",
+   "wave": "noise",
+   "attackMs": 1,
+   "decayMs": 90,
+   "sustain": 0,
+   "releaseMs": 40,
+   "lowpassHz": 3800,
+   "note": "three bursts 12 ms apart"
+  },
+  {
+   "id": "shaker",
+   "wave": "noise",
+   "attackMs": 8,
+   "decayMs": 45,
+   "sustain": 0,
+   "releaseMs": 20,
+   "lowpassHz": 9000,
+   "note": "highpass 5 kHz"
+  },
+  {
+   "id": "kit_tight",
+   "wave": "noise",
+   "attackMs": 1,
+   "decayMs": 60,
+   "sustain": 0,
+   "releaseMs": 30,
+   "lowpassHz": 5000,
+   "note": "kick: sine 120 to 50 Hz, 90 ms"
+  }
+ ],
+ "ambience": [
+  {
+   "id": "waves",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 500 Hz, gain swell every 7 s",
+    "events": "shell-like wash every 12–20 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "harbor_bells",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 400 Hz, slow",
+    "events": "bell 440 Hz every 9–16 s; rope creak sawtooth 90 Hz every 11–19 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "rain_soft",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 2.4 kHz at low gain",
+    "events": "single drops, sine 1.2–2 kHz, 30 ms, 6 per second"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "wind_high",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 700 Hz, center moves 400–1100 Hz over 9 s",
+    "events": "thin whistle sine 1.1 kHz every 15–25 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "jungle_life",
+   "file": null,
+   "fallback": {
+    "bed": "highpass noise 5 kHz pulsed at 9 Hz",
+    "events": "bird sweeps sine 1.8–3 kHz every 3–7 s; frog square 180 Hz every 6–12 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "forest_birds",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 900 Hz, very quiet",
+    "events": "two-note chirps sine 2.4 and 3.1 kHz every 4–9 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "night_crickets",
+   "file": null,
+   "fallback": {
+    "bed": "sine 4.2 kHz pulsed at 14 Hz, 0.4 s on and 0.5 s off",
+    "events": "owl, sine 380 to 340 Hz, two notes every 18–30 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "desert_wind",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 450 Hz, swell 11 s",
+    "events": "sand hiss highpass 6 kHz, 1 s, every 10–18 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "cave_drips",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 160 Hz",
+    "events": "drop sine 1.1 to 1.6 kHz with 3 echoes of 260 ms every 3–8 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "underwater_hum",
+   "file": null,
+   "fallback": {
+    "bed": "sine 70 Hz with noise below 250 Hz",
+    "events": "bubble runs, 5 sines rising, every 5–11 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "city_murmur",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 300 Hz",
+    "events": "soft horn triangle 330 Hz every 20–35 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "market_chatter",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 500–1200 Hz modulated at 4 Hz",
+    "events": "clink sine 2.8 kHz every 3–8 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "machinery_hum",
+   "file": null,
+   "fallback": {
+    "bed": "square 55 Hz lowpass 200 Hz",
+    "events": "piston noise burst every 1.2 s; steam hiss every 8–14 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "fireplace",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 500 Hz",
+    "events": "crackle, noise clicks 3 ms, 5 per second at random"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "snow_hush",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 300 Hz, very quiet",
+    "events": "far bell sine 1.6 kHz every 14–24 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "lava_rumble",
+   "file": null,
+   "fallback": {
+    "bed": "lowpass noise 120 Hz",
+    "events": "bubble, sine 110 to 190 Hz, 140 ms, every 2–5 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "space_hum",
+   "file": null,
+   "fallback": {
+    "bed": "two sines 82 and 82.6 Hz",
+    "events": "blip sine 1.3 kHz, 50 ms, every 7–15 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "festival_crowd",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 700 Hz modulated at 3 Hz",
+    "events": "cheer swell every 14–22 s; far melody of the page mood at 15%"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "meadow_breeze",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 800 Hz, swell 8 s",
+    "events": "bee, sawtooth 210 Hz lowpass 900 Hz, panned, every 12–20 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "music_box_room",
+   "file": null,
+   "fallback": {
+    "bed": "noise floor at very low gain",
+    "events": "one bell note of the page scale every 6–12 s"
+   },
+   "gain": 0.35
+  },
+  {
+   "id": "river_flow",
+   "file": null,
+   "fallback": {
+    "bed": "bandpass noise 1.2 kHz with light 6 Hz wobble",
+    "events": "plop sine 500 to 900 Hz every 4–9 s"
+   },
+   "gain": 0.35
+  }
+ ]
+}

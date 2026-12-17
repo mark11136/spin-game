@@ -1,0 +1,7139 @@
+{
+ "version": 1,
+ "ladderNote": "tokens is the cumulative total needed for the step. Milestones are claimed in order. Unclaimed rewards are delivered to the inbox when the event ends.",
+ "joinRule": "The player joins automatically when the event is active and unlockTheme is reached. An event that unlocks while already running keeps its normal end time.",
+ "eventTypes": [
+  {
+   "id": "evt_mischief_hour",
+   "name": "Mischief Hour",
+   "archetype": "boost",
+   "tagline": "Planes fly better when nobody is watching",
+   "rules": "Every Prank pays double Foil while the hour lasts. Blocked Pranks pay double too.",
+   "durationSec": 14400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "prank_multiplier",
+    "value": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#FF6B4A",
+    "bannerPrompt": "A squadron of smug folded planes swooping over rooftops at teatime, curly doodles on their wings",
+    "iconPrompt": "A coral folded plane with a curly moustache"
+   }
+  },
+  {
+   "id": "evt_loose_flaps",
+   "name": "Loose Flaps",
+   "archetype": "boost",
+   "tagline": "Somebody forgot the glue",
+   "rules": "Flap Capers pay 50% more, and one creaky flap on every page is already marked with a chalk cross.",
+   "durationSec": 14400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "caper_multiplier",
+    "value": 1.5,
+    "revealedCreaks": 1
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#8E5BD6",
+    "bannerPrompt": "A page full of fluttering flaps held by a single strip of tape, cat ears poking out",
+    "iconPrompt": "A violet flap curling open over a gold glow"
+   }
+  },
+  {
+   "id": "evt_gilded_hour",
+   "name": "Gilded Hour",
+   "archetype": "boost",
+   "tagline": "The suns have been polished",
+   "rules": "Every Foil Sun on the drums is worth double, alone or in a triple.",
+   "durationSec": 14400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "symbol_coin_multiplier",
+    "symbolId": "sym_sun",
+    "value": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#FFB81C",
+    "bannerPrompt": "Three enormous polished foil suns rising over a tidy row of rooftops, polishing cloths hanging to dry",
+    "iconPrompt": "A gold sun with eight rays and a sparkle"
+   }
+  },
+  {
+   "id": "evt_confetti_weather",
+   "name": "Confetti Weather",
+   "archetype": "boost",
+   "tagline": "Forecast: three of a kind",
+   "rules": "Any triple also drops 12 CU of confetti, multiplied by your Pressure.",
+   "durationSec": 14400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "triple_bonus_cu",
+    "value": 12
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#FF5FA2",
+    "bannerPrompt": "A cheerful cloud raining bright confetti on a village square, umbrellas turned upside down to catch it",
+    "iconPrompt": "A pink cloud dropping confetti squares"
+   }
+  },
+  {
+   "id": "evt_crease_fever",
+   "name": "Crease Fever",
+   "archetype": "boost",
+   "tagline": "Everything wants to be folded",
+   "rules": "Every Origami Square adds 2 Folds instead of 1.",
+   "durationSec": 14400,
+   "unlockTheme": 6,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "fold_multiplier",
+    "value": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#F2786D",
+    "bannerPrompt": "A heap of coral origami squares folding themselves into cranes, frogs and boats across a desk",
+    "iconPrompt": "A coral square half folded into a crane"
+   }
+  },
+  {
+   "id": "evt_topsy_evening",
+   "name": "Topsy Evening",
+   "archetype": "boost",
+   "tagline": "Hold on to your hat",
+   "rules": "Crumple triples are four times as likely. Keep a firm grip on your furniture.",
+   "durationSec": 14400,
+   "unlockTheme": 8,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "outcome_weight_multiplier",
+    "outcomeId": "out_crumple3",
+    "value": 4
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#3AA6A0",
+    "bannerPrompt": "A whole village hanging upside down from the top edge of the sky, laundry falling upward, a grinning white ball",
+    "iconPrompt": "A teal house standing on its roof"
+   }
+  },
+  {
+   "id": "evt_leaky_inkwell",
+   "name": "Leaky Inkwell",
+   "archetype": "boost",
+   "tagline": "A drip you will be glad about",
+   "rules": "Ink drops twice as fast while the inkwell leaks.",
+   "durationSec": 14400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "ink_regen_multiplier",
+    "value": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#5A4FCF",
+    "bannerPrompt": "A giant tipped inkwell dripping violet drops into a row of teacups and buckets",
+    "iconPrompt": "A violet inkwell with a drip"
+   }
+  },
+  {
+   "id": "evt_lantern_trail",
+   "name": "Lantern Trail",
+   "archetype": "token_track",
+   "tagline": "Light the way, one lantern at a time",
+   "rules": "Collect Lanterns from Foil Suns and Prank Planes on the drums. Every lantern lights one step of the trail.",
+   "durationSec": 172800,
+   "unlockTheme": 5,
+   "token": {
+    "id": "tok_lantern_trail",
+    "name": "Lantern",
+    "plural": "Lanterns",
+    "motif": "lantern"
+   },
+   "sources": [
+    {
+     "metric": "land_sun",
+     "amount": 6,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_plane",
+     "amount": 4,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {},
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 55,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 200
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 24
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 280,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 240
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 440,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 610,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 800,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 300
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 1000,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 36
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 1250,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 360
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 1750,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 2000,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 44
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 2300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 420
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 2550,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 2850,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 3200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 53
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 3500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 500
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 3850,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 4200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 4550,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 560
+      },
+      {
+       "type": "energy",
+       "amount": 62
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 4900,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#FF9F45",
+    "bannerPrompt": "A winding hillside trail of glowing round lanterns at dusk, some lit and some waiting",
+    "iconPrompt": "A round amber lantern with a soft glow"
+   }
+  },
+  {
+   "id": "evt_button_hunt",
+   "name": "Button Hunt",
+   "archetype": "token_track",
+   "tagline": "They rolled under the sofa again",
+   "rules": "Collect Buttons from Foil Leaves and Secret Flaps. Finished Capers shake out 25 extra.",
+   "durationSec": 172800,
+   "unlockTheme": 5,
+   "token": {
+    "id": "tok_button_hunt",
+    "name": "Button",
+    "plural": "Buttons",
+    "motif": "button"
+   },
+   "sources": [
+    {
+     "metric": "land_leaf",
+     "amount": 3,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_flap",
+     "amount": 4,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "caper_done",
+     "amount": 25,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {},
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 80,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 170
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 220,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 410,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 210
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 620,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 28
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 870,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 1150,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 1450,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 34
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 1750,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 2100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 310
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 2450,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 2850,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 340
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 3250,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 45
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 3650,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 4100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 390
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 4550,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 5000,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 53
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 5500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 6000,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 6500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 480
+      },
+      {
+       "type": "energy",
+       "amount": 60
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 7000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#D9487A",
+    "bannerPrompt": "A huge overstuffed sofa seen from the floor, dozens of bright buttons rolling out from under it",
+    "iconPrompt": "A pink four-hole button"
+   }
+  },
+  {
+   "id": "evt_comet_post",
+   "name": "Comet Post",
+   "archetype": "token_track",
+   "tagline": "Express delivery, slightly singed",
+   "rules": "Catch Comet Letters from triples of any kind and from Origami Squares.",
+   "durationSec": 172800,
+   "unlockTheme": 5,
+   "token": {
+    "id": "tok_comet_post",
+    "name": "Comet Letter",
+    "plural": "Comet Letters",
+    "motif": "comet"
+   },
+   "sources": [
+    {
+     "metric": "triple",
+     "amount": 10,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_crease",
+     "amount": 5,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {},
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 90,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 210
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 260,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 21
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 480,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 740,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 270
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 27
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 1350,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 1700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 330
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 2100,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 2500,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 2900,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 3350,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 410
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 3850,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 4350,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 43
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 4850,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 5400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 500
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 5900,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 6500,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 50
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 7100,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 7600,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 580
+      },
+      {
+       "type": "energy",
+       "amount": 54
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 8300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#4C7DFF",
+    "bannerPrompt": "A comet wearing a mail satchel streaking over a sleeping town, envelopes trailing behind like a tail",
+    "iconPrompt": "A blue comet carrying an envelope"
+   }
+  },
+  {
+   "id": "evt_kettle_boil",
+   "name": "The Big Kettle",
+   "archetype": "token_track",
+   "tagline": "It whistles when it likes you",
+   "rules": "Feed Kindling to the Big Kettle. Ink Drops and Foil Dots on the drums give Kindling; a successful Prank adds 20.",
+   "durationSec": 172800,
+   "unlockTheme": 5,
+   "token": {
+    "id": "tok_kettle_boil",
+    "name": "Kindling",
+    "plural": "Kindling",
+    "motif": "flame"
+   },
+   "sources": [
+    {
+     "metric": "land_ink",
+     "amount": 6,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_dot",
+     "amount": 2,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "prank_success",
+     "amount": 20,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {},
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 75,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 23
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 210,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 170
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 390,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 600,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 200
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 840,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 32
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 250
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 1700,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 38
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 2050,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 2350,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 2750,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 310
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 3100,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 47
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 3500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 340
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 3950,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 4350,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 4800,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 57
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 5300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 400
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 5700,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 6200,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 430
+      },
+      {
+       "type": "energy",
+       "amount": 63
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 6700,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#C8553D",
+    "bannerPrompt": "An enormous copper kettle on a bonfire in a snowy clearing, steam shaped like a smile, mugs lined up",
+    "iconPrompt": "A copper kettle with a curl of steam"
+   }
+  },
+  {
+   "id": "evt_glue_sale",
+   "name": "Half-Set Glue",
+   "archetype": "build",
+   "tagline": "Use it before it dries",
+   "rules": "Every pop-up level costs 20% less Foil. Smoothing is free.",
+   "durationSec": 86400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "build_discount",
+    "value": 0.2,
+    "freeSmoothing": true
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#5DBB63",
+    "bannerPrompt": "A toppled glue pot making a shiny puddle shaped like a heart, brushes standing in it",
+    "iconPrompt": "A green glue pot with a brush"
+   }
+  },
+  {
+   "id": "evt_crisp_contest",
+   "name": "Crisp Contest",
+   "archetype": "build",
+   "tagline": "Judges admire a straight edge",
+   "rules": "Every pull-tab released in the gold zone earns 10 Creases, plus 2 for each pull in your current streak, up to 20.",
+   "durationSec": 172800,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_crisp_contest",
+    "name": "Crease",
+    "plural": "Creases",
+    "motif": "arrow"
+   },
+   "sources": [
+    {
+     "metric": "crisp_pull",
+     "amount": 10,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "streakBonus": 2,
+    "streakBonusCap": 10
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 15,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 250
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 40,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 19
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 70,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 450
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 31
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 250,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 550
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 360,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 420,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#2BB3C0",
+    "bannerPrompt": "A judging table with ribbons, a tortoise in spectacles measuring a perfectly folded corner with a ruler",
+    "iconPrompt": "A turquoise folded corner with a blue ribbon"
+   }
+  },
+  {
+   "id": "evt_build_relay",
+   "name": "Build Relay",
+   "archetype": "build",
+   "tagline": "Five builders, one finish ribbon",
+   "rules": "Race four rivals to spend the most Foil on pop-ups. First past the ribbon chooses which of two prizes to keep; everyone who finishes gets a parcel.",
+   "durationSec": 86400,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_build_relay",
+    "name": "Brick",
+    "plural": "Bricks",
+    "motif": "block"
+   },
+   "sources": [
+    {
+     "metric": "build_spend_cu",
+     "amount": 0.1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "rivals": 4,
+    "finishTokensPerCuOfPage": 0.06,
+    "places": [
+     {
+      "place": 1,
+      "choice": [
+       [
+        {
+         "type": "chest",
+         "chestId": "chest_hatbox"
+        }
+       ],
+       [
+        {
+         "type": "energy",
+         "amount": 80
+        }
+       ]
+      ]
+     },
+     {
+      "place": 2,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_parcel"
+       },
+       {
+        "type": "energy",
+        "amount": 30
+       }
+      ]
+     },
+     {
+      "place": 3,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_parcel"
+       }
+      ]
+     },
+     {
+      "place": 4,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     },
+     {
+      "place": 5,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     }
+    ],
+    "rivalFinishHours": [
+     9,
+     34
+    ],
+    "rivalNote": "Each rival gets a finish time drawn evenly between 9 and 34 hours after the start, fixed by seed, so one or two usually do not finish. Progress is linear.",
+    "finishRule": "The ribbon stands at 0.06 x the total CU cost of the current page, fixed when the player joins."
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#E8A13A",
+    "bannerPrompt": "Five little scaffolds racing upward side by side, flags on top, a ribbon stretched across the sky",
+    "iconPrompt": "A yellow scaffold with a finish flag"
+   }
+  },
+  {
+   "id": "evt_grand_opening",
+   "name": "Grand Opening",
+   "archetype": "build",
+   "tagline": "Cut the ribbon, eat the cake",
+   "rules": "Each pop-up level gives Ribbon Cuttings: 5 for Crease, 10 for Cut, 15 for Pop, 25 for Gild. Finishing a page gives 60.",
+   "durationSec": 172800,
+   "unlockTheme": 9,
+   "token": {
+    "id": "tok_grand_opening",
+    "name": "Cutting",
+    "plural": "Cuttings",
+    "motif": "ribbon"
+   },
+   "sources": [
+    {
+     "metric": "build_level",
+     "amount": 13,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "perLevel": {
+     "1": 5,
+     "2": 10,
+     "3": 15,
+     "4": 25
+    },
+    "perPage": 60
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 7,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 210
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 20,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 20
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 40,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 60,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 80,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 30
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 130,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 380
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 160,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 200,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 430
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 230,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 260,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 42
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 520
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 340,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 380,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 570
+      },
+      {
+       "type": "energy",
+       "amount": 49
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 420,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#B23A48",
+    "bannerPrompt": "A red ribbon across a brand new tiny town, oversized scissors, a tall cake shaped like a lighthouse",
+    "iconPrompt": "A red ribbon with round-tipped scissors"
+   }
+  },
+  {
+   "id": "evt_first_class_day",
+   "name": "First-Class Day",
+   "archetype": "stamp",
+   "tagline": "An extra stamp, for luck",
+   "rules": "Every parcel holds 1 extra Stamp, drawn with the same odds.",
+   "durationSec": 86400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "extra_stamps",
+    "value": 1
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#3F8EFC",
+    "bannerPrompt": "A proud red post box wearing a medal while envelopes queue politely in front of it",
+    "iconPrompt": "A blue envelope with a gold medal"
+   }
+  },
+  {
+   "id": "evt_golden_post",
+   "name": "Golden Post",
+   "archetype": "stamp",
+   "tagline": "Even the foil ones may travel",
+   "rules": "Two Gilded Stamps, shown on the event page, can be swapped with Pen Pals today. Swaps have no daily limit for those two.",
+   "durationSec": 86400,
+   "unlockTheme": 15,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "gilded_swap_window",
+    "stampCount": 2,
+    "selection": "The two lowest-numbered Gilded Stamps of the active album that the player is missing; if fewer than two are missing, the remaining places use owned duplicates."
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#E0A100",
+    "bannerPrompt": "Two gold-edged frames riding on a velvet cushion carried by a very serious snail",
+    "iconPrompt": "A gold-edged frame with wings"
+   }
+  },
+  {
+   "id": "evt_scrap_fair",
+   "name": "Scrap Fair",
+   "archetype": "stamp",
+   "tagline": "One bird’s duplicate is another bird’s nest",
+   "rules": "Duplicates are worth double Scraps, and Scrap Bench weekly limits are doubled.",
+   "durationSec": 86400,
+   "unlockTheme": 15,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "scrap_multiplier",
+    "value": 2,
+    "benchLimitMultiplier": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#7A9E3B",
+    "bannerPrompt": "A cozy fair of patchwork stalls built from colorful scraps, a magpie running the till",
+    "iconPrompt": "A patchwork scrap heart"
+   }
+  },
+  {
+   "id": "evt_set_sprint",
+   "name": "Album Sprint",
+   "archetype": "stamp",
+   "tagline": "Fill the gaps before the glue dries",
+   "rules": "New Stamps give 15 Tweezers Points, duplicates give 4. Climb the ladder to earn even more parcels.",
+   "durationSec": 172800,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_set_sprint",
+    "name": "Tweezer Point",
+    "plural": "Tweezer Points",
+    "motif": "scissors"
+   },
+   "sources": [
+    {
+     "metric": "stamp_new",
+     "amount": 15,
+     "scalesWithPressure": false
+    },
+    {
+     "metric": "stamp_dup",
+     "amount": 4,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {},
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 8,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 14
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 25,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 45,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 200
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 65,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 90,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 26
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 120,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 7,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 310
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 190,
+     "rewards": [
+      {
+       "type": "scraps",
+       "amount": 15
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 220,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 260,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 390
+      },
+      {
+       "type": "energy",
+       "amount": 40
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#6C5CE7",
+    "bannerPrompt": "An open album with empty frames, tweezers marching across the page carrying tiny pictures",
+    "iconPrompt": "A pair of tweezers holding a small picture"
+   }
+  },
+  {
+   "id": "evt_parcel_market",
+   "name": "Parcel Market",
+   "archetype": "parcel_sale",
+   "tagline": "Everything must go somewhere",
+   "rules": "All parcels sold for Foil cost 30% less, and their daily limits are raised by 2.",
+   "durationSec": 86400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "parcel_discount",
+    "value": 0.3,
+    "extraDailyLimit": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#A0673F",
+    "bannerPrompt": "A cheerful pile of mismatched parcels on a harbor quay, gulls reading the labels",
+    "iconPrompt": "A brown parcel with a price tag"
+   }
+  },
+  {
+   "id": "evt_companion_picnic",
+   "name": "Companion Picnic",
+   "archetype": "companion",
+   "tagline": "Bring a blanket, share the crumbs",
+   "rules": "Companion food lasts twice as long and gives double XP.",
+   "durationSec": 86400,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "effect": "food_multiplier",
+    "duration": 2,
+    "xp": 2
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#7BC96F",
+    "bannerPrompt": "A checkered blanket in a clover field, an ink octopus, a heron and a glass tortoise sharing one large tart",
+    "iconPrompt": "A picnic basket with a checkered cloth"
+   }
+  },
+  {
+   "id": "evt_best_in_show",
+   "name": "Best in Show",
+   "archetype": "companion",
+   "tagline": "All of them are very good",
+   "rules": "Earn Rosettes while any companion is awake: 1 for every press and 10 for every feeding. At the top, the judges give up and declare a tie.",
+   "durationSec": 172800,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_best_in_show",
+    "name": "Rosette",
+    "plural": "Rosettes",
+    "motif": "ribbon"
+   },
+   "sources": [
+    {
+     "metric": "press",
+     "amount": 1,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "companion_fed",
+     "amount": 10,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "requiresAwakeCompanion": true
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 25,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 65,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 120,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 23
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 180,
+     "rewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 250,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 330,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 380
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 420,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 32
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 510,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 610,
+     "rewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 710,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_feast",
+       "amount": 1
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 820,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 520
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 940,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 44
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 640
+      },
+      {
+       "type": "energy",
+       "amount": 51
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1450,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      },
+      {
+       "type": "chest",
+       "chestId": "chest_picnic"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#F08A5D",
+    "bannerPrompt": "A tiny arena with three podiums of equal height, rosettes everywhere, judges holding up hearts",
+    "iconPrompt": "An orange rosette with a paw"
+   }
+  },
+  {
+   "id": "evt_prank_league",
+   "name": "Prank League",
+   "archetype": "tournament",
+   "tagline": "May the silliest win",
+   "rules": "Score with Pranks: 100 for a flop, 40 for a blocked one, 150 for revenge. Fifty simulated rivals share your table.",
+   "durationSec": 172800,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_prank_league",
+    "name": "Jest",
+    "plural": "Jests",
+    "motif": "mask"
+   },
+   "sources": [
+    {
+     "metric": "prank_done",
+     "amount": 40,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "prank_success",
+     "amount": 60,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "revenge_done",
+     "amount": 50,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {
+    "participants": 50,
+    "scoreModel": {
+     "medianShareOfPlayerPace": 0.72,
+     "spreadSigma": 0.55,
+     "nightSlowdown": 0.35,
+     "newPlayerInkPerDay": 300,
+     "note": "Each rival gets a final target = medianShare x the player’s expected score for the event (mean Ink use of the last 7 days x token rate) x a lognormal factor with sigma 0.55, fixed by the event seed. The score then grows along a day curve. Targets never react to what the player does during the event. With less than 3 days of history use newPlayerInkPerDay."
+    },
+    "pointsRule": "A flop scores 100 in total and a blocked Prank 40.",
+    "ranks": [
+     {
+      "from": 1,
+      "to": 1,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 150
+       },
+       {
+        "type": "coins",
+        "cu": 2500
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_trunk"
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": 3,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 98
+       },
+       {
+        "type": "coins",
+        "cu": 1625
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_hatbox"
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": 10,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 60
+       },
+       {
+        "type": "coins",
+        "cu": 1000
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_parcel"
+       }
+      ]
+     },
+     {
+      "from": 11,
+      "to": 25,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 30
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     },
+     {
+      "from": 26,
+      "to": 50,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 10
+       }
+      ]
+     }
+    ]
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 270,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 130
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 760,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 180
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 2150,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 3000,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 16
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 3950,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 5000,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 6100,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 9,
+     "tokens": 7300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 330
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 8500,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 24
+      }
+     ]
+    }
+   ],
+   "ui": {
+    "accent": "#FF4F5E",
+    "bannerPrompt": "A league table climbing a hillside, folded planes looping between the rungs, a tiny trophy wearing a moustache",
+    "iconPrompt": "A red trophy with a paper moustache"
+   }
+  },
+  {
+   "id": "evt_quiet_paws",
+   "name": "Quiet Paws Cup",
+   "archetype": "tournament",
+   "tagline": "Do not wake the referee",
+   "rules": "Score with Flap Capers: 80 for each one, 80 more for finding the Mother Lode and 60 more for a clean getaway.",
+   "durationSec": 172800,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_quiet_paws",
+    "name": "Tiptoe",
+    "plural": "Tiptoes",
+    "motif": "footprint"
+   },
+   "sources": [
+    {
+     "metric": "caper_done",
+     "amount": 80,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "mother_lode",
+     "amount": 80,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "caper_clean",
+     "amount": 60,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {
+    "participants": 50,
+    "scoreModel": {
+     "medianShareOfPlayerPace": 0.72,
+     "spreadSigma": 0.55,
+     "nightSlowdown": 0.35,
+     "newPlayerInkPerDay": 300,
+     "note": "Each rival gets a final target = medianShare x the player’s expected score for the event (mean Ink use of the last 7 days x token rate) x a lognormal factor with sigma 0.55, fixed by the event seed. The score then grows along a day curve. Targets never react to what the player does during the event. With less than 3 days of history use newPlayerInkPerDay."
+    },
+    "ranks": [
+     {
+      "from": 1,
+      "to": 1,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 150
+       },
+       {
+        "type": "coins",
+        "cu": 2500
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_trunk"
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": 3,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 98
+       },
+       {
+        "type": "coins",
+        "cu": 1625
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_hatbox"
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": 10,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 60
+       },
+       {
+        "type": "coins",
+        "cu": 1000
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_parcel"
+       }
+      ]
+     },
+     {
+      "from": 11,
+      "to": 25,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 30
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     },
+     {
+      "from": 26,
+      "to": 50,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 10
+       }
+      ]
+     }
+    ]
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 130
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 2050,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 180
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 3150,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 4400,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 16
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 5800,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 7300,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 8900,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 9,
+     "tokens": 10700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 330
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 12500,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 24
+      }
+     ]
+    }
+   ],
+   "ui": {
+    "accent": "#7D5BA6",
+    "bannerPrompt": "A hushed stadium of tiptoeing spectators around one sleeping cat on a cushion, a trophy wrapped in a blanket",
+    "iconPrompt": "A purple paw print with a hush bubble"
+   }
+  },
+  {
+   "id": "evt_ink_derby",
+   "name": "Ink Derby",
+   "archetype": "tournament",
+   "tagline": "One drop, one point",
+   "rules": "One point for every Ink you spend. Simple, fast and slightly splashy.",
+   "durationSec": 86400,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_ink_derby",
+    "name": "Splash",
+    "plural": "Splashes",
+    "motif": "raindrop"
+   },
+   "sources": [
+    {
+     "metric": "ink_spent",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "participants": 50,
+    "scoreModel": {
+     "medianShareOfPlayerPace": 0.72,
+     "spreadSigma": 0.55,
+     "nightSlowdown": 0.35,
+     "newPlayerInkPerDay": 300,
+     "note": "Each rival gets a final target = medianShare x the player’s expected score for the event (mean Ink use of the last 7 days x token rate) x a lognormal factor with sigma 0.55, fixed by the event seed. The score then grows along a day curve. Targets never react to what the player does during the event. With less than 3 days of history use newPlayerInkPerDay."
+    },
+    "ranks": [
+     {
+      "from": 1,
+      "to": 1,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 110
+       },
+       {
+        "type": "coins",
+        "cu": 1800
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_hatbox"
+       }
+      ]
+     },
+     {
+      "from": 2,
+      "to": 3,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 72
+       },
+       {
+        "type": "coins",
+        "cu": 1170
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_hatbox"
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "to": 10,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 44
+       },
+       {
+        "type": "coins",
+        "cu": 720
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_parcel"
+       }
+      ]
+     },
+     {
+      "from": 11,
+      "to": 25,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 22
+       },
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     },
+     {
+      "from": 26,
+      "to": 50,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 10
+       }
+      ]
+     }
+    ]
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 50,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 230
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 130,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 13
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 250,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 380
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 380,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 530,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 22
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 700,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#2F6FDE",
+    "bannerPrompt": "Six ink drops with tiny numbered saddlecloths racing along a curling ribbon track",
+    "iconPrompt": "A blue ink drop wearing racing goggles"
+   }
+  },
+  {
+   "id": "evt_chapter_challenge",
+   "name": "Chapter Challenge",
+   "archetype": "club",
+   "tagline": "Read together, build together",
+   "rules": "Your Book Club shares one goal. Every Ink you spend adds 1 point, every page you finish adds 100. Club members add theirs.",
+   "durationSec": 259200,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_chapter_challenge",
+    "name": "Bookworm Point",
+    "plural": "Bookworm Points",
+    "motif": "book"
+   },
+   "sources": [
+    {
+     "metric": "ink_spent",
+     "amount": 1,
+     "scalesWithPressure": false
+    },
+    {
+     "metric": "page_complete",
+     "amount": 100,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "clubGoal": "The last milestone, 12,000 points. The 19 simulated members add about 10,500 points over 72 hours; the player closes the gap.",
+    "memberModel": "social.json clubs.memberActivity",
+    "milestonesAreClubWide": true
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 1650,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 450
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 3600,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 5600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 100
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 7700,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 5,
+     "tokens": 9800,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 1050
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 12000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hamper"
+      }
+     ]
+    }
+   ],
+   "ui": {
+    "accent": "#C77DFF",
+    "bannerPrompt": "A huge open book used as a community table, many small lamps and cups around it, a progress bookmark",
+    "iconPrompt": "An open purple book with a lamp"
+   }
+  },
+  {
+   "id": "evt_paper_quilt",
+   "name": "The Great Paper Quilt",
+   "archetype": "club",
+   "tagline": "Everyone sews one corner",
+   "rules": "The club fills a 6 x 6 quilt. Finishing a Foldling gives you 1 patch to place anywhere; members place theirs too. Finished rows, columns and the whole quilt pay everyone.",
+   "durationSec": 259200,
+   "unlockTheme": 12,
+   "token": {
+    "id": "tok_paper_quilt",
+    "name": "Patch",
+    "plural": "Patches",
+    "motif": "checker"
+   },
+   "sources": [
+    {
+     "metric": "foldling_done",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "grid": [
+     6,
+     6
+    ],
+    "memberPatchesTotal": 26,
+    "lineReward": [
+     {
+      "type": "energy",
+      "amount": 10
+     },
+     {
+      "type": "coins",
+      "cu": 120
+     }
+    ],
+    "fullQuiltReward": [
+     {
+      "type": "chest",
+      "chestId": "chest_hatbox"
+     },
+     {
+      "type": "energy",
+      "amount": 60
+     }
+    ]
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#EF7B9A",
+    "bannerPrompt": "A sprawling patchwork quilt draped over hills, every square a different pattern, needles parked like flagpoles",
+    "iconPrompt": "A patchwork square with a needle"
+   }
+  },
+  {
+   "id": "evt_seven_letters",
+   "name": "Seven Letters",
+   "archetype": "login",
+   "tagline": "One envelope a day keeps the gloom away",
+   "rules": "Open one letter on each day you visit during the week. The seventh is thick.",
+   "durationSec": 604800,
+   "unlockTheme": 5,
+   "token": null,
+   "sources": [],
+   "params": {
+    "days": [
+     [
+      {
+       "type": "coins",
+       "cu": 120
+      }
+     ],
+     [
+      {
+       "type": "energy",
+       "amount": 20
+      }
+     ],
+     [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 2
+      }
+     ],
+     [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ],
+     [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      },
+      {
+       "type": "energy",
+       "amount": 50
+      }
+     ]
+    ],
+    "missedDayRule": "Letters wait in order. A missed day costs nothing but time; the week simply ends."
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#4DB6AC",
+    "bannerPrompt": "Seven sealed envelopes hanging on a washing line, each a little bigger than the last",
+    "iconPrompt": "A teal envelope with a wax seal"
+   }
+  },
+  {
+   "id": "evt_candle_streak",
+   "name": "Candle Streak",
+   "archetype": "login",
+   "tagline": "Keep the little flame going",
+   "rules": "Complete 2 errands a day to keep the candle lit. Each lit day doubles the glow of the final gift.",
+   "durationSec": 345600,
+   "unlockTheme": 7,
+   "token": null,
+   "sources": [],
+   "params": {
+    "errandsPerDay": 2,
+    "dayRewards": [
+     [
+      {
+       "type": "coins",
+       "cu": 100
+      }
+     ],
+     [
+      {
+       "type": "energy",
+       "amount": 20
+      }
+     ],
+     [
+      {
+       "type": "coins",
+       "cu": 250
+      }
+     ],
+     [
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    ],
+    "finalByLitDays": {
+     "1": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "2": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "3": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "4": [
+      {
+       "type": "chest",
+       "chestId": "chest_trunk"
+      }
+     ]
+    }
+   },
+   "minigameId": null,
+   "milestones": [],
+   "ui": {
+    "accent": "#FFCB77",
+    "bannerPrompt": "A single brave candle on a windowsill with four growing halos of light",
+    "iconPrompt": "A cream candle with a round glow"
+   }
+  },
+  {
+   "id": "evt_library_card",
+   "name": "Library Card",
+   "archetype": "pass",
+   "tagline": "Overdue is a state of mind",
+   "rules": "Errands give Reading Points. Every 100 points opens one shelf with a free gift, and a second gift for Gold Library Card holders. The Gold Card is a TEST MODE purchase in this version.",
+   "durationSec": 2419200,
+   "unlockTheme": 12,
+   "token": {
+    "id": "tok_library_card",
+    "name": "Reading Point",
+    "plural": "Reading Points",
+    "motif": "book"
+   },
+   "sources": [
+    {
+     "metric": "errand_done",
+     "amount": 25,
+     "scalesWithPressure": false
+    },
+    {
+     "metric": "milestone_claimed",
+     "amount": 4,
+     "scalesWithPressure": false
+    },
+    {
+     "metric": "login_day",
+     "amount": 20,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "premiumProductId": "pass_gold",
+    "tiers": 40,
+    "pointsPerTier": 100,
+    "bonusTier": {
+     "afterTier": 40,
+     "everyPoints": 200,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 300
+      }
+     ]
+    }
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 160
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 12
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 430
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 300,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 170
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 460
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 14
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 180
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 800,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 900,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 14
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 500
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 1000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 200
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 44
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 15
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 540
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 210
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 570
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 17
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 49
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1800,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1900,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 17
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 610
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 2000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_trunk"
+      },
+      {
+       "type": "cosmetic",
+       "cosmeticId": "frame_season"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 21,
+     "tokens": 2100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 240
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 53
+      }
+     ]
+    },
+    {
+     "step": 22,
+     "tokens": 2200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 18
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 640
+      }
+     ]
+    },
+    {
+     "step": 23,
+     "tokens": 2300,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 24,
+     "tokens": 2400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 250
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 25,
+     "tokens": 2500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 670
+      }
+     ]
+    },
+    {
+     "step": 26,
+     "tokens": 2600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 20
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 27,
+     "tokens": 2700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 58
+      }
+     ]
+    },
+    {
+     "step": 28,
+     "tokens": 2800,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 29,
+     "tokens": 2900,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 20
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 710
+      }
+     ]
+    },
+    {
+     "step": 30,
+     "tokens": 3000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 31,
+     "tokens": 3100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 280
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 61
+      }
+     ]
+    },
+    {
+     "step": 32,
+     "tokens": 3200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 21
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 750
+      }
+     ]
+    },
+    {
+     "step": 33,
+     "tokens": 3300,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 34,
+     "tokens": 3400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 35,
+     "tokens": 3500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 780
+      }
+     ]
+    },
+    {
+     "step": 36,
+     "tokens": 3600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 23
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 37,
+     "tokens": 3700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 300
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 38,
+     "tokens": 3800,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "companion_xp",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 39,
+     "tokens": 3900,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 23
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "coins",
+       "cu": 820
+      }
+     ]
+    },
+    {
+     "step": 40,
+     "tokens": 4000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_trunk"
+      },
+      {
+       "type": "energy",
+       "amount": 60
+      }
+     ],
+     "premiumRewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_cabinet"
+      },
+      {
+       "type": "energy",
+       "amount": 200
+      },
+      {
+       "type": "cosmetic",
+       "cosmeticId": "press_skin_season"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#1F7A8C",
+    "bannerPrompt": "A towering library with ladders on wheels, forty glowing shelves and a cozy reading chair in the middle",
+    "iconPrompt": "A teal library card with a gold corner"
+   }
+  },
+  {
+   "id": "evt_crumple_tantrum",
+   "name": "Crumple’s Tantrum",
+   "archetype": "boss",
+   "tagline": "He just needs a minute and a biscuit",
+   "rules": "Crumple has grown to the size of a hill and is sulking on the Atlas. Every press, Prank and Foldling earns Kind Words. Each layer you smooth out reveals a calmer Crumple.",
+   "durationSec": 172800,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_crumple_tantrum",
+    "name": "Kind Word",
+    "plural": "Kind Words",
+    "motif": "flower"
+   },
+   "sources": [
+    {
+     "metric": "press",
+     "amount": 2,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "prank_done",
+     "amount": 15,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "foldling_done",
+     "amount": 40,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "layers": 5,
+    "layerNames": [
+     "Furious",
+     "Huffy",
+     "Sulky",
+     "Sniffly",
+     "Cuddly"
+    ],
+    "stepsPerLayer": 3
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 130,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 260
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 370,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 30
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 670,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 4,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 370
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 1450,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 1900,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 7,
+     "tokens": 2400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 470
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 2900,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 3500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 10,
+     "tokens": 4100,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 58
+      }
+     ]
+    },
+    {
+     "step": 11,
+     "tokens": 4700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 610
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 5400,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 13,
+     "tokens": 6100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 680
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 6800,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 72
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 7500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      },
+      {
+       "type": "cosmetic",
+       "cosmeticId": "doodle_hugged_crumple"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#F25F5C",
+    "bannerPrompt": "A hill-sized scowling white ball sitting on a tiny town with arms crossed, villagers offering biscuits",
+    "iconPrompt": "A grumpy white ball with a heart above it"
+   }
+  },
+  {
+   "id": "evt_ink_tide",
+   "name": "The Ink Tide",
+   "archetype": "boss",
+   "tagline": "Grab a bucket, everybody",
+   "rules": "A slow violet wave is creeping across the page. You and 11 simulated neighbors bail it out with Paperweights, Leaves and Suns. Push it behind the margin before time runs out; even a partial win keeps every reward reached.",
+   "durationSec": 172800,
+   "unlockTheme": 10,
+   "token": {
+    "id": "tok_ink_tide",
+    "name": "Bucket",
+    "plural": "Buckets",
+    "motif": "raindrop"
+   },
+   "sources": [
+    {
+     "metric": "land_weight",
+     "amount": 6,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_leaf",
+     "amount": 2,
+     "scalesWithPressure": true
+    },
+    {
+     "metric": "land_sun",
+     "amount": 4,
+     "scalesWithPressure": true
+    }
+   ],
+   "params": {
+    "neighbors": 11,
+    "neighborShare": "Each neighbor finishes between 0.4 and 1.1 of the ladder’s last step, fixed by seed",
+    "milestonesArePersonal": true,
+    "groupReward": {
+     "ifTotalAtLeast": "8 x the last step",
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      },
+      {
+       "type": "energy",
+       "amount": 40
+      }
+     ]
+    }
+   },
+   "minigameId": null,
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 190
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 310,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 26
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 570,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 870,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 270
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 1600,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 38
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 2000,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 2450,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 2950,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 400
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 3450,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 3950,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 53
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 4550,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 470
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 5100,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 5700,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 520
+      },
+      {
+       "type": "energy",
+       "amount": 63
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 6300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#4338CA",
+    "bannerPrompt": "A smiling violet wave rolling toward a tiny village, a long line of animals passing buckets hand to hand",
+    "iconPrompt": "A violet wave with a bucket"
+   }
+  },
+  {
+   "id": "evt_snail_route",
+   "name": "Snail Mail Route",
+   "archetype": "minigame",
+   "tagline": "Arrives when it arrives",
+   "rules": "Help Dash, a very determined snail, deliver letters around a looping garden path. Each play shows two step cards; pick one and Dash slides that far. Plan ahead to land on doorsteps and avoid puddles.",
+   "durationSec": 259200,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_snail_route",
+    "name": "Delivery",
+    "plural": "Deliveries",
+    "motif": "snail"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_snail_route",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 20,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 45,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 75,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 140,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 180,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 220,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 270,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 310,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 350,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 400,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 450,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 500,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 550,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 600,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 650,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 710,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 760,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 820,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 870,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#86B049",
+    "bannerPrompt": "A determined snail with a mail bag on a looping garden path, tiny doorsteps and mailboxes between lettuces",
+    "iconPrompt": "A green snail shell with an envelope"
+   }
+  },
+  {
+   "id": "evt_shadow_match",
+   "name": "Shadow Match",
+   "archetype": "minigame",
+   "tagline": "It is behind you",
+   "rules": "Shapes step behind the lantern sheet and you find their shadow. Three rounds, each with more shadows and less time.",
+   "durationSec": 259200,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_shadow_match",
+    "name": "Shadow",
+    "plural": "Shadows",
+    "motif": "lamp"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_shadow_match",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 35,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 85,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 210,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 280,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 360,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 440,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 520,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 610,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 690,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 790,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 880,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 980,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1600,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1700,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#5C4B99",
+    "bannerPrompt": "A glowing lantern sheet with twelve playful animal shadows, silhouettes of teapots and cranes among them",
+    "iconPrompt": "A dark crane shadow on an amber circle"
+   }
+  },
+  {
+   "id": "evt_beanstalk_dare",
+   "name": "Beanstalk Dare",
+   "archetype": "minigame",
+   "tagline": "One more leaf. What could go wrong?",
+   "rules": "Climb from leaf to leaf. Each step picks left or right, and one side may be droopy. Climb down any time to keep everything, or risk one more leaf.",
+   "durationSec": 259200,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_beanstalk_dare",
+    "name": "Leaf",
+    "plural": "Leaves",
+    "motif": "leaf"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_beanstalk_dare",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 25,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 65,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 160,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 210,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 270,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 330,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 390,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 460,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 520,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 590,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 670,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 740,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 810,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 890,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 970,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1150,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#4CAF50",
+    "bannerPrompt": "A colossal beanstalk curling into pink clouds, leaves like platforms, a pangolin in climbing boots looking up",
+    "iconPrompt": "A curling green beanstalk leaf with an up arrow"
+   }
+  },
+  {
+   "id": "evt_moon_pond",
+   "name": "Moon Pond",
+   "archetype": "minigame",
+   "tagline": "The moon is bait, the fish are stars",
+   "rules": "Drop the line when the swinging lantern crosses the glowing ring, then hold and release to keep the tension gentle. Star-fish come in many sizes.",
+   "durationSec": 259200,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_moon_pond",
+    "name": "Star Fish",
+    "plural": "Star Fish",
+    "motif": "starfish"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_moon_pond",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 25,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 65,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 160,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 210,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 270,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 330,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 390,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 460,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 520,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 590,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 670,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 740,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 810,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 890,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 970,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1150,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#2E5EAA",
+    "bannerPrompt": "A still midnight pond reflecting a huge moon, glowing star-shaped fish below, a small rowboat with a lantern",
+    "iconPrompt": "A glowing blue star fish under a moon"
+   }
+  },
+  {
+   "id": "evt_torn_map",
+   "name": "The Torn Map",
+   "archetype": "minigame",
+   "tagline": "X marks several spots",
+   "rules": "A map has been torn into 25 pieces and laid face down. Turn pieces, read the footprints, and find three treasures before the lantern oil runs out.",
+   "durationSec": 259200,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_torn_map",
+    "name": "Map Scrap",
+    "plural": "Map Scraps",
+    "motif": "map"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_torn_map",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 50,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 120,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 290,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 390,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 490,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 600,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 720,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 830,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 960,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 1350,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1600,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1750,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1900,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 2050,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 2200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 2350,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#B5893B",
+    "bannerPrompt": "A torn treasure map laid on a wooden table, some pieces face down, dotted footprints leading off the edge",
+    "iconPrompt": "A torn map corner with a red cross"
+   }
+  },
+  {
+   "id": "evt_button_box",
+   "name": "Button Box",
+   "archetype": "minigame",
+   "tagline": "Two odd buttons make one good one",
+   "rules": "Slide matching buttons together to make bigger, fancier ones. Fill the tailor’s orders before the box is full.",
+   "durationSec": 259200,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_button_box",
+    "name": "Stitch",
+    "plural": "Stitches",
+    "motif": "needle_thread"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_button_box",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 20,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 45,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 75,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 110,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 190,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 230,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 280,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 320,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 370,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 420,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 470,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 520,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 570,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 630,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 680,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 740,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 800,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 850,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 910,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#E26D9F",
+    "bannerPrompt": "An open tin sewing box overflowing with shiny buttons sorted by size, a mouse tailor holding an order slip",
+    "iconPrompt": "Two pink buttons merging into one gold button"
+   }
+  },
+  {
+   "id": "evt_marble_gutter",
+   "name": "Marble Gutter",
+   "archetype": "minigame",
+   "tagline": "Gravity does the paperwork",
+   "rules": "Flip the little paddles, then drop the marble through the rain gutters. Aim it into the cup that fills your row.",
+   "durationSec": 259200,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_marble_gutter",
+    "name": "Marble",
+    "plural": "Marbles",
+    "motif": "ball"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_marble_gutter",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 30,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 70,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 120,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 170,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 230,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 290,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 360,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 430,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 570,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 650,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 720,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 800,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 880,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 970,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1050,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1150,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1250,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#3FA7D6",
+    "bannerPrompt": "A wall of crisscrossing copper rain gutters and little paddles, one shiny marble about to fall, cups below",
+    "iconPrompt": "A blue marble on a copper gutter"
+   }
+  },
+  {
+   "id": "evt_bubble_break",
+   "name": "Bubble Wrap Break",
+   "archetype": "minigame",
+   "tagline": "You were going to pop it anyway",
+   "rules": "Twelve seconds, one sheet of bubble wrap. Pop a bubble and every touching bubble of the same color goes with it.",
+   "durationSec": 259200,
+   "unlockTheme": 6,
+   "token": {
+    "id": "tok_bubble_break",
+    "name": "Pop",
+    "plural": "Pops",
+    "motif": "dots"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_bubble_break",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 30,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 75,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 130,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 180,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 240,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 310,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 380,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 450,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 520,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 600,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 680,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 760,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 850,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 930,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1000,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#36C5B0",
+    "bannerPrompt": "A sheet of rainbow bubble wrap stretched over a hill like a picnic blanket, some bubbles mid-pop",
+    "iconPrompt": "A teal bubble popping into stars"
+   }
+  },
+  {
+   "id": "evt_souffle_stack",
+   "name": "Soufflé Stack",
+   "archetype": "minigame",
+   "tagline": "Do not slam the oven door",
+   "rules": "Golden layers swing above the plate. Tap to drop each one. Overhang is trimmed, perfect drops puff the tower back up.",
+   "durationSec": 259200,
+   "unlockTheme": 8,
+   "token": {
+    "id": "tok_souffle_stack",
+    "name": "Layer",
+    "plural": "Layers",
+    "motif": "cake"
+   },
+   "sources": [
+    {
+     "metric": "minigame_score",
+     "amount": 1,
+     "scalesWithPressure": false
+    }
+   ],
+   "params": {
+    "freePlaysPerDay": 3,
+    "inkPerPlay": 40,
+    "maxStoredPlays": 30
+   },
+   "minigameId": "mg_souffle_stack",
+   "milestones": [
+    {
+     "step": 1,
+     "tokens": 35,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 220
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "tokens": 90,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 35
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "tokens": 150,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "tokens": 220,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 290
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "tokens": 290,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_biscuit",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "tokens": 370,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "tokens": 450,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 350
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "tokens": 530,
+     "rewards": [
+      {
+       "type": "shield",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "tokens": 620,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "tokens": 710,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ],
+     "major": true
+    },
+    {
+     "step": 11,
+     "tokens": 800,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 440
+      }
+     ]
+    },
+    {
+     "step": 12,
+     "tokens": 900,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 67
+      }
+     ]
+    },
+    {
+     "step": 13,
+     "tokens": 1000,
+     "rewards": [
+      {
+       "type": "fold",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "step": 14,
+     "tokens": 1100,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 510
+      }
+     ]
+    },
+    {
+     "step": 15,
+     "tokens": 1200,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_envelope"
+      }
+     ]
+    },
+    {
+     "step": 16,
+     "tokens": 1300,
+     "rewards": [
+      {
+       "type": "energy",
+       "amount": 80
+      }
+     ]
+    },
+    {
+     "step": 17,
+     "tokens": 1400,
+     "rewards": [
+      {
+       "type": "companion_food",
+       "foodId": "food_tart",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "step": 18,
+     "tokens": 1500,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 590
+      }
+     ]
+    },
+    {
+     "step": 19,
+     "tokens": 1650,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    {
+     "step": 20,
+     "tokens": 1750,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_hatbox"
+      }
+     ],
+     "major": true
+    }
+   ],
+   "ui": {
+    "accent": "#F4A259",
+    "bannerPrompt": "A wobbling tower of golden layers on a tiny plate reaching the kitchen ceiling, a chef’s hat on top",
+    "iconPrompt": "A tall golden stack on a blue plate"
+   }
+  }
+ ],
+ "minigames": [
+  {
+   "id": "mg_snail_route",
+   "name": "Snail Mail Route",
+   "eventTypeId": "evt_snail_route",
+   "averageScore": 23,
+   "averageRewardCu": 80,
+   "mechanic": "path_choice",
+   "family": "board/path movement",
+   "delight": "You choose the number, so every good landing feels clever.",
+   "scene": "A looping garden path of 24 stones seen from above at an angle, vegetable patches inside the loop, a watering can that tips when a lap is finished.",
+   "controls": "Tap one of two step cards.",
+   "playSeconds": 8,
+   "rules": [
+    "The path has 24 spaces and loops. Dash keeps the position between plays.",
+    "Each play draws two different step cards from 1, 2, 3, 4, 5, 6 with equal chance; the player picks one.",
+    "The space landed on resolves once. Passing the Gate gives the lap reward.",
+    "Puddle: the next play offers only one card. Slide: move 3 more spaces and resolve the new space.",
+    "If both cards lead to puddles, the snail gets a tiny umbrella and the puddle does nothing."
+   ],
+   "params": {
+    "spaces": [
+     "gate",
+     "foil",
+     "foil",
+     "doorstep",
+     "puddle",
+     "foil",
+     "ink",
+     "slide",
+     "foil",
+     "doorstep",
+     "foil",
+     "puddle",
+     "foil",
+     "parcel",
+     "foil",
+     "doorstep",
+     "puddle",
+     "ink",
+     "foil",
+     "slide",
+     "doorstep",
+     "foil",
+     "puddle",
+     "doorstep"
+    ],
+    "cards": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "spaceEffects": {
+     "gate": {
+      "score": 20,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 60
+       }
+      ]
+     },
+     "foil": {
+      "score": 10,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 30
+       }
+      ]
+     },
+     "doorstep": {
+      "score": 30,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 45
+       }
+      ]
+     },
+     "ink": {
+      "score": 10,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 4
+       }
+      ]
+     },
+     "parcel": {
+      "score": 15,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_envelope"
+       }
+      ]
+     },
+     "puddle": {
+      "score": 5,
+      "rewards": []
+     },
+     "slide": {
+      "score": 10,
+      "move": 3,
+      "rewards": []
+     }
+    },
+    "lap": {
+     "score": 25,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 80
+      },
+      {
+       "type": "energy",
+       "amount": 5
+      }
+     ]
+    }
+   },
+   "scoreRewards": []
+  },
+  {
+   "id": "mg_shadow_match",
+   "name": "Shadow Match",
+   "eventTypeId": "evt_shadow_match",
+   "averageScore": 45,
+   "averageRewardCu": 65,
+   "mechanic": "silhouette_pick",
+   "family": "match/pick",
+   "delight": "The shadow always turns out to be something silly.",
+   "scene": "A small stage with a lantern-lit sheet; the object hangs on a string in front, shadows appear on the sheet.",
+   "controls": "Tap the matching shadow.",
+   "playSeconds": 20,
+   "rules": [
+    "Each play has 3 rounds with 4, 6 and 8 shadows.",
+    "Time per round: 8, 8 and 7 seconds. Time running out counts as a miss.",
+    "One shadow is exact. Decoys are mirrored, missing a part, or a different object.",
+    "Each object is drawn from the motif list in content/vocab.json and rotated 0, 90, 180 or 270 degrees in round 3.",
+    "A miss ends nothing: the play always goes through all 3 rounds."
+   ],
+   "params": {
+    "rounds": [
+     {
+      "shadows": 4,
+      "seconds": 8,
+      "score": 10
+     },
+     {
+      "shadows": 6,
+      "seconds": 8,
+      "score": 15
+     },
+     {
+      "shadows": 8,
+      "seconds": 7,
+      "score": 25
+     }
+    ],
+    "speedBonusMaxPerRound": 5
+   },
+   "scoreRewards": [
+    {
+     "minScore": 0,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 15
+      }
+     ]
+    },
+    {
+     "minScore": 10,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 30
+      }
+     ]
+    },
+    {
+     "minScore": 25,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 50
+      }
+     ]
+    },
+    {
+     "minScore": 50,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 70
+      },
+      {
+       "type": "energy",
+       "amount": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mg_beanstalk_dare",
+   "name": "Beanstalk Dare",
+   "eventTypeId": "evt_beanstalk_dare",
+   "averageScore": 34,
+   "averageRewardCu": 49,
+   "mechanic": "push_your_luck",
+   "family": "push-your-luck climb",
+   "delight": "You set your own level of brave.",
+   "scene": "A tall scrolling beanstalk with pairs of leaves; clouds, kites and finally a giant’s teacup pass by.",
+   "controls": "Tap the left or right leaf, or tap Climb Down.",
+   "playSeconds": 20,
+   "rules": [
+    "There are 10 heights. At each height the player picks left or right.",
+    "The chance that the picked leaf holds is the same for both sides and is shown as a leaf meter.",
+    "A droopy leaf is a soft slide back to the ground on a petal: the player keeps 40% of the score and Foil, rounded up.",
+    "Climbing down keeps 100%.",
+    "Reaching height 10 pays the Teacup bonus."
+   ],
+   "params": {
+    "holdChance": [
+     1,
+     0.95,
+     0.92,
+     0.88,
+     0.84,
+     0.8,
+     0.75,
+     0.7,
+     0.62,
+     0.55
+    ],
+    "scoreAtHeight": [
+     6,
+     13,
+     21,
+     30,
+     41,
+     54,
+     70,
+     90,
+     118,
+     160
+    ],
+    "cuAtHeight": [
+     10,
+     18,
+     28,
+     40,
+     54,
+     72,
+     95,
+     125,
+     165,
+     230
+    ],
+    "slipKeepFraction": 0.4,
+    "topBonus": [
+     {
+      "type": "chest",
+      "chestId": "chest_envelope"
+     },
+     {
+      "type": "energy",
+      "amount": 10
+     }
+    ]
+   },
+   "scoreRewards": []
+  },
+  {
+   "id": "mg_moon_pond",
+   "name": "Moon Pond",
+   "eventTypeId": "evt_moon_pond",
+   "averageScore": 34,
+   "averageRewardCu": 45,
+   "mechanic": "timing_pull",
+   "family": "timing pull/fishing",
+   "delight": "Quiet, precise, and the fish look pleased to meet you.",
+   "scene": "A cross-section of a night pond with 3 depth bands; fish drift across; every catch is released with a wave.",
+   "controls": "Tap to drop; hold to reel, release to ease.",
+   "playSeconds": 18,
+   "rules": [
+    "The lantern swings with a 1.6 s period. Dropping inside the inner ring reaches depth 3, the middle ring depth 2, outside depth 1.",
+    "The fish at that depth is drawn from its table.",
+    "Reeling: a needle must stay in the green band for a total of 2.5 s. Holding raises it, releasing lowers it.",
+    "If the needle touches red twice the fish swims off and leaves a bubble worth 8 points.",
+    "Every fish caught for the first time is added to the Pond Journal and pays 25 CU once."
+   ],
+   "params": {
+    "swingPeriodSec": 1.6,
+    "ringHalfWidths": {
+     "inner": 0.12,
+     "middle": 0.3
+    },
+    "greenBand": [
+     0.35,
+     0.75
+    ],
+    "redAbove": 0.95,
+    "redBelow": 0.05,
+    "needSeconds": 2.5,
+    "fish": [
+     {
+      "id": "fish_pebble",
+      "name": "Pebble Star",
+      "depth": 1,
+      "weight": 60,
+      "score": 15,
+      "cu": 20
+     },
+     {
+      "id": "fish_button",
+      "name": "Button Star",
+      "depth": 1,
+      "weight": 40,
+      "score": 20,
+      "cu": 28
+     },
+     {
+      "id": "fish_ribbon",
+      "name": "Ribbon Star",
+      "depth": 2,
+      "weight": 55,
+      "score": 30,
+      "cu": 40
+     },
+     {
+      "id": "fish_teacup",
+      "name": "Teacup Star",
+      "depth": 2,
+      "weight": 45,
+      "score": 36,
+      "cu": 48
+     },
+     {
+      "id": "fish_lantern",
+      "name": "Lantern Star",
+      "depth": 3,
+      "weight": 55,
+      "score": 50,
+      "cu": 65
+     },
+     {
+      "id": "fish_comet",
+      "name": "Comet Star",
+      "depth": 3,
+      "weight": 35,
+      "score": 65,
+      "cu": 85
+     },
+     {
+      "id": "fish_moon",
+      "name": "The Moon Itself",
+      "depth": 3,
+      "weight": 10,
+      "score": 120,
+      "cu": 180
+     }
+    ],
+    "escapeScore": 8
+   },
+   "scoreRewards": []
+  },
+  {
+   "id": "mg_torn_map",
+   "name": "The Torn Map",
+   "eventTypeId": "evt_torn_map",
+   "averageScore": 62,
+   "averageRewardCu": 90,
+   "mechanic": "map_deduction",
+   "family": "map exploration",
+   "delight": "Every footprint number is a small, solvable secret.",
+   "scene": "A 5 x 5 grid of torn map pieces on a desk with a lantern whose flame shrinks as oil is used.",
+   "controls": "Tap a piece to turn it.",
+   "playSeconds": 30,
+   "rules": [
+    "Each play deals a new 5 x 5 map with 3 treasures, 3 oil cans and 19 footprints.",
+    "Each turned piece uses 1 oil. The lantern starts with 7 oil. An oil can gives 2 back.",
+    "A footprint piece shows the number of steps to the nearest hidden treasure, counted up, down, left and right.",
+    "Finding all 3 treasures ends the play early and pays 6 points per unused oil."
+   ],
+   "params": {
+    "grid": [
+     5,
+     5
+    ],
+    "treasures": 3,
+    "oilCans": 3,
+    "startOil": 7,
+    "oilPerCan": 2,
+    "scorePerTreasure": 20,
+    "scorePerUnusedOil": 6,
+    "allFoundBonus": 15
+   },
+   "scoreRewards": [
+    {
+     "minScore": 0,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 20
+      }
+     ]
+    },
+    {
+     "minScore": 20,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 40
+      }
+     ]
+    },
+    {
+     "minScore": 40,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 65
+      }
+     ]
+    },
+    {
+     "minScore": 75,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 90
+      },
+      {
+       "type": "energy",
+       "amount": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mg_button_box",
+   "name": "Button Box",
+   "eventTypeId": "evt_button_box",
+   "averageScore": 24,
+   "averageRewardCu": 66,
+   "mechanic": "merge",
+   "family": "merge",
+   "delight": "Tidying up has never clicked so nicely.",
+   "scene": "A round-cornered tin box with a 4 x 5 grid; three order slips are clipped to the lid.",
+   "controls": "Drag a button onto an equal one.",
+   "playSeconds": 25,
+   "rules": [
+    "The grid is 4 x 5 and is kept for the whole event.",
+    "Each play adds 3 buttons to random free cells: level 1 with 75% chance, level 2 with 25%.",
+    "Two equal buttons merge into the next level, up to level 8. Merging is free and unlimited.",
+    "Three orders are open at once, each asking for one button of level 3 to 7. Filling an order removes the button and pays.",
+    "If the grid is full and nothing matches, the mouse takes the lowest button away for 2 points each. The box can never get stuck."
+   ],
+   "params": {
+    "grid": [
+     4,
+     5
+    ],
+    "spawnPerPlay": 3,
+    "spawnLevels": {
+     "1": 0.75,
+     "2": 0.25
+    },
+    "maxLevel": 8,
+    "mergeScore": {
+     "2": 1,
+     "3": 2,
+     "4": 4,
+     "5": 8,
+     "6": 16,
+     "7": 32,
+     "8": 64
+    },
+    "orders": [
+     {
+      "level": 3,
+      "weight": 30,
+      "score": 15,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 45
+       }
+      ]
+     },
+     {
+      "level": 4,
+      "weight": 30,
+      "score": 34,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 100
+       }
+      ]
+     },
+     {
+      "level": 5,
+      "weight": 22,
+      "score": 75,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 210
+       },
+       {
+        "type": "energy",
+        "amount": 5
+       }
+      ]
+     },
+     {
+      "level": 6,
+      "weight": 12,
+      "score": 160,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 440
+       },
+       {
+        "type": "energy",
+        "amount": 12
+       }
+      ]
+     },
+     {
+      "level": 7,
+      "weight": 6,
+      "score": 340,
+      "rewards": [
+       {
+        "type": "chest",
+        "chestId": "chest_hatbox"
+       },
+       {
+        "type": "energy",
+        "amount": 25
+       }
+      ]
+     }
+    ],
+    "openOrders": 3
+   },
+   "scoreRewards": []
+  },
+  {
+   "id": "mg_marble_gutter",
+   "name": "Marble Gutter",
+   "eventTypeId": "evt_marble_gutter",
+   "averageScore": 37,
+   "averageRewardCu": 79,
+   "mechanic": "paddle_drop",
+   "family": "peg drop",
+   "delight": "You build the luck before you drop it.",
+   "scene": "A copper gutter wall with 5 rows of paddles and 6 cups; rainwater trickles and shows the likely path.",
+   "controls": "Tap paddles to flip them, tap the marble to drop.",
+   "playSeconds": 14,
+   "rules": [
+    "There are 5 rows of paddles. Every paddle leans left or right, and the marble follows it.",
+    "The starting leans are random. The player may flip up to 3 paddles before the drop.",
+    "Row 5 is slippery: it ignores its lean 20% of the time.",
+    "Cups left to right pay 10, 25, 15, 40, 15, 25 points.",
+    "Filling all 6 cups during the event pays the Full Row bonus and empties them."
+   ],
+   "params": {
+    "rows": 5,
+    "maxFlips": 3,
+    "slipChanceLastRow": 0.2,
+    "cups": [
+     {
+      "score": 10,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 20
+       }
+      ]
+     },
+     {
+      "score": 25,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 45
+       }
+      ]
+     },
+     {
+      "score": 15,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 3
+       }
+      ]
+     },
+     {
+      "score": 40,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 80
+       }
+      ]
+     },
+     {
+      "score": 15,
+      "rewards": [
+       {
+        "type": "energy",
+        "amount": 3
+       }
+      ]
+     },
+     {
+      "score": 25,
+      "rewards": [
+       {
+        "type": "coins",
+        "cu": 45
+       }
+      ]
+     }
+    ],
+    "fullRowBonus": {
+     "score": 60,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    },
+    "geometry": "Row r has r paddles for r = 1 to 5. Marble column starts at 0; a right lean adds 1, a left lean adds 0. The final column 0 to 5 is the cup."
+   },
+   "scoreRewards": []
+  },
+  {
+   "id": "mg_bubble_break",
+   "name": "Bubble Wrap Break",
+   "eventTypeId": "evt_bubble_break",
+   "averageScore": 39,
+   "averageRewardCu": 50,
+   "mechanic": "chain_pop",
+   "family": "target pop",
+   "delight": "It is bubble wrap. You already know.",
+   "scene": "A close view of a 6 x 8 bubble wrap sheet with soft shine; popped bubbles stay flat and grin.",
+   "controls": "Tap bubbles.",
+   "playSeconds": 15,
+   "rules": [
+    "The sheet has 6 columns and 8 rows in 4 colors, each marked with its own shape.",
+    "A tap pops the whole connected group of that color, joined by sides.",
+    "A group of n bubbles scores n points, plus 1 point for every bubble above 3.",
+    "One golden bubble per sheet adds 3 seconds.",
+    "Clearing the whole sheet pays 20 points and ends the play."
+   ],
+   "params": {
+    "grid": [
+     6,
+     8
+    ],
+    "colors": [
+     {
+      "id": "coral",
+      "shape": "circle"
+     },
+     {
+      "id": "teal",
+      "shape": "star"
+     },
+     {
+      "id": "gold",
+      "shape": "triangle"
+     },
+     {
+      "id": "violet",
+      "shape": "square"
+     }
+    ],
+    "seconds": 12,
+    "goldenBubbles": 1,
+    "goldenBonusSeconds": 3,
+    "extraPointAbove": 3,
+    "clearBonus": 20
+   },
+   "scoreRewards": [
+    {
+     "minScore": 0,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 20
+      }
+     ]
+    },
+    {
+     "minScore": 28,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 40
+      }
+     ]
+    },
+    {
+     "minScore": 42,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 60
+      }
+     ]
+    },
+    {
+     "minScore": 60,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 85
+      },
+      {
+       "type": "energy",
+       "amount": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mg_souffle_stack",
+   "name": "Soufflé Stack",
+   "eventTypeId": "evt_souffle_stack",
+   "averageScore": 46,
+   "averageRewardCu": 55,
+   "mechanic": "stack_timing",
+   "family": "timing pull (our own variant)",
+   "delight": "A wobbly tower and one held breath.",
+   "scene": "A warm kitchen seen from the side; the camera climbs past shelves, the window, the roof, the clouds.",
+   "controls": "Tap to drop.",
+   "playSeconds": 25,
+   "rules": [
+    "Layers swing left and right, starting at 2.2 s per swing and speeding up by 4% each layer, down to 1.1 s.",
+    "The part that hangs over is trimmed. A drop within 4% of the center is perfect: nothing is trimmed and the layer regrows 5% width.",
+    "A drop that misses completely ends the play with a soft flop and a puff of sugar.",
+    "The play also ends at 30 layers with the Chef’s Hat bonus."
+   ],
+   "params": {
+    "startWidth": 0.5,
+    "startPeriodSec": 2.2,
+    "speedUpPerLayer": 0.04,
+    "minPeriodSec": 1.1,
+    "perfectTolerance": 0.04,
+    "perfectRegrow": 0.05,
+    "scorePerLayer": 3,
+    "scorePerPerfect": 2,
+    "maxLayers": 30,
+    "topBonus": {
+     "score": 40,
+     "rewards": [
+      {
+       "type": "chest",
+       "chestId": "chest_parcel"
+      }
+     ]
+    }
+   },
+   "scoreRewards": [
+    {
+     "minScore": 0,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 15
+      }
+     ]
+    },
+    {
+     "minScore": 20,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 35
+      }
+     ]
+    },
+    {
+     "minScore": 45,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 60
+      }
+     ]
+    },
+    {
+     "minScore": 80,
+     "rewards": [
+      {
+       "type": "coins",
+       "cu": 95
+      },
+      {
+       "type": "energy",
+       "amount": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,533 @@
+{
+ "version": 1,
+ "kinds": {
+  "frame": "Border around the player’s portrait and page card.",
+  "doodle": "Sticker left on a rival’s pop-up by a Prank.",
+  "press_skin": "Color set for the Rumblepress body.",
+  "portrait": "Profile picture."
+ },
+ "aliases": {
+  "frame_season": "frameId of the current pass season",
+  "press_skin_season": "pressSkinId of the current pass season"
+ },
+ "cosmetics": [
+  {
+   "id": "frame_w01_first_folds",
+   "kind": "frame",
+   "name": "First Folds Frame",
+   "description": "A border cut from the pages of First Folds.",
+   "source": "Finish the chapter First Folds"
+  },
+  {
+   "id": "frame_w02_salt_and_sails",
+   "kind": "frame",
+   "name": "Salt & Sails Frame",
+   "description": "A border cut from the pages of Salt & Sails.",
+   "source": "Finish the chapter Salt & Sails"
+  },
+  {
+   "id": "frame_w03_green_tangle",
+   "kind": "frame",
+   "name": "Green Tangle Frame",
+   "description": "A border cut from the pages of Green Tangle.",
+   "source": "Finish the chapter Green Tangle"
+  },
+  {
+   "id": "frame_w04_sands_of_long_ago",
+   "kind": "frame",
+   "name": "Sands of Long Ago Frame",
+   "description": "A border cut from the pages of Sands of Long Ago.",
+   "source": "Finish the chapter Sands of Long Ago"
+  },
+  {
+   "id": "frame_w05_the_sweet_tooth",
+   "kind": "frame",
+   "name": "The Sweet Tooth Frame",
+   "description": "A border cut from the pages of The Sweet Tooth.",
+   "source": "Finish the chapter The Sweet Tooth"
+  },
+  {
+   "id": "frame_w06_cogs_and_chimneys",
+   "kind": "frame",
+   "name": "Cogs & Chimneys Frame",
+   "description": "A border cut from the pages of Cogs & Chimneys.",
+   "source": "Finish the chapter Cogs & Chimneys"
+  },
+  {
+   "id": "frame_w07_frostfold",
+   "kind": "frame",
+   "name": "Frostfold Frame",
+   "description": "A border cut from the pages of Frostfold.",
+   "source": "Finish the chapter Frostfold"
+  },
+  {
+   "id": "frame_w08_below_the_waves",
+   "kind": "frame",
+   "name": "Below the Waves Frame",
+   "description": "A border cut from the pages of Below the Waves.",
+   "source": "Finish the chapter Below the Waves"
+  },
+  {
+   "id": "frame_w09_tall_tales",
+   "kind": "frame",
+   "name": "Tall Tales Frame",
+   "description": "A border cut from the pages of Tall Tales.",
+   "source": "Finish the chapter Tall Tales"
+  },
+  {
+   "id": "frame_w10_the_toybox",
+   "kind": "frame",
+   "name": "The Toybox Frame",
+   "description": "A border cut from the pages of The Toybox.",
+   "source": "Finish the chapter The Toybox"
+  },
+  {
+   "id": "frame_w11_market_roads",
+   "kind": "frame",
+   "name": "Market Roads Frame",
+   "description": "A border cut from the pages of Market Roads.",
+   "source": "Finish the chapter Market Roads"
+  },
+  {
+   "id": "frame_w12_skyward",
+   "kind": "frame",
+   "name": "Skyward Frame",
+   "description": "A border cut from the pages of Skyward.",
+   "source": "Finish the chapter Skyward"
+  },
+  {
+   "id": "frame_w13_bone_and_fern",
+   "kind": "frame",
+   "name": "Bone & Fern Frame",
+   "description": "A border cut from the pages of Bone & Fern.",
+   "source": "Finish the chapter Bone & Fern"
+  },
+  {
+   "id": "frame_w14_encore",
+   "kind": "frame",
+   "name": "Encore! Frame",
+   "description": "A border cut from the pages of Encore!.",
+   "source": "Finish the chapter Encore!"
+  },
+  {
+   "id": "frame_w15_the_underneath",
+   "kind": "frame",
+   "name": "The Underneath Frame",
+   "description": "A border cut from the pages of The Underneath.",
+   "source": "Finish the chapter The Underneath"
+  },
+  {
+   "id": "frame_w16_tiny_places",
+   "kind": "frame",
+   "name": "Tiny Places Frame",
+   "description": "A border cut from the pages of Tiny Places.",
+   "source": "Finish the chapter Tiny Places"
+  },
+  {
+   "id": "frame_w17_game_day",
+   "kind": "frame",
+   "name": "Game Day Frame",
+   "description": "A border cut from the pages of Game Day.",
+   "source": "Finish the chapter Game Day"
+  },
+  {
+   "id": "frame_w18_moonlit_mischief",
+   "kind": "frame",
+   "name": "Moonlit Mischief Frame",
+   "description": "A border cut from the pages of Moonlit Mischief.",
+   "source": "Finish the chapter Moonlit Mischief"
+  },
+  {
+   "id": "frame_w19_wild_weather",
+   "kind": "frame",
+   "name": "Wild Weather Frame",
+   "description": "A border cut from the pages of Wild Weather.",
+   "source": "Finish the chapter Wild Weather"
+  },
+  {
+   "id": "frame_w20_neon_tomorrow",
+   "kind": "frame",
+   "name": "Neon Tomorrow Frame",
+   "description": "A border cut from the pages of Neon Tomorrow.",
+   "source": "Finish the chapter Neon Tomorrow"
+  },
+  {
+   "id": "frame_w21_garden_of_giants",
+   "kind": "frame",
+   "name": "Garden of Giants Frame",
+   "description": "A border cut from the pages of Garden of Giants.",
+   "source": "Finish the chapter Garden of Giants"
+  },
+  {
+   "id": "frame_w22_starbound",
+   "kind": "frame",
+   "name": "Starbound Frame",
+   "description": "A border cut from the pages of Starbound.",
+   "source": "Finish the chapter Starbound"
+  },
+  {
+   "id": "frame_w23_clockwise",
+   "kind": "frame",
+   "name": "Clockwise Frame",
+   "description": "A border cut from the pages of Clockwise.",
+   "source": "Finish the chapter Clockwise"
+  },
+  {
+   "id": "frame_w24_dreamfolds",
+   "kind": "frame",
+   "name": "Dreamfolds Frame",
+   "description": "A border cut from the pages of Dreamfolds.",
+   "source": "Finish the chapter Dreamfolds"
+  },
+  {
+   "id": "frame_w25_the_last_pages",
+   "kind": "frame",
+   "name": "The Last Pages Frame",
+   "description": "A border cut from the pages of The Last Pages.",
+   "source": "Finish the chapter The Last Pages"
+  },
+  {
+   "id": "frame_pass_01",
+   "kind": "frame",
+   "name": "The Opening Chapter Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_02",
+   "kind": "frame",
+   "name": "Letters and Lace Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_03",
+   "kind": "frame",
+   "name": "Leaf and Ladder Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_04",
+   "kind": "frame",
+   "name": "The Umbrella Edition Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_05",
+   "kind": "frame",
+   "name": "Kites and Kettles Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_06",
+   "kind": "frame",
+   "name": "Salt Water Stories Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_07",
+   "kind": "frame",
+   "name": "The Long Afternoon Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_08",
+   "kind": "frame",
+   "name": "Meteor Margins Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_09",
+   "kind": "frame",
+   "name": "Fresh Notebooks Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_10",
+   "kind": "frame",
+   "name": "The Orchard Edition Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_11",
+   "kind": "frame",
+   "name": "Midnight Reading Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_12",
+   "kind": "frame",
+   "name": "Tea-Stained Pages Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "frame_pass_13",
+   "kind": "frame",
+   "name": "The Lamplight Edition Frame",
+   "description": "A seasonal border for Gold Library Card readers.",
+   "source": "Library Card, shelf 20, Gold"
+  },
+  {
+   "id": "press_skin_01",
+   "kind": "press_skin",
+   "name": "The Opening Chapter Press",
+   "description": "The Rumblepress in teal and brass.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_02",
+   "kind": "press_skin",
+   "name": "Letters and Lace Press",
+   "description": "The Rumblepress in lace white and rose.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_03",
+   "kind": "press_skin",
+   "name": "Leaf and Ladder Press",
+   "description": "The Rumblepress in leaf green and oak.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_04",
+   "kind": "press_skin",
+   "name": "The Umbrella Edition Press",
+   "description": "The Rumblepress in raincloud blue and yellow.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_05",
+   "kind": "press_skin",
+   "name": "Kites and Kettles Press",
+   "description": "The Rumblepress in kite orange and sky.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_06",
+   "kind": "press_skin",
+   "name": "Salt Water Stories Press",
+   "description": "The Rumblepress in coral and sea foam.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_07",
+   "kind": "press_skin",
+   "name": "The Long Afternoon Press",
+   "description": "The Rumblepress in honey and linen.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_08",
+   "kind": "press_skin",
+   "name": "Meteor Margins Press",
+   "description": "The Rumblepress in midnight blue and silver.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_09",
+   "kind": "press_skin",
+   "name": "Fresh Notebooks Press",
+   "description": "The Rumblepress in pencil red and cream.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_10",
+   "kind": "press_skin",
+   "name": "The Orchard Edition Press",
+   "description": "The Rumblepress in apple red and wheat.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_11",
+   "kind": "press_skin",
+   "name": "Midnight Reading Press",
+   "description": "The Rumblepress in plum and candle gold.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_12",
+   "kind": "press_skin",
+   "name": "Tea-Stained Pages Press",
+   "description": "The Rumblepress in tea brown and ivory.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_13",
+   "kind": "press_skin",
+   "name": "The Lamplight Edition Press",
+   "description": "The Rumblepress in lamp amber and navy.",
+   "source": "Library Card, shelf 40, Gold"
+  },
+  {
+   "id": "press_skin_classic",
+   "kind": "press_skin",
+   "name": "Classic Press",
+   "description": "Deep teal iron, brass trim and a coral lever.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "frame_classic",
+   "kind": "frame",
+   "name": "Plain Edge",
+   "description": "A simple cream border with one folded corner.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "frame_first_edition",
+   "kind": "frame",
+   "name": "First Edition Frame",
+   "description": "Gold perforated edges, all 108 of them earned.",
+   "source": "Complete the First Edition album"
+  },
+  {
+   "id": "frame_night_post",
+   "kind": "frame",
+   "name": "Night Post Frame",
+   "description": "Midnight blue with a moon postmark.",
+   "source": "Complete the Night Post album"
+  },
+  {
+   "id": "press_skin_gilded",
+   "kind": "press_skin",
+   "name": "Gilded Press",
+   "description": "Every bolt polished, including the one nobody sees.",
+   "source": "Complete both albums"
+  },
+  {
+   "id": "doodle_moustache",
+   "kind": "doodle",
+   "name": "Curly Moustache",
+   "description": "A curly moustache sticker, easy to peel, hard to forget.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "doodle_googly_eyes",
+   "kind": "doodle",
+   "name": "Googly Eyes",
+   "description": "A googly eyes sticker, easy to peel, hard to forget.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "doodle_party_hat",
+   "kind": "doodle",
+   "name": "Party Hat",
+   "description": "A party hat sticker, easy to peel, hard to forget.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "doodle_tiny_socks",
+   "kind": "doodle",
+   "name": "Tiny Socks",
+   "description": "A tiny socks sticker, easy to peel, hard to forget.",
+   "source": "Reach page 5"
+  },
+  {
+   "id": "doodle_clown_nose",
+   "kind": "doodle",
+   "name": "Red Nose",
+   "description": "A red nose sticker, easy to peel, hard to forget.",
+   "source": "Reach page 10"
+  },
+  {
+   "id": "doodle_monocle",
+   "kind": "doodle",
+   "name": "Monocle",
+   "description": "A monocle sticker, easy to peel, hard to forget.",
+   "source": "Reach page 15"
+  },
+  {
+   "id": "doodle_hugged_crumple",
+   "kind": "doodle",
+   "name": "Hugged Crumple",
+   "description": "A hugged crumple sticker, easy to peel, hard to forget.",
+   "source": "Calm Crumple completely in Crumple’s Tantrum"
+  },
+  {
+   "id": "doodle_rubber_duck",
+   "kind": "doodle",
+   "name": "Rubber Duck",
+   "description": "A rubber duck sticker, easy to peel, hard to forget.",
+   "source": "Ribbon: Serial Doodler"
+  },
+  {
+   "id": "doodle_bow_tie",
+   "kind": "doodle",
+   "name": "Grand Bow Tie",
+   "description": "A grand bow tie sticker, easy to peel, hard to forget.",
+   "source": "Ribbon: Master of Mischief"
+  },
+  {
+   "id": "doodle_tiny_umbrella",
+   "kind": "doodle",
+   "name": "Tiny Umbrella",
+   "description": "A tiny umbrella sticker, easy to peel, hard to forget.",
+   "source": "Ribbon: Weatherproof"
+  },
+  {
+   "id": "portrait_tuck",
+   "kind": "portrait",
+   "name": "Tuck",
+   "description": "A round portrait of Tuck.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "portrait_vellum",
+   "kind": "portrait",
+   "name": "Professor Vellum",
+   "description": "A round portrait of Professor Vellum.",
+   "source": "Owned from the start"
+  },
+  {
+   "id": "portrait_crumple",
+   "kind": "portrait",
+   "name": "Crumple",
+   "description": "A round portrait of Crumple.",
+   "source": "Finish page 12"
+  },
+  {
+   "id": "portrait_blot",
+   "kind": "portrait",
+   "name": "Blot",
+   "description": "A round portrait of Blot.",
+   "source": "Unlock Blot"
+  },
+  {
+   "id": "portrait_snip",
+   "kind": "portrait",
+   "name": "Snip",
+   "description": "A round portrait of Snip.",
+   "source": "Unlock Snip"
+  },
+  {
+   "id": "portrait_marble",
+   "kind": "portrait",
+   "name": "Marble",
+   "description": "A round portrait of Marble.",
+   "source": "Unlock Marble"
+  },
+  {
+   "id": "portrait_dash",
+   "kind": "portrait",
+   "name": "Dash the Snail",
+   "description": "A round portrait of Dash the Snail.",
+   "source": "Finish 10 laps in Snail Mail Route"
+  },
+  {
+   "id": "portrait_cat",
+   "kind": "portrait",
+   "name": "The Napping Cat",
+   "description": "A round portrait of The Napping Cat.",
+   "source": "Finish 50 Flap Capers without waking the cat"
+  }
+ ]
+}
